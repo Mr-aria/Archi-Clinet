@@ -1,7 +1,13 @@
 {
-  "updated": "2026-11-28T18:45:31.608Z",
+  "updated": "2026-11-28T19:45:31.521Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://9953f213-79ff-49e6-456c-62eda0cae2fa@game.celvixo.ir:2087?path=%2F&security=&encryption=none&host=cp.xelzano.ir&type=ws#",
+      "name": "proxy_mtm",
+      "source": "proxy_mtm",
+      "date": "2026-11-28T19:45:31.262Z"
+    },
     {
       "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.224.159.186:22222?encryption=none&security=none&type=tcp#(S103",
       "name": "PrivateVPNs",
@@ -29995,12 +30001,6 @@
       "name": "MARAMBASHI",
       "source": "MARAMBASHI",
       "date": "2026-11-04T11:45:31.128Z"
-    },
-    {
-      "url": "vless://afed9510-8648-49c6-9fbd-c2d4d8bdd417@146.75.57.111:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=%2F&security=tls&encryption=none&in",
-      "name": "proxy_badss",
-      "source": "proxy_badss",
-      "date": "2026-11-04T11:30:31.876Z"
     }
   ]
 }
