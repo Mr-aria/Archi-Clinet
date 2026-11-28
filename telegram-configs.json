@@ -1,7 +1,13 @@
 {
-  "updated": "2026-11-28T21:30:30.641Z",
+  "updated": "2026-11-28T21:31:36.179Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://85432578-96fd-4613-a255-e235a81cc94b@185.16.110.62:2052?type=ws&host=cd90.u8o.lol&path=/?ed=2052#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-11-28T21:31:33.422Z"
+    },
     {
       "url": "vless://a1d69878-0827-46e4-8b6f-fe6b6bfb82d4@ipfast.kingmna.com:443?mode=auto&pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&security=tls&encryption=none&insecure=0&host=uss.ir&type=xhttp&allowInsecure=0&sni=cdn.akamai.steamstatic.com#%40mehrosaboran",
       "name": "mehrosaboran",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://4777d90d-265b-4927-a0d1-63f36ed1421c@193.160.208.240:443?encryption=none&fp=firefox&mode=auto&path=%2Fassets%2Ftwru01%2F&security=tls&sni=193.160.208.240&type=xhttp#%F0%9F%A7%BF67@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-11-04T16:46:31.633Z"
-    },
-    {
-      "url": "vless://4777d90d-265b-4927-a0d1-63f36ed1421c@201.34.142.108:443?encryption=none&fp=firefox&mode=auto&path=%2Fassets%2Fnlrelay01%2F&security=tls&sni=201.34.142.108&type=xhttp#%F0%9F%A7%BF68@oneclickvpnkeys",
       "name": "oneclickvpnkeys",
       "source": "oneclickvpnkeys",
       "date": "2026-11-04T16:46:31.633Z"
