@@ -1,7 +1,13 @@
 {
-  "updated": "2026-11-28T19:46:36.320Z",
-  "count": 2612,
+  "updated": "2026-11-28T20:30:32.947Z",
+  "count": 2613,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=45.43.92.60&port=8043&secret=YyEEgYdJXfrFmgMCIMJdjjRueWVrdGFuZXQA",
+      "name": "v2ryNG01",
+      "source": "v2ryNG01",
+      "date": "2026-11-28T20:30:29.911Z"
+    },
     {
       "url": "https://t.me/proxy?server=t1.lava-pro.ru&port=443&secret=7u6KFGBDiXosyHifmCJ_Oud0MS5sYXZhLXByby5ydQ",
       "name": "ProxyMTProto",
