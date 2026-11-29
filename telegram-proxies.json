@@ -1,7 +1,13 @@
 {
-  "updated": "2026-11-29T20:31:44.873Z",
-  "count": 2675,
+  "updated": "2026-11-29T22:00:32.198Z",
+  "count": 2676,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=87.248.144.70&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+      "name": "YamYamProxy",
+      "source": "YamYamProxy",
+      "date": "2026-11-29T22:00:29.579Z"
+    },
     {
       "url": "https://t.me/proxy?server=49.13.84.92&port=8443&secret=EE…",
       "name": "v2ryNG01",
