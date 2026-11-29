@@ -1,7 +1,13 @@
 {
-  "updated": "2026-11-29T06:16:33.133Z",
+  "updated": "2026-11-29T06:46:33.288Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@16.60.93.238:22222?encryption=none&security=none&type=tcp#(S101",
+      "name": "PrivateVPNs",
+      "source": "PrivateVPNs",
+      "date": "2026-11-29T06:46:31.060Z"
+    },
     {
       "url": "vless://d5a52dfd-abe1-48aa-bd94-e3f9e0b46e43@ir5.aghasalar.ir:443?path=%2Firnew1&security=tls&encryption=none&insecure=0&host=ir5.aghasalar.ir&type=ws&allowInsecure=0&sni=ir5.aghasalar.ir#",
       "name": "proxy_mtm",
@@ -29995,12 +30001,6 @@
       "name": "MARAMBASHI",
       "source": "MARAMBASHI",
       "date": "2026-11-04T19:46:31.797Z"
-    },
-    {
-      "url": "vmess://eyJhZGQiOiIxMzQuMTk1LjE5Ni4yMTEiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6Ii8/VGVsZWdyYW0tLS1FVkFZX1ZQTi0tLUVWQVlfVlBOLS0tRVZBWV9WUE4tLS1FVkFZX1ZQTiIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxODAwMCIsInBzIjoi8J+UsCBAcHJyb2ZpbGVfcHVycGxlICjYqtmE2q/Ysdin2YUpIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6Im5vbmUiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=",
-      "name": "prrofile_purple",
-      "source": "prrofile_purple",
-      "date": "2026-11-04T19:15:32.527Z"
     }
   ]
 }
