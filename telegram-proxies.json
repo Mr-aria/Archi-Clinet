@@ -1,7 +1,13 @@
 {
-  "updated": "2026-11-28T21:46:44.883Z",
-  "count": 2636,
+  "updated": "2026-11-29T06:00:31.125Z",
+  "count": 2637,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=dl.linux-orgcv.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-11-29T06:00:28.680Z"
+    },
     {
       "url": "tg://proxy?server=85.133.200.13&port=8880&secret=79e344818749bd7ac519130220c25d09",
       "name": "proxy_badss",
