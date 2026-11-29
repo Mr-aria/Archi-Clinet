@@ -1,7 +1,13 @@
 {
-  "updated": "2026-11-29T11:30:32.091Z",
-  "count": 2649,
+  "updated": "2026-11-29T12:30:33.208Z",
+  "count": 2650,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=65.109.11.103&port=443&secret=dda67cd6add6276704167526bdea169979",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-11-29T12:30:28.696Z"
+    },
     {
       "url": "https://t.me/proxy?server=35yg.gj42.9p.a62h.dy52.ur7bx.738h.gErMIdoko.COm.pL.&port=8443&secret=EERighJJvXrFGRMCIMjdCQ",
       "name": "mehrosaboran",
