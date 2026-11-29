@@ -1,7 +1,25 @@
 {
-  "updated": "2026-11-29T14:31:38.670Z",
+  "updated": "2026-11-29T14:45:32.661Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://53bbdad4-2f4e-45db-8df4-fa491a6a7227@104.18.20.69:443?path=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&alpn=http%2F1.1&encryption=none&host=freeceshi6.frii.site&type=ws&sni=freeceshi6.frii.site#",
+      "name": "V2ray_official",
+      "source": "V2ray_official",
+      "date": "2026-11-29T14:45:31.007Z"
+    },
+    {
+      "url": "vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@196.198.111.173:8443?security=tls&encryption=none&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=usr-6b09ce88-api-v3.alcors.net#",
+      "name": "V2ray_official",
+      "source": "V2ray_official",
+      "date": "2026-11-29T14:45:31.007Z"
+    },
+    {
+      "url": "vless://53bbdad4-2f4e-45db-8df4-fa491a6a7227@202.37.33.80:443?path=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&alpn=http%2F1.1&encryption=none&host=freeceshi6.frii.site&type=ws&sni=freeceshi6.frii.site#",
+      "name": "V2ray_official",
+      "source": "V2ray_official",
+      "date": "2026-11-29T14:45:31.007Z"
+    },
     {
       "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.40.57.135:19999#%40Shh_Proxy-New%E2%81%B6",
       "name": "shh_proxy",
@@ -29983,24 +30001,6 @@
       "name": "V2ray_Alpha",
       "source": "V2ray_Alpha",
       "date": "2026-11-05T09:16:31.235Z"
-    },
-    {
-      "url": "vless://a18f7c2d-9e45-4b8a-af3c-1d5e7f9c8b2a@tg.riotvpn.eu:443?security=reality&encryption=none&pbk=8h8t5eBWL9oERK7xWHQLFJE5j6sZdgNDQAs3EGnNbho&headerType=none&fp=chrome&spx=%2F%3FTELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&type=tcp&sni=ads.x5.ru&sid=2f49bccf11150ef2#%40V2ray_Alpha%F0%9F%8D%B5%205",
-      "name": "V2ray_Alpha",
-      "source": "V2ray_Alpha",
-      "date": "2026-11-05T09:16:31.235Z"
-    },
-    {
-      "url": "vless://d596f92b-a7ce-47d2-8392-a274d9f57bec@87.120.92.68:443?security=reality&encryption=none&pbk=XLAE_KCFdlZkGcFndCnzEqsNHX1FByaGihkyEyrmDlo&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudiva.abrdns.com&sid=c1440935cc28#%40V2ray_Alpha%F0%9F%8D%B5%202",
-      "name": "V2ray_Alpha",
-      "source": "V2ray_Alpha",
-      "date": "2026-11-05T09:16:31.235Z"
-    },
-    {
-      "url": "vless://d782aa4c-9284-4a60-a9d9-f61412f8a2a4@77.90.2.130:43086?security=reality&encryption=none&pbk=SRKTZm_KYvsD9ONd5VU54ABZxudjR65r5Uhxc-1lLko&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=apple.com&sid=1c601fed#YFZ%20262%20%40Outline_Vpn",
-      "name": "outline_vpn",
-      "source": "outline_vpn",
-      "date": "2026-11-05T09:16:28.190Z"
     }
   ]
 }
