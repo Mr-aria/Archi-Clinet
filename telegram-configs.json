@@ -1,7 +1,49 @@
 {
-  "updated": "2026-11-29T05:31:34.742Z",
+  "updated": "2026-11-29T06:16:33.133Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://d5a52dfd-abe1-48aa-bd94-e3f9e0b46e43@ir5.aghasalar.ir:443?path=%2Firnew1&security=tls&encryption=none&insecure=0&host=ir5.aghasalar.ir&type=ws&allowInsecure=0&sni=ir5.aghasalar.ir#",
+      "name": "proxy_mtm",
+      "source": "proxy_mtm",
+      "date": "2026-11-29T06:16:31.521Z"
+    },
+    {
+      "url": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0%3D@18.170.98.232:443#",
+      "name": "proxy_mtm",
+      "source": "proxy_mtm",
+      "date": "2026-11-29T06:16:31.521Z"
+    },
+    {
+      "url": "vless://2729e79d-1638-403d-b55c-83c2182a7ea0@enter.toyotacamry2026.ir:42130?path=%2F&security=tls&encryption=mlkem768x25519plus.native.0rtt.7uOyrccvTH3o41kiN6Rqh7gb3jyvBhcLGhaXL2e1K3o&insecure=0&host=login.zanjanphone.ir&fp=chrome&type=ws&allowInsecure=0&sni=login.zanjanphone.ir#",
+      "name": "proxy_mtm",
+      "source": "proxy_mtm",
+      "date": "2026-11-29T06:16:31.521Z"
+    },
+    {
+      "url": "vless://d1ec39e3-ad7b-4b65-9f65-813696f9a04e@alsu.deev-guard.ir:1289?security=&encryption=mlkem768x25519plus.native.0rtt.l4vL8o_tMDEuI19vLDJYXFJOvYodTEgF6uK6gqjsDVw&headerType=none&type=tcp#",
+      "name": "proxy_mtm",
+      "source": "proxy_mtm",
+      "date": "2026-11-29T06:16:31.521Z"
+    },
+    {
+      "url": "vless://5c9c01b2-91dd-44d9-90de-318e9c94308d@85.208.86.68:443?mode=gun&pcs=AF%3A93%3A66%3AD1%3AD2%3A90%3A7D%3A0E%3AA7%3AFF%3A81%3AF9%3A04%3A2C%3A95%3A0D%3A86%3AD8%3A16%3AF4%3A7D%3ACB%3AB9%3A4D%3A98%3A54%3A0F%3A5D%3A09%3A2D%3A85%3AFF&security=tls&alpn=h2&encryption=none&insecure=0&fp=edge&type=grpc&serviceName=api.v1.StreamService&allowInsecure=0&sni=river-3-317.rtbcdn.ru#",
+      "name": "proxy_mtm",
+      "source": "proxy_mtm",
+      "date": "2026-11-29T06:16:31.521Z"
+    },
+    {
+      "url": "vless://5c9c01b2-91dd-44d9-90de-318e9c94308d@85.208.86.68:443?mode=gun&pcs=AB%3A4D%3A47%3AAE%3AA0%3A84%3A8A%3A9C%3A55%3A84%3A27%3AA6%3A21%3A5C%3A3C%3ACB%3AFA%3A11%3A35%3A77%3A21%3A82%3A61%3A95%3A67%3A8B%3AF5%3A8C%3AF3%3A6D%3A4D%3AD3&security=tls&alpn=h2&encryption=none&insecure=0&fp=edge&type=grpc&serviceName=api.v1.StreamService&allowInsecure=0&sni=river-4-424.rtbcdn.ru#",
+      "name": "proxy_mtm",
+      "source": "proxy_mtm",
+      "date": "2026-11-29T06:16:31.521Z"
+    },
+    {
+      "url": "vless://2729e79d-1638-403d-b55c-83c2182a7ea0@signup.spacecdn.ir:56066?path=%2Fsignup&security=tls&encryption=mlkem768x25519plus.native.0rtt.QqINAHsy4TALEd8eYzSpnZNF0W8o5IA0C4kEO3sWySc&insecure=0&host=login.zanjanphone.ir&fp=chrome&type=ws&allowInsecure=0&sni=login.zanjanphone.ir#",
+      "name": "proxy_mtm",
+      "source": "proxy_mtm",
+      "date": "2026-11-29T06:16:31.521Z"
+    },
     {
       "url": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0=@18.193.102.118:443#",
       "name": "Farah_VPN",
@@ -29959,48 +30001,6 @@
       "name": "prrofile_purple",
       "source": "prrofile_purple",
       "date": "2026-11-04T19:15:32.527Z"
-    },
-    {
-      "url": "vless://72881b3f-76f7-4cae-912d-e95e602a5ca4@199.232.78.160:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=%2F%3FTelegram---EVAY_VPN---EVAY_VPN---EVAY_VPN---EVAY_VPN&security=tls&encryption=none&insecure=0&host=copy_az_channel_NUFiLTER_10i.global.ssl.fastly.net.&type=ws&allowInsecure=0&sni=community.fastly.steamstatic.com#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29",
-      "name": "prrofile_purple",
-      "source": "prrofile_purple",
-      "date": "2026-11-04T19:15:32.527Z"
-    },
-    {
-      "url": "vless://72881b3f-76f7-4cae-912d-e95e602a5ca4@199.232.78.160:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&security=tls&encryption=none&insecure=0&host=copy_az_channel_NUFiLTER_10i.global.ssl.fastly.net.&type=ws&allowInsecure=0&sni=community.fastly.steamstatic.com#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29",
-      "name": "prrofile_purple",
-      "source": "prrofile_purple",
-      "date": "2026-11-04T19:15:32.527Z"
-    },
-    {
-      "url": "vless://72881b3f-76f7-4cae-912d-e95e602a5ca4@146.75.59.186:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&security=tls&encryption=none&insecure=0&host=copy_az_channel_NUFiLTER_6i.global.ssl.fastly.net.&type=ws&allowInsecure=0&sni=community.fastly.steamstatic.com#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29",
-      "name": "prrofile_purple",
-      "source": "prrofile_purple",
-      "date": "2026-11-04T19:15:32.527Z"
-    },
-    {
-      "url": "vless://72881b3f-76f7-4cae-912d-e95e602a5ca4@wwww.qarvian.ir:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&security=tls&encryption=none&insecure=0&host=copy_az_channel_NUFiLTER_7i.global.ssl.fastly.net.&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29",
-      "name": "prrofile_purple",
-      "source": "prrofile_purple",
-      "date": "2026-11-04T19:15:32.527Z"
-    },
-    {
-      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.36.199.77:22222?encryption=none&security=none&type=tcp#(S103",
-      "name": "PrivateVPNs",
-      "source": "PrivateVPNs",
-      "date": "2026-11-04T19:00:34.073Z"
-    },
-    {
-      "url": "trojan://d9064589-74af-432a-9390-5d8a9da281bf@Sclass-C1.catcat321.com:20065?allowInsecure=1&sni=hk.catxstar.com#%F0%9F%A7%BF91@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-11-04T18:46:52.511Z"
-    },
-    {
-      "url": "hysteria2://a35c508f-4d5d-4531-842e-6e9d43c762c0@179.253.82.47:4444/?sni=fl3.nexfile.net#%F0%9F%A7%BF92@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-11-04T18:46:52.511Z"
     }
   ]
 }
