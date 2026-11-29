@@ -1,7 +1,31 @@
 {
-  "updated": "2026-11-29T08:45:31.939Z",
+  "updated": "2026-11-29T09:01:39.221Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://240cb330-efc6-4d06-b5de-eb5fa8c7cc47@143.246.219.3:8444?flow=xtls-rprx-vision&type=tcp&headerType=none&security=reality&fp=firefox&sni=www.bt.com&pbk=kIT3aVeRCeqX48gmfHV8t-VTT8KE_O8g0-nZm_RH4EY&sid=ae8011590fe847fa#@NOFILTERING2",
+      "name": "nofiltering2",
+      "source": "nofiltering2",
+      "date": "2026-11-29T09:01:36.429Z"
+    },
+    {
+      "url": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.179:443",
+      "name": "nofiltering2",
+      "source": "nofiltering2",
+      "date": "2026-11-29T09:01:36.429Z"
+    },
+    {
+      "url": "vless://364D2D52-E61E-4E52-80EC-2BC6BDF15349@fr-free.fastestrelay.com:443?flow=&type=ws&host=fr-free.fastestrelay.com&path=/700gvl?ed%23Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&sni=fr-free.fastestrelay.com&fp=qq#@NOFILTERING2",
+      "name": "nofiltering2",
+      "source": "nofiltering2",
+      "date": "2026-11-29T09:01:36.429Z"
+    },
+    {
+      "url": "vmess://eyJwcy…",
+      "name": "nofiltering2",
+      "source": "nofiltering2",
+      "date": "2026-11-29T09:01:36.429Z"
+    },
     {
       "url": "vless://7d74eae4-8a06-4306-a923-ad686f30bf26@57.129.41.216:80?encryption=none&host=OV-Germany1.09vpn.com&path=%2Fvless%2F&security=none&type=ws#%F0%9F%93%B22@oneclickvpnkeys",
       "name": "oneclickvpnkeys",
@@ -29977,30 +30001,6 @@
       "name": "Farah_VPN",
       "source": "Farah_VPN",
       "date": "2026-11-05T03:16:37.575Z"
-    },
-    {
-      "url": "vless://70756c73-0000-4000-8000-650000000000@47.251.95.178:443?encryption=none&security=tls&sni=parsa-panel-u48we.wotic15356.workers.dev&fp=chrome&type=ws&host=parsa-panel-u48we.wotic15356.workers.dev&path=%2Fpulse#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-11-05T03:16:37.575Z"
-    },
-    {
-      "url": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.156:8080#",
-      "name": "V2ray_official",
-      "source": "V2ray_official",
-      "date": "2026-11-05T02:30:31.680Z"
-    },
-    {
-      "url": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpoQ2diVW5NYW9BZlNndkU4SUtkbkd1@77.221.132.206:24759#",
-      "name": "V2ray_official",
-      "source": "V2ray_official",
-      "date": "2026-11-05T02:30:31.680Z"
-    },
-    {
-      "url": "ss://YWVzLTEyOC1nY206YzU4OTM4YmJmNTQxMGY5OTZiMTM5ODMyNjRmYjIyMjk@38.54.59.78:16676#",
-      "name": "V2ray_official",
-      "source": "V2ray_official",
-      "date": "2026-11-05T02:30:31.680Z"
     }
   ]
 }
