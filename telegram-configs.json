@@ -1,7 +1,13 @@
 {
-  "updated": "2026-11-29T07:15:34.733Z",
+  "updated": "2026-11-29T07:31:37.505Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@81.200.158.26:443?&security=tls&fp=firefox&alpn=http%2F1.1&sni=bookcloth.merlano.monster&type=ws&headerType=none&host=foliose.merlano.monster&path=%2Fapi%2Fde2%2Fstream#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-11-29T07:31:34.711Z"
+    },
     {
       "url": "vless://76f48d1f-113a-4f4a-b67b-ecc8dc172218@hw7.jirjirakirani.com:993?security=tls&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=hw7.jirjirakirani.com.#@ICV2RAY",
       "name": "icv2ray",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://72881b3f-76f7-4c%61%65-912d-%6595%65602%615c%614@199.232.78.159:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&security=tls&encryption=none&insecure=0&host=copy_%61z_ch%61nn%65l_N%55F%69L%54ER_8%69.glob%61l.ssl.f%61stly.n%65t.&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#%40mehrosaboran",
-      "name": "mehrosaboran",
-      "source": "mehrosaboran",
-      "date": "2026-11-04T20:15:35.249Z"
-    },
-    {
-      "url": "vless://72881b3f-76f7-4c%61%65-912d-%6595%65602%615c%614@146.75.57.111:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&security=tls&encryption=none&insecure=0&host=copy_%61z_ch%61nn%65l_N%55F%69L%54ER_7%69.glob%61l.ssl.f%61stly.n%65t.&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#%40mehrosaboran",
       "name": "mehrosaboran",
       "source": "mehrosaboran",
       "date": "2026-11-04T20:15:35.249Z"
