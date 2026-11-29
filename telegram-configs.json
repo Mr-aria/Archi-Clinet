@@ -1,7 +1,37 @@
 {
-  "updated": "2026-11-29T14:45:32.661Z",
+  "updated": "2026-11-29T15:00:35.473Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://0b7f8d97-44ed-403b-a8f6-39f49a6160ed@ipfast.kingmna.com:443?pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=%2F&security=tls&encryption=none&insecure=0&host=finalnsdger.global.ssl.fastly.net.&fp=chrome&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#%40mehrosaboran",
+      "name": "mehrosaboran",
+      "source": "mehrosaboran",
+      "date": "2026-11-29T15:00:34.656Z"
+    },
+    {
+      "url": "vless://0b7f8d97-44ed-403b-a8f6-39f49a6160ed@ipfast.kingmna.com:443?pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=%2F&security=tls&encryption=none&insecure=0&host=fraboijji.global.ssl.fastly.net.&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#%40mehrosaboran",
+      "name": "mehrosaboran",
+      "source": "mehrosaboran",
+      "date": "2026-11-29T15:00:34.656Z"
+    },
+    {
+      "url": "vless://0b7f8d97-44ed-403b-a8f6-39f49a6160ed@ipfast.kingmna.com:443?pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=%2F&security=tls&encryption=none&insecure=0&host=netherji.global.ssl.fastly.net.&fp=ios&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#%40mehrosaboran",
+      "name": "mehrosaboran",
+      "source": "mehrosaboran",
+      "date": "2026-11-29T15:00:34.656Z"
+    },
+    {
+      "url": "vless://0b7f8d97-44ed-403b-a8f6-39f49a6160ed@ipfast.kingmna.com:443?pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=%2F&security=tls&encryption=none&insecure=0&host=nazunidi375.global.ssl.fastly.net.&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#%40mehrosaboran",
+      "name": "mehrosaboran",
+      "source": "mehrosaboran",
+      "date": "2026-11-29T15:00:34.656Z"
+    },
+    {
+      "url": "vless://0b7f8d97-44ed-403b-a8f6-39f49a6160ed@ipfast.kingmna.com:443?mode=auto&pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=%2F&security=tls&encryption=none&insecure=0&host=abazsaargozashteh.com&type=xhttp&allowInsecure=0&sni=cdn.akamai.steamstatic.com#%40mehrosaboran",
+      "name": "mehrosaboran",
+      "source": "mehrosaboran",
+      "date": "2026-11-29T15:00:34.656Z"
+    },
     {
       "url": "vless://53bbdad4-2f4e-45db-8df4-fa491a6a7227@104.18.20.69:443?path=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&alpn=http%2F1.1&encryption=none&host=freeceshi6.frii.site&type=ws&sni=freeceshi6.frii.site#",
       "name": "V2ray_official",
@@ -29971,36 +30001,6 @@
       "name": "icv2ray",
       "source": "icv2ray",
       "date": "2026-11-05T09:30:32.587Z"
-    },
-    {
-      "url": "vless://95d0e214-eab0-4701-93ed-fea4f1b56062@84.32.101.84:443?mode=gun&security=reality&encryption=none&pbk=nUUSNvkc5Xy6LRCP4yeFvbI8wFMx7gdgruPMNBq7jzo&fp=chrome&type=grpc&serviceName=BookCatalog&sni=reg.jarbook.net&sid=dceb4214#@ICV2RAY",
-      "name": "icv2ray",
-      "source": "icv2ray",
-      "date": "2026-11-05T09:30:32.587Z"
-    },
-    {
-      "url": "vless://95d0e214-eab0-4701-93ed-fea4f1b56062@88.216.70.128:443?security=reality&encryption=none&pbk=TRaUsnzFf-AhWUuW4RQUQOBYTdM-qJdLDTTkzQNkcRw&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=tickets.betust.net&sid=f70764f8#@ICV2RAY",
-      "name": "icv2ray",
-      "source": "icv2ray",
-      "date": "2026-11-05T09:30:32.587Z"
-    },
-    {
-      "url": "vless://3bb97d46-789b-4229-88f6-9beb222a4137@85.193.85.231:443?security=reality&encryption=none&pbk=ZJlfiMh4ebjrTl2_kwAk_zXMAaCiwNS7yMd5XzlUgmI&headerType=none&fp=ios&type=tcp&flow=xtls-rprx-vision&sni=yoy-api.bachidze.com#%40V2ray_Alpha%F0%9F%8D%B5%2012",
-      "name": "V2ray_Alpha",
-      "source": "V2ray_Alpha",
-      "date": "2026-11-05T09:16:31.235Z"
-    },
-    {
-      "url": "vless://ccb8ff48-3934-4250-b4ec-bb76b95d154f@185.90.61.65:443?security=reality&encryption=none&pbk=NaCZ-sS4poEbFwKmD7ePAVyc5OhHxsD9nkAStjXkoWs&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=no1.fox-lisa.ru&sid=027af64166562b09#%40V2ray_Alpha%F0%9F%8D%B5%208",
-      "name": "V2ray_Alpha",
-      "source": "V2ray_Alpha",
-      "date": "2026-11-05T09:16:31.235Z"
-    },
-    {
-      "url": "vless://2f35965a-9a9b-45fd-ba32-987296dfb6be@rs2.univesalsrv.com:443?mode=gun&security=reality&encryption=none&pbk=tL16MVY08r-7YDXb1_gxuBBWInpSFp97ZLJ_ax3R2iE&fp=chrome&type=grpc&serviceName=media.v1.ObjectService&sid=1469af2040b7c323#%40V2ray_Alpha%F0%9F%8D%B5%207",
-      "name": "V2ray_Alpha",
-      "source": "V2ray_Alpha",
-      "date": "2026-11-05T09:16:31.235Z"
     }
   ]
 }
