@@ -1,7 +1,13 @@
 {
-  "updated": "2026-11-29T21:01:44.922Z",
+  "updated": "2026-11-29T22:31:32.631Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://1d1eda2e-0bd7-4478-877b-1c5425c6c4dd@177.3.221.248:443?security=reality&type=tcp&packetEncoding=xudp&sni=tradingview.com&fp=firefox&flow=xtls-rprx-vision&sid=8f3c6e2a1b5d4f09&pbk=yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38&encryption=none#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-11-29T22:31:29.915Z"
+    },
     {
       "url": "vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@196.240.125.245:8443?sni=api-v1-6b09ce88.vmagnum.win&alpn=h2&flow=xtls-rprx-vision&fp=firefox&security=tls#",
       "name": "Farah_VPN",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "ss://YWVzLTEyOC1nY206NDFlZjhhMjc1NmQ2NzQwZDc3NjA1NTIxMmVlMjA3MTQ@216.105.168.117:19128#%40V2ray_Alpha%F0%9F%9A%9D%203",
-      "name": "V2ray_Alpha",
-      "source": "V2ray_Alpha",
-      "date": "2026-11-05T19:31:40.924Z"
-    },
-    {
-      "url": "vless://f04cc810-aaf2-4a7b-8cad-356cdd30d394@185.126.93.225:443?mode=auto&path=%2Fapi%2Fv1%2F%3Fed&security=tls&encryption=none&insecure=0&fp=random&type=xhttp&allowInsecure=0&sni=tg1.cdnphotos.org#%40V2ray_Alpha%F0%9F%9A%9D%202",
       "name": "V2ray_Alpha",
       "source": "V2ray_Alpha",
       "date": "2026-11-05T19:31:40.924Z"
