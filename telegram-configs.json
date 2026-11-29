@@ -1,7 +1,13 @@
 {
-  "updated": "2026-11-29T13:46:38.976Z",
+  "updated": "2026-11-29T14:31:38.670Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.40.57.135:19999#%40Shh_Proxy-New%E2%81%B6",
+      "name": "shh_proxy",
+      "source": "shh_proxy",
+      "date": "2026-11-29T14:31:37.256Z"
+    },
     {
       "url": "vless://29187105-4fb1-4586-b3d0-a136859afcc9@gold3.ertebatgoostar.ir:8443?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=gold3.ertebatgoostar.ir#",
       "name": "proxy_mtm",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://d782aa4c-9284-4a60-a9d9-f61412f8a2a4@77.90.2.130:43086?security=reality&encryption=none&pbk=SRKTZm_KYvsD9ONd5VU54ABZxudjR65r5Uhxc-1lLko&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=apple.com&sid=1c601fed#YFZ%20262%20%40Outline_Vpn",
-      "name": "outline_vpn",
-      "source": "outline_vpn",
-      "date": "2026-11-05T09:16:28.190Z"
-    },
-    {
-      "url": "vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@62.210.91.2:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&host=%2F%3FTelegram---EVAY_VPN---EVAY_VPN---EVAY_VPN---EVAY_VPN&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn&sid=01#YFZ%20266%20%40Outline_Vpn",
       "name": "outline_vpn",
       "source": "outline_vpn",
       "date": "2026-11-05T09:16:28.190Z"
