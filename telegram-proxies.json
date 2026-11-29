@@ -1,7 +1,13 @@
 {
-  "updated": "2026-11-29T20:00:30.794Z",
-  "count": 2673,
+  "updated": "2026-11-29T20:16:50.945Z",
+  "count": 2674,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=avataro.8keymond.site&port=9988&secret=10400103324995b07c030386e886e7f1",
+      "name": "MyPoroxy",
+      "source": "MyPoroxy",
+      "date": "2026-11-29T20:16:38.699Z"
+    },
     {
       "url": "https://t.me/proxy?server=pulse.driftquill.click&port=8443&secret=7ssKhl_IrYZyGFd8OFurqMtkcml2ZS5nb29nbGUuY29t",
       "name": "ProxyMTProto",
