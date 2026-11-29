@@ -1,7 +1,19 @@
 {
-  "updated": "2026-11-29T02:31:52.218Z",
+  "updated": "2026-11-29T05:01:37.827Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://5c9c01b2-91dd-44d9-90de-318e9c94308d@85.208.86.68:443?sni=river-3-317.rtbcdn.ru&alpn=h2&type=grpc&serviceName=api.v1.StreamService&fp=edge&security=tls#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-11-29T05:01:34.736Z"
+    },
+    {
+      "url": "vless://ecf6424f-b280-46c9-8522-08c814b3fb69@160.5.217.204:80?type=ws&path=/#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-11-29T05:01:34.736Z"
+    },
     {
       "url": "vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGU5XHVkODNjXHVkZGVhIEpvaW4rVGVsZWdyYW06QEZhcmFoX1ZQTiBcdWQ4M2NcdWRkZTlcdWQ4M2NcdWRkZWEiLCJhZGQiOiIxMDkuOTQuMTY0Ljc0IiwicG9ydCI6IjIwODAiLCJ0eXBlIjoibm9uZSIsImlkIjoiYjdlM2U4YWYtZDFjYS00NWRhLWE5NWYtOGI5YWQ3NzM5OGIxIiwiYWlkIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwiaG9zdCI6IiIsInRscyI6IiIsInNraXAtY2VydC12ZXJpZnkiOnRydWV9",
       "name": "Farah_VPN",
@@ -29986,18 +29998,6 @@
     },
     {
       "url": "hysteria2://3be8cba8-b721-11ec-8b04-f23c91cfbbc9@b8c1a181-tmm5c0-twuk0i-1hzyr.los.hyhuawei.com:443/?insecure=1&sni=b8c1a181-tmm5c0-twuk0i-1hzyr.los.hyhuawei.com#%F0%9F%A7%BF94@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-11-04T18:46:52.511Z"
-    },
-    {
-      "url": "hysteria2://5a4c13ae-6673-11ee-a149-f23c9164ca5d@f452bbe9-tmm5c0-tpda83-1lkbs.los.hyhuawei.com:443/?insecure=1&sni=f452bbe9-tmm5c0-tpda83-1lkbs.los.hyhuawei.com#%F0%9F%A7%BF95@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-11-04T18:46:52.511Z"
-    },
-    {
-      "url": "hysteria2://6d4abac0-86e6-11ef-83cc-f23c913c8d2b@ca3ddbd3-tmm5c0-tw2fdz-1s824.los.hyhuawei.com:443/?sni=ca3ddbd3-tmm5c0-tw2fdz-1s824.los.hyhuawei.com#%F0%9F%A7%BF96@oneclickvpnkeys",
       "name": "oneclickvpnkeys",
       "source": "oneclickvpnkeys",
       "date": "2026-11-04T18:46:52.511Z"
