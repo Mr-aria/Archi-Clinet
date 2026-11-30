@@ -1,7 +1,13 @@
 {
-  "updated": "2026-11-30T09:47:02.576Z",
-  "count": 2700,
+  "updated": "2026-11-30T10:30:36.047Z",
+  "count": 2701,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=www.artzxcb1000.info.&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-11-30T10:30:28.801Z"
+    },
     {
       "url": "https://t.me/proxy?server=web.pushinero.info&port=443&secret=7HQighJPBNMYVRNB6tdkVw",
       "name": "MyPoroxy",
