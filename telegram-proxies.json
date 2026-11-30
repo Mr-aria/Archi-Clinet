@@ -1,7 +1,13 @@
 {
-  "updated": "2026-11-30T05:00:32.178Z",
-  "count": 2677,
+  "updated": "2026-11-30T05:46:35.283Z",
+  "count": 2678,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=ir.hamoras.hamoras.co.uk.&port=443&secret=iORid5lJ237IiBMGYMQMdw",
+      "name": "MyPoroxy",
+      "source": "MyPoroxy",
+      "date": "2026-11-30T05:46:31.596Z"
+    },
     {
       "url": "https://t.me/proxy?server=lookatbase.iaubpanel.info&port=8443&secret=1603010200010001fc030386e24c3add",
       "name": "YamYamProxy",
