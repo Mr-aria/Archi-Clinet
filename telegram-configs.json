@@ -1,7 +1,19 @@
 {
-  "updated": "2026-11-30T01:31:40.472Z",
+  "updated": "2026-11-30T05:01:48.026Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@mintleaf.moltex.click:443?&security=tls&fp=firefox&alpn=http%2F1.1&sni=mintleaf.moltex.click&type=ws&headerType=none&host=mintleaf.moltex.click&path=%2Fapi%2Fde4%2Fstream#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-11-30T05:01:45.340Z"
+    },
+    {
+      "url": "vless://53bbdad4-2f4e-45db-8df4-fa491a6a7227@104.20.6.134:443?security=tls&type=ws&path=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&host=freeceshi6.frii.site&packetEncoding=xudp&alpn=http%2F1.1&sni=freeceshi6.frii.site&fp=chrome&encryption=none#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-11-30T05:01:45.340Z"
+    },
     {
       "url": "vless://4d945644-69ab-47e0-98b3-d43a6313135d@www.buydomains.com:443?security=tls&type=ws&path=%2Fvl%2FSaXqikbSPA3ImtmZKAFin%3Fed%3D2560&host=mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV&packetEncoding=xudp&sni=mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV&fp=chrome&encryption=none#",
       "name": "Farah_VPN",
@@ -29986,18 +29998,6 @@
     },
     {
       "url": "vless://727a9178-d7f0-4142-8205-b0d19959ded0@130.49.177.193:443?security=reality&encryption=none&pbk=DCpi9-1rSXxBnEIAQ9U3mTqHivk7vHJRV_T2pWw5vCc&host=de-2.ffpn.pro&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=de-2.ffpn.pro&sid=681fc2dd643bc2f3#@ICV2RAY",
-      "name": "icv2ray",
-      "source": "icv2ray",
-      "date": "2026-11-05T19:45:35.045Z"
-    },
-    {
-      "url": "vmess://eyJhZGQiOiJmcmVlLmVydGViYXRnb29zdGFyLmlyIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjFmZmExMzYxLTE1NTItNDVjYy1iYTMzLWRjOWE3MWQzNzQ3NiIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiNDQzIiwicHMiOiJJQ1YyUkFZQCIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=",
-      "name": "icv2ray",
-      "source": "icv2ray",
-      "date": "2026-11-05T19:45:35.045Z"
-    },
-    {
-      "url": "vless://fb37d713-0ed3-4146-b085-a5c879a9aafa@game.betust.net:443?security=reality&encryption=none&pbk=7dxSNJKvSZNySuiKjuv6wwddd3hYJeJy6X55OcwOPDk&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=api14.betust.net&sid=16fbc56c#@ICV2RAY",
       "name": "icv2ray",
       "source": "icv2ray",
       "date": "2026-11-05T19:45:35.045Z"
