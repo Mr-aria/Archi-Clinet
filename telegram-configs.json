@@ -1,7 +1,13 @@
 {
-  "updated": "2026-11-30T21:16:36.973Z",
+  "updated": "2026-11-30T22:30:34.024Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpLNEg4cng1ZW85WE9ZRnVpTVJTQTkvTUxEYXl6dW9nTlp1dU1ORFNsalY4PQ@e1.cover20.ir:51570?type=tcp#Eco1-28719",
+      "name": "V2rayNG3",
+      "source": "V2rayNG3",
+      "date": "2026-11-30T22:30:32.623Z"
+    },
     {
       "url": "vless://5f2ed397-c31b-47c0-bc99-6301526de308@45.131.184.173:8443?security=reality&encryption=none&pbk=FdZlh9FC4ay9OGnKG6K_iNqhz1I3tWDfNZhxrDYuQl8&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=de8.devtalks.pro&sid=7da3ba09a037e956#Telegram%20%40mtmvpn",
       "name": "proxy_mtm",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://b566e589-1c53-4c6f-ba99-5633c552cdb5@199.232.78.120:443?pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=%2F&security=tls&encryption=none&insecure=0&host=frenchji.global.ssl.fastly.net.&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#%40V2ray_Alpha%F0%9F%AA%A9%202",
-      "name": "V2ray_Alpha",
-      "source": "V2ray_Alpha",
-      "date": "2026-11-06T15:01:45.073Z"
-    },
-    {
-      "url": "vless://b566e589-1c53-4c6f-ba99-5633c552cdb5@146.75.59.186:443?pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=%2F&security=tls&encryption=none&insecure=0&host=looaloooibamoooijji.global.ssl.fastly.net.&fp=chrome&type=ws&allowInsecure=0&sni=community.fastly.steamstatic.com#%40V2ray_Alpha%F0%9F%AA%A9%203",
       "name": "V2ray_Alpha",
       "source": "V2ray_Alpha",
       "date": "2026-11-06T15:01:45.073Z"
