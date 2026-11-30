@@ -1,7 +1,31 @@
 {
-  "updated": "2026-11-30T20:00:35.057Z",
-  "count": 2737,
+  "updated": "2026-11-30T20:31:58.619Z",
+  "count": 2741,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=hide.sincevidaokthen.co.uk&port=443&secret=15b83ef5e77d275f178d060abf6abeca",
+      "name": "MTP_roto",
+      "source": "MTP_roto",
+      "date": "2026-11-30T20:31:42.416Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=iphone.sincevidaokthen.co.uk&port=443&secret=6fad7a2d1f258d09a776c9242ff16872",
+      "name": "MTP_roto",
+      "source": "MTP_roto",
+      "date": "2026-11-30T20:31:42.416Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=roto.sincevidaokthen.co.uk&port=443&secret=fdd43249ee326ee78fc3d8e8fdb1f2e7",
+      "name": "MTP_roto",
+      "source": "MTP_roto",
+      "date": "2026-11-30T20:31:42.416Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=pr.sincevidaokthen.co.uk&port=443&secret=ede6397df0e9f9e084513bc792cc4250",
+      "name": "MTP_roto",
+      "source": "MTP_roto",
+      "date": "2026-11-30T20:31:42.416Z"
+    },
     {
       "url": "https://t.me/proxy?server=ruby.driftquill.click&port=443&secret=ee2b6eb790d613a1725557ce33b9a87b30786170692e6f7a6f6e2e7275",
       "name": "ProxyMTProto",
