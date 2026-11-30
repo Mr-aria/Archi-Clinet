@@ -1,7 +1,13 @@
 {
-  "updated": "2026-11-30T16:46:43.453Z",
+  "updated": "2026-11-30T17:01:46.932Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://e0416caa-dc0b-4a92-adc2-7bf8ad2e6ee9@144.31.174.2:2083?&security=tls&fp=firefox&sni=onecloudstream.com&type=ws&headerType=none&path=%2Fvless-ws#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-11-30T17:01:44.174Z"
+    },
     {
       "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.41.221.41:22222?encryption=none&security=none&type=tcp#(S101",
       "name": "PrivateVPNs",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://b8d8a5b0-867f-4491-b4e4-30edc04bb10e@104.168.132.109:443?path=%2F&security=tls&encryption=none&insecure=0&host=u.srilankangrill.online&fp=chrome&type=ws&allowInsecure=0&sni=u.srilankangrill.online#%40Shh_Proxy-New%E2%81%B5",
-      "name": "shh_proxy",
-      "source": "shh_proxy",
-      "date": "2026-11-06T10:31:31.184Z"
-    },
-    {
-      "url": "vless://b8d8a5b0-867f-4491-b4e4-30edc04bb10e@104.21.70.228:443?path=%2F&security=tls&encryption=none&insecure=0&host=u.srilankangrill.online&fp=chrome&type=ws&allowInsecure=0&sni=u.srilankangrill.online#%40Shh_Proxy-New%E2%81%B6",
       "name": "shh_proxy",
       "source": "shh_proxy",
       "date": "2026-11-06T10:31:31.184Z"
