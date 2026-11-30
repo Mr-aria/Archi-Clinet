@@ -1,7 +1,13 @@
 {
-  "updated": "2026-11-30T16:31:55.811Z",
-  "count": 2720,
+  "updated": "2026-11-30T17:16:52.974Z",
+  "count": 2721,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=87.248.144.254&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+      "name": "iRoProxy",
+      "source": "iRoProxy",
+      "date": "2026-11-30T17:16:46.952Z"
+    },
     {
       "url": "https://t.me/proxy?server=Iarn.goalir.co.uk&port=8080&secret=79e344818749bd7ac519130220c25d09",
       "name": "v2ryNG01",
