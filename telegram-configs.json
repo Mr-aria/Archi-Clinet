@@ -1,7 +1,49 @@
 {
-  "updated": "2026-11-30T10:30:30.945Z",
+  "updated": "2026-11-30T10:31:39.886Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://564bc12c-24a6-4bfb-f496-fc1d9f228ba0@game.celvixo.ir:2087?path=%2F&security=none&encryption=none&host=cp.xelzano.ir&type=ws#%40V2ray_Alpha%F0%9F%A5%AD%201",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2026-11-30T10:31:36.921Z"
+    },
+    {
+      "url": "vless://00799b08-1090-4ed3-bec0-0fa26816a703@186.246.8.13:443?mode=auto&pcs=39b81b644d568904c70a6d12de5f8a290fe3160bd4803fd12aa3d1e101855e46&path=%2Fapi%2Fv2%2Fstream&security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&host=wnl.bootless.ru&fp=chrome&type=xhttp&allowInsecure=0&sni=wnl.bootless.ru#%40V2ray_Alpha%F0%9F%A5%AD%203",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2026-11-30T10:31:36.921Z"
+    },
+    {
+      "url": "vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@46.62.152.237:8009?security=tls&encryption=none&insecure=0&headerType=none&fp=edge&type=tcp&allowInsecure=0&sni=hy.cksurge.ir#%40V2ray_Alpha%F0%9F%A5%AD%204",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2026-11-30T10:31:36.921Z"
+    },
+    {
+      "url": "vless://53bbdad4-2f4e-45db-8df4-fa491a6a7227@202.37.33.80:443?path=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=freeceshi6.frii.site&type=ws&allowInsecure=0&sni=freeceshi6.frii.site#%40V2ray_Alpha%F0%9F%A5%AD%205",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2026-11-30T10:31:36.921Z"
+    },
+    {
+      "url": "vless://4fc0c5be-5bd1-414f-a74c-d4b601fdcdbe@cpanel.manqexa.ir:25565?security=none&encryption=mlkem768x25519plus.native.0rtt.RbAB9XorkronDz5SSfddBLVVjpwHEFHC4VuW69nb9Ck&host=render.com&headerType=http&type=tcp#%40V2ray_Alpha%F0%9F%A5%AD%206",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2026-11-30T10:31:36.921Z"
+    },
+    {
+      "url": "vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@196.198.111.190:8443?security=tls&encryption=none&insecure=0&headerType=none&fp=firefox&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=usr-6b09ce88-api-v3.alcors.net#%40V2ray_Alpha%F0%9F%A5%AD%207",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2026-11-30T10:31:36.921Z"
+    },
+    {
+      "url": "vless://43597ea5-8b76-4292-988d-8a0463716c61@167.233.186.205:443?security=reality&encryption=none&pbk=qKhdMepeTll50KiIdMKTtwHyRk3zd3-tqNtYQWNthXU&headerType=none&fp=chrome&spx=%2F66297d7944c782d&type=tcp&sni=tgju.org&sid=dba1f8edd6af02b9#%40V2ray_Alpha%F0%9F%A5%AD%2010",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2026-11-30T10:31:36.921Z"
+    },
     {
       "url": "vless://53bbdad4-2f4e-45db-8df4-fa491a6a7227@104.26.12.54:443?path=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=freeceshi6.frii.site&type=ws&allowInsecure=0&sni=freeceshi6.frii.site#%F0%9F%87%A9%F0%9F%87%AA%40FreakConfig",
       "name": "freakconfig",
@@ -29959,48 +30001,6 @@
       "name": "Farah_VPN",
       "source": "Farah_VPN",
       "date": "2026-11-06T04:01:33.649Z"
-    },
-    {
-      "url": "vmess://eyJhZGQiOiIxNjIuMjUxLjYyLjQ0IiwiYWlkIjoiMCIsImFscG4iOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6Ilx1ZDgzY1x1ZGRmYVx1ZDgzY1x1ZGRmOCBKb2luK1RlbGVncmFtOkBGYXJhaF9WUE4gXHVkODNjXHVkZGZhXHVkODNjXHVkZGY4Iiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInNraXAtY2VydC12ZXJpZnkiOnRydWV9",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-11-06T04:01:33.649Z"
-    },
-    {
-      "url": "trojan://5t6i121em5lkmsmk@br001.zestapp778.com:39533?type=tcp&security=tls&fp=chrome&sni=br001.zestapp778.com#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-11-06T04:01:33.649Z"
-    },
-    {
-      "url": "trojan://5t6i121em5lkmsmk@th001.zestapp778.com:33079?type=tcp&security=tls&fp=chrome&sni=th001.zestapp778.com#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-11-06T04:01:33.649Z"
-    },
-    {
-      "url": "trojan://Tg3RnK7Xp8B1@45.32.157.84:443?security=tls&sni=ash.d50f6225-23b4-3a7b-9f15-a0fb2fc16803.kailib.com#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-11-06T03:31:31.814Z"
-    },
-    {
-      "url": "vless://f3d543c5-f41b-46d7-85f8-d6f3ccefe280@188.116.27.6:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.sony.co.uk&fp=chrome&flow=xtls-rprx-vision&sid=1174&pbk=mprwTEsQ9nJ78qG7BJskAWXaVfDxeMHBkQHbReVfMnc&encryption=none#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-11-06T03:31:31.814Z"
-    },
-    {
-      "url": "vless://fc60147e-76b8-4bc5-b691-90b2da79e3d2@188.114.97.6:443?security=tls&type=ws&path=%2F138.2.74.219-28616&host=nautica-cff.kloningstrife002.workers.dev&packetEncoding=xudp&sni=nautica-cff.kloningstrife002.workers.dev&fp=unsafe&encryption=none#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-11-06T03:31:31.814Z"
-    },
-    {
-      "url": "vless://0de1d303-d7de-0001-8679-c4cb67e2e2cc@94.249.180.86:443?security=reality&type=tcp&packetEncoding=xudp&sni=amd.com&fp=chrome&flow=xtls-rprx-vision&sid=a696de84963656de&pbk=WWeAHWUVD-phmnjNJ823cer0c4CMIbEs08AhsuEZmDc&encryption=none#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-11-06T03:31:31.814Z"
     }
   ]
 }
