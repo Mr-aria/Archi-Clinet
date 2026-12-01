@@ -1,7 +1,49 @@
 {
-  "updated": "2026-12-01T18:46:38.454Z",
+  "updated": "2026-12-01T19:01:42.477Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://7dff1be7-b930vless://3716f057-f2d3-4924-8998-7a5729af7304@81.90.17.116:777?mode=gun&security=reality&encryption=none&pbk=gZOtLZfYWKRYVhsOy4Ks9-mxZRxRyQ3BTpSUOsKafyU&fp=chrome&type=grpc&sni=it.nvidia.com&sid=8a0cce76#%40V2ray_Alpha%F0%9F%8F%9E%EF%B8%8F1",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2026-12-01T19:01:39.375Z"
+    },
+    {
+      "url": "vless://37af0181-5598-4aad-a040-d926bcb65757@78.159.246.83:445?mode=gun&security=reality&encryption=none&pbk=VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA&fp=safari&type=grpc&serviceName=grpc&sni=passport.yandex.ru#%40V2ray_Alpha%F0%9F%8F%9E%EF%B8%8F%202",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2026-12-01T19:01:39.375Z"
+    },
+    {
+      "url": "vless://95580a09-cce7-4b62-af74-a514083ba9e4@31.77.144.255:8444?mode=auto&path=%2Fxh&security=reality&encryption=none&pbk=jgf0wWpgkEJZzu9wu45Ms33SNZpibtx507rpvzfz3mQ&type=xhttp&sni=www.amd.com&sid=635a76c25a4b1820#%40V2ray_Alpha%F0%9F%8F%9E%EF%B8%8F%203",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2026-12-01T19:01:39.375Z"
+    },
+    {
+      "url": "vless://95580a09-cce7-4b62-af74-a514083ba9e4@31.77.144.255:8444?mode=stream-one&path=%2Fxh&security=reality&encryption=none&pbk=jgf0wWpgkEJZzu9wu45Ms33SNZpibtx507rpvzfz3mQ&host=www.amd.com&fp=firefox&type=xhttp&sni=www.amd.com&sid=635a76c25a4b1820#%40V2ray_Alpha%F0%9F%8F%9E%EF%B8%8F%205",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2026-12-01T19:01:39.375Z"
+    },
+    {
+      "url": "trojan://t5ZTZ0bYgRLNmJKv-Wg2wmsMx21s6RhX@78.17.171.140:2053?path=%2F2fc2ec03a65d451dffa4592d68c43a29%3FTELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&security=tls&alpn=http%2F1.1&insecure=0&host=ra-p1.victorycloud.ru&type=ws&allowInsecure=0&sni=ra-p1.victorycloud.ru#%40V2ray_Alpha%F0%9F%8F%9E%EF%B8%8F%206",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2026-12-01T19:01:39.375Z"
+    },
+    {
+      "url": "vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@196.240.125.245:8443?security=tls&alpn=h2&encryption=none&insecure=0&headerType=none&fp=firefox&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=api-v1-6b09ce88.vmagnum.win#%40V2ray_Alpha%F0%9F%8F%9E%EF%B8%8F%208",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2026-12-01T19:01:39.375Z"
+    },
+    {
+      "url": "vless://3716f057-f2d3-4924-8998-7a5729af7304@81.90.17.116:777?mode=gun&security=reality&encryption=none&pbk=gZOtLZfYWKRYVhsOy4Ks9-mxZRxRyQ3BTpSUOsKafyU&fp=chrome&spx=%2Feeda1cd407bec81&type=grpc&sni=it.nvidia.com&sid=8a0cce76#%40V2ray_Alpha%F0%9F%8F%9E%EF%B8%8F%209",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2026-12-01T19:01:39.375Z"
+    },
     {
       "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.188.166.102:22222?encryption=none&security=none&type=tcp#(S103",
       "name": "PrivateVPNs",
@@ -29959,48 +30001,6 @@
       "name": "freakconfig",
       "source": "freakconfig",
       "date": "2026-11-07T12:01:41.062Z"
-    },
-    {
-      "url": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp5WmlQcnI0ODRPZFNZY2l2RFV2K1VJeWd3dnlXK0hRWXl0S3NJZ1R3OXRVPQ@130.49.189.158:43558#%40V2ray_Alpha%F0%9F%A7%8A%2010",
-      "name": "V2ray_Alpha",
-      "source": "V2ray_Alpha",
-      "date": "2026-11-07T11:45:31.454Z"
-    },
-    {
-      "url": "vless://6228ee5b-fe07-4ee5-8300-386cd004eb84@57.129.138.142:8080?security=reality&encryption=mlkem768x25519plus.native.0rtt.Guo_gNZWlSZKb4JcO9dTLxruZ9smPrxZlMsfZJOJEjI&pbk=itUb_lVoLPqG2cGs6vxsOaOImohnpXucmiaDm6_6iyU&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=icloud.com&sid=fe57#%40V2ray_Alpha%F0%9F%A7%8A%202",
-      "name": "V2ray_Alpha",
-      "source": "V2ray_Alpha",
-      "date": "2026-11-07T11:45:31.454Z"
-    },
-    {
-      "url": "trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@170.101.101.237:443?security=tls&insecure=0&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&type=tcp&allowInsecure=0&sni=cdn.explorecreativejobsandenhanceyourcareerportfolio.com#Tel%40MARAMBASHI%20%F0%9F%87%B3%F0%9F%87%B1",
-      "name": "MARAMBASHI",
-      "source": "MARAMBASHI",
-      "date": "2026-11-07T11:15:31.546Z"
-    },
-    {
-      "url": "ss://YWVzLTEyOC1nY206NGU1MDEzMzhhNmMwM2Q3NjI2ZjJmYTBlMDllZDY2ZDY@66.23.203.19:19690#Tel%40MARAMBASHI%20%F0%9F%87%B3%F0%9F%87%B1",
-      "name": "MARAMBASHI",
-      "source": "MARAMBASHI",
-      "date": "2026-11-07T11:15:31.546Z"
-    },
-    {
-      "url": "vless://a60da2ca-0abf-49f8-9dcb-156989d76ad2@92.42.201.155:14443?security=reality&encryption=none&pbk=mGTe1s-luknrPURs4KI4fjdCXZAq03f_-b7by6Dr-CI&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=node-slo04.rkitman.ru&sid=e204defc87a8949e#Tel%40MARAMBASHI%20%F0%9F%87%B3%F0%9F%87%B1",
-      "name": "MARAMBASHI",
-      "source": "MARAMBASHI",
-      "date": "2026-11-07T11:15:31.546Z"
-    },
-    {
-      "url": "vless://3bb97d46-789b-4229-88f6-9beb222a4137@83.147.246.12:443?security=reality&encryption=none&pbk=ZJlfiMh4ebjrTl2_kwAk_zXMAaCiwNS7yMd5XzlUgmI&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=yoy-api.bachidze.com#Tel%40MARAMBASHI%20%F0%9F%87%B3%F0%9F%87%B1",
-      "name": "MARAMBASHI",
-      "source": "MARAMBASHI",
-      "date": "2026-11-07T11:15:31.546Z"
-    },
-    {
-      "url": "vless://981c7ccc-2b17-473c-8358-7fd1d6eec1b4@129.101.100.126:8443?path=%2F%3FTELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI%3Fed%3D2560&security=tls&encryption=none&insecure=0&fp=firefox&type=ws&allowInsecure=0&sni=lte-v2-ws.gacvpn.site#Tel%40MARAMBASHI%20%F0%9F%87%B3%F0%9F%87%B1",
-      "name": "MARAMBASHI",
-      "source": "MARAMBASHI",
-      "date": "2026-11-07T11:15:31.546Z"
     }
   ]
 }
