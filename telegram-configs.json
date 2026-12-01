@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-01T06:31:33.950Z",
+  "updated": "2026-12-01T07:46:37.762Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://f71db281-a189-47f0-b6db-9909083d399d@zibanabz.jonsonvip.ir:8080?encryption=mlkem768x25519plus.native.0rtt._fFH4skXICMnTh4JT8Z-opz_fEPLVLD1w2NW3PN7tgQ&security=none&type=tcp&headerType=none#%DA%A9%D8%A7%D9%86%D9%81%DB%8C%DA%AF%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%20%40zibanabz",
+      "name": "ZibaNabz",
+      "source": "ZibaNabz",
+      "date": "2026-12-01T07:46:34.936Z"
+    },
+    {
+      "url": "vless://f71db281-a189-47f0-b6db-9909083d399d@zibanabz.jonsonvip.ir:8080?encryption=none&security=reality&type=tcp&headerType=none&flow=xtls-rprx-vision&path=%2F%40zibanabz%40zibanabz%40zibanabz&sni=ssh.webdade.com&fp=firefox&pbk=aiFPeLurQNAOYZhwdXsYwxCxBgw6qg8rt0UvdrdNPTY&sid=ed516450fce897dd#%DA%A9%D8%A7%D9%86%D9%81%DB%8C%DA%AF%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%20%40zibanabz",
+      "name": "ZibaNabz",
+      "source": "ZibaNabz",
+      "date": "2026-12-01T07:46:34.936Z"
+    },
+    {
+      "url": "vless://f71db281-a189-47f0-b6db-9909083d399d@zibanabz.jonsonvip.ir:3939?encryption=none&security=reality&type=tcp&headerType=none&flow=xtls-rprx-vision&path=%2F%40zibanabz&sni=ai.android&fp=firefox&pbk=dnnN66V_xqEbGoG5P8E_Zqk3TaZt2lM4SI9N7Ana7FA&sid=d9a2600fdecd7be2&spx=%2F16504cba99195d6#%DA%A9%D8%A7%D9%86%D9%81%DB%8C%DA%AF%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%20%40zibanabz",
+      "name": "ZibaNabz",
+      "source": "ZibaNabz",
+      "date": "2026-12-01T07:46:34.936Z"
+    },
     {
       "url": "ss://YWVzLTI1Ni1nY206RGdNeXdYS3FvakhYZXVYWThoT0phWUdQRmNqd2VDSUplRDVjZGcvY1VVWT0=@213.176.92.148:4064",
       "name": "nofiltering2",
@@ -29983,24 +30001,6 @@
       "name": "proxy_mtm",
       "source": "proxy_mtm",
       "date": "2026-11-06T17:16:39.706Z"
-    },
-    {
-      "url": "vless://3a069643-04d5-41ef-ad0f-2b1b28e86340@199.232.78.159:443?pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=%2F%3Fmtmvpn---mtmvpn---mtmvpn---mtmvpn---mtmvpn---mtmvpn---mtmvpn---mtmvpn---mtmvpn---mtmvpn&security=tls&encryption=none&insecure=0&host=looabturkeyeoijji.global.ssl.fastly.net.&type=ws&allowInsecure=0&sni=community.fastly.steamstatic.com#",
-      "name": "proxy_mtm",
-      "source": "proxy_mtm",
-      "date": "2026-11-06T17:16:39.706Z"
-    },
-    {
-      "url": "vless://43b9eacf-c9dc-4b74-b861-7cec36e2937a@199.232.78.159:443?pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=%2F%3Fmtmvpn---mtmvpn---mtmvpn---mtmvpn---mtmvpn---mtmvpn---mtmvpn---mtmvpn---mtmvpn---mtmvpn&security=tls&encryption=none&insecure=0&host=canadaboijji.global.ssl.fastly.net&type=ws&allowInsecure=0&sni=community.fastly.steamstatic.com#Telegram%20%40mtmvpn%20",
-      "name": "proxy_mtm",
-      "source": "proxy_mtm",
-      "date": "2026-11-06T17:16:39.706Z"
-    },
-    {
-      "url": "vless://b424e348-304d-4971-b45f-4b9fceecbead@199.232.78.159:443?pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=%2F%3Fmtmvpn---mtmvpn---mtmvpn---mtmvpn---mtmvpn&security=tls&encryption=none&insecure=0&host=looabnetheroijji.global.ssl.fastly.net.&type=ws&allowInsecure=0&sni=community.fastly.steamstatic.com#",
-      "name": "proxy_mtm",
-      "source": "proxy_mtm",
-      "date": "2026-11-06T16:46:33.173Z"
     }
   ]
 }
