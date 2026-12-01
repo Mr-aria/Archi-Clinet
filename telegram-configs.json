@@ -1,7 +1,31 @@
 {
-  "updated": "2026-12-01T19:15:35.665Z",
+  "updated": "2026-12-01T19:31:38.346Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@23.166.88.127:19999#%40V2ray_Alpha%F0%9F%8C%B0%204",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2026-12-01T19:31:35.016Z"
+    },
+    {
+      "url": "vless://4e580246-973d-415f-a654-93c0b16a7bad@167.233.191.215:443?security=reality&encryption=none&pbk=qKhdMepeTll50KiIdMKTtwHyRk3zd3-tqNtYQWNthXU&headerType=none&fp=chrome&spx=%2Ff8547cde1050ea1&type=tcp&sni=tgju.org&sid=dba1f8edd6af02b9#%40V2ray_Alpha%F0%9F%8C%B0%203",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2026-12-01T19:31:35.016Z"
+    },
+    {
+      "url": "vless://e3b4183a-a631-4afa-ba34-e092ed662b6c@89.124.93.128:443?security=reality&encryption=none&pbk=12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=data5.inboxlv.app#%40V2ray_Alpha%F0%9F%8C%B0%201",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2026-12-01T19:31:35.016Z"
+    },
+    {
+      "url": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.162:443#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-01T19:31:34.683Z"
+    },
     {
       "url": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpTV0JKMmVPQ3JMSmtBQUE@136.176.66.193:443#@ICV2RAY",
       "name": "icv2ray",
@@ -29977,30 +30001,6 @@
       "name": "Farah_VPN",
       "source": "Farah_VPN",
       "date": "2026-11-07T13:15:32.561Z"
-    },
-    {
-      "url": "trojan://gHQP0D7D15@104.16.186.130:2053?path=%2F&security=tls&fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%22tlshello%22%2C%20%22lengths%22%3A%20%5B%220%22%2C%20%22104%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%220%22%5D%2C%20%22maxSplit%22%3A%20%220%22%7D%7D%2C%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%221-1%22%2C%20%22lengths%22%3A%20%5B%22114%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%221%22%5D%2C%20%22maxSplit%22%3A%20%2211%22%7D%7D%5D%7D&insecure=0&host=marvdasht.phonecomparisonblog.org&fp=unsafe&type=ws&allowInsecure=0&sni=marvdasht.phonecomparisonblog.org#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-11-07T13:15:32.561Z"
-    },
-    {
-      "url": "trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@15.235.184.127:443?security=tls&headerType=none&type=tcp&allowInsecure=0&sni=exploredigitaljobplatformandfindonlinework.com#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-11-07T13:15:32.561Z"
-    },
-    {
-      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.188.138.209:22222?encryption=none&security=none&type=tcp#(S104",
-      "name": "PrivateVPNs",
-      "source": "PrivateVPNs",
-      "date": "2026-11-07T13:00:33.920Z"
-    },
-    {
-      "url": "vless://42a64b9a-ab79-4094-8656-30366a7c2ea3@13.143.167.154:443?security=reality&encryption=none&pbk=Y2uyTCt5ofoFht6Xl-55dBPCBUiYi1fFTVcmZtoiqFw&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=pl-balancer.peregrine-sub.net#%F0%9F%87%BA%F0%9F%87%B8%40FreakConfig",
-      "name": "freakconfig",
-      "source": "freakconfig",
-      "date": "2026-11-07T12:01:41.062Z"
     }
   ]
 }
