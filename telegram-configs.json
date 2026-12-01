@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-01T17:45:32.776Z",
+  "updated": "2026-12-01T18:00:35.185Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.219:8080#%F0%9F%87%B3%F0%9F%87%B1%40FreakConfig",
+      "name": "freakconfig",
+      "source": "freakconfig",
+      "date": "2026-12-01T18:00:29.492Z"
+    },
+    {
+      "url": "vless://295c769e-d485-444e-90ff-b73dcae1aed9@sable35.fars-remen.ir:18799?security=none&encryption=mlkem768x25519plus.native.0rtt.k00AhHBfdHEQKWVGxGMWbeZ48T7z41HMallXIX9jw3k&host=play.google.com&headerType=http&type=tcp#%F0%9F%87%B9%F0%9F%87%B7%40FreakConfig",
+      "name": "freakconfig",
+      "source": "freakconfig",
+      "date": "2026-12-01T18:00:29.492Z"
+    },
+    {
+      "url": "vless://67f172ad-4f6d-4319-8a75-f0b5cdf17588@homestead-walloping.sports-streams.org:443?mode=auto&path=%2F&security=reality&encryption=none&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM&host=samoanews.com&fp=chrome&type=xhttp&sni=samoanews.com#%F0%9F%87%B9%F0%9F%87%B7%40FreakConfig",
+      "name": "freakconfig",
+      "source": "freakconfig",
+      "date": "2026-12-01T18:00:29.492Z"
+    },
     {
       "url": "vless://890133c8-258c-4a90-8ffd-5e0969ccc7d5@217.60.30.51:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=o6eT_tu59qsEdh0M1ZHIKGmqhwfOJn26504U_1F0xQM&security=reality&sid=def7804cfaccddd9&sni=detwo.growmart.site&type=tcp#%F0%9F%9A%A661@oneclickvpnkeys",
       "name": "oneclickvpnkeys",
@@ -29980,24 +29998,6 @@
     },
     {
       "url": "trojan://6cddea99-9b18-4d42-8638-131bd9f5374f@jp1.8b1c7c70-ecf1-6891-9fa7-68a86662f902.cheathub.net:443?allowInsecure=1#%F0%9F%9A%A94@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-11-07T07:16:41.756Z"
-    },
-    {
-      "url": "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@79.182.70.232:443?encryption=none&fp=&pbk=l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs&security=reality&sid=361d0dd59c70516f&sni=5d0319t.nl7.h1clayd.click&type=tcp#%F0%9F%9A%A95@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-11-07T07:16:41.756Z"
-    },
-    {
-      "url": "vless://90157e25-cee1-4217-921e-91f300bc1a24@novonl.subv.ru:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=1vSZjvhZO01oAEH3b7eebR1qF5dLU1Dq2E7xu8pwGSs&security=reality&sid=428ef87fd47a3a32&sni=golos.mail.ru&type=tcp#%F0%9F%9A%A96@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-11-07T07:16:41.756Z"
-    },
-    {
-      "url": "vless://58bd14df-fbd9-42e1-ab9b-0513dab9e6cc@79.141.164.83:443?encryption=none&fp=&pbk=pR39Vv5qhk8r6akOicoy6mMs4-ppSWUez8MyAXG7wwQ&security=reality&serviceName=neurex&sid=27350908de933e09&sni=nlb.kosmosapp.net&type=grpc#%F0%9F%9A%A97@oneclickvpnkeys",
       "name": "oneclickvpnkeys",
       "source": "oneclickvpnkeys",
       "date": "2026-11-07T07:16:41.756Z"
