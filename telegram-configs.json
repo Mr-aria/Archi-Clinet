@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-01T18:45:32.943Z",
+  "updated": "2026-12-01T18:46:38.454Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.188.166.102:22222?encryption=none&security=none&type=tcp#(S103",
+      "name": "PrivateVPNs",
+      "source": "PrivateVPNs",
+      "date": "2026-12-01T18:46:35.526Z"
+    },
     {
       "url": "vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.96:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&headerType=&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn&sid=01#",
       "name": "V2ray_official",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://981c7ccc-2b17-473c-8358-7fd1d6eec1b4@129.101.100.126:8443?path=%2F%3FTELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI%3Fed%3D2560&security=tls&encryption=none&insecure=0&fp=firefox&type=ws&allowInsecure=0&sni=lte-v2-ws.gacvpn.site#Tel%40MARAMBASHI%20%F0%9F%87%B3%F0%9F%87%B1",
-      "name": "MARAMBASHI",
-      "source": "MARAMBASHI",
-      "date": "2026-11-07T11:15:31.546Z"
-    },
-    {
-      "url": "vless://fafc7c16-f890-45ee-a856-02df225172dd@201.58.181.231:4443?security=reality&encryption=none&pbk=kn7Lh0yi6CYrHW5KpiQrfrs9FED-mbbEEKgOoiDkx2M&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=www.kinopoisk.ru&sid=858affa9443ebac6#Tel%40MARAMBASHI%20%F0%9F%87%B3%F0%9F%87%B1",
       "name": "MARAMBASHI",
       "source": "MARAMBASHI",
       "date": "2026-11-07T11:15:31.546Z"
