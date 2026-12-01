@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-01T18:15:33.338Z",
+  "updated": "2026-12-01T18:16:40.333Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://f77d0085-9b57-448f-9e5e-284a153bdcf8@ir5.mobileemdad.top:443?security=reality&encryption=none&pbk=PjR-SM4fOm2fY4mTqWoqZDRyxontvpailM0gBqUxlUQ&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=play.google.com&sid=9ed2fa#Telegram%20%40mtmvpn%20",
+      "name": "proxy_mtm",
+      "source": "proxy_mtm",
+      "date": "2026-12-01T18:16:37.622Z"
+    },
+    {
+      "url": "vless://f77d0085-9b57-448f-9e5e-284a153bdcf8@esg.cryo-networks.com:443?security=reality&encryption=none&pbk=tIQQp41fRrliguh9hOjPdKHkR5P_tFHqfhpHU_SKazc&headerType=none&fp=edge&type=tcp&flow=xtls-rprx-vision&sni=graphs.4cdn.de&sid=eb11f7630faaaf60#Telegram%20%40mtmvpn%20",
+      "name": "proxy_mtm",
+      "source": "proxy_mtm",
+      "date": "2026-12-01T18:16:37.622Z"
+    },
     {
       "url": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.156:8080#",
       "name": "V2ray_official",
@@ -29989,18 +30001,6 @@
       "name": "mehrosaboran",
       "source": "mehrosaboran",
       "date": "2026-11-07T09:31:32.157Z"
-    },
-    {
-      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@3.10.167.203:22222?encryption=none&security=none&type=tcp#(S102",
-      "name": "PrivateVPNs",
-      "source": "PrivateVPNs",
-      "date": "2026-11-07T09:30:29.936Z"
-    },
-    {
-      "url": "vless://db80088c-32a1-4cb8-a907-0f3cb7844152@185.236.20.222:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=lXCVb-MY5dJqMUw6xvkuPbi0idyfF-OkSY_6GpOovVI&security=reality&sid=9f05c35b73b47d53&sni=nl4.japancase.site&type=tcp#%F0%9F%9A%A931@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-11-07T09:16:34.183Z"
     }
   ]
 }
