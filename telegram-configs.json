@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-01T08:01:36.803Z",
+  "updated": "2026-12-01T08:30:30.785Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://3dd66821-7091-49b5-96c1-32e97f9a8951@87.58.203.19:8443?security=reality&encryption=none&pbk=FdZlh9FC4ay9OGnKG6K_iNqhz1I3tWDfNZhxrDYuQl8&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=nl8.zelviroi.org&sid=7da3ba09a037e956#%40mehrosaboran",
+      "name": "mehrosaboran",
+      "source": "mehrosaboran",
+      "date": "2026-12-01T08:30:30.096Z"
+    },
+    {
+      "url": "hysteria2://71rv8razg7dylovi@128.140.7.223:30000?security=tls&obfs=salamander&obfs-password=ovhugc2itg9w5jyx&insecure=0&sni=dash.mahdighofran.xyz#%40mehrosaboran",
+      "name": "mehrosaboran",
+      "source": "mehrosaboran",
+      "date": "2026-12-01T08:30:30.096Z"
+    },
     {
       "url": "vless://c514a68a-3386-44ff-a2fe-ace2de9fb204@leviko-us2619.shopingggg.ir:2083?&security=tls&fp=firefox&sni=onecloudstream.com&type=ws&headerType=none&host=leviko-us2619.shopingggg.ir&path=%2Fvless-ws#",
       "name": "Farah_VPN",
@@ -29989,18 +30001,6 @@
       "name": "MARAMBASHI",
       "source": "MARAMBASHI",
       "date": "2026-11-06T17:31:32.816Z"
-    },
-    {
-      "url": "vless://ca4cb252-3fcb-4937-9d08-c39683e46e42@136.0.197.99:49520?security=reality&encryption=none&pbk=c4S7RKiXGJElV2F5_cPCUc_NDZzjpcPHTEs-OwO6A2c&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=www.ebay.com#Tel%40MARAMBASHI%20%F0%9F%87%AB%F0%9F%87%B7",
-      "name": "MARAMBASHI",
-      "source": "MARAMBASHI",
-      "date": "2026-11-06T17:31:32.816Z"
-    },
-    {
-      "url": "trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@167.88.61.52:443?security=tls&insecure=0&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=courses.browseseniorrolesandenhanceyourcareertoday.com#Tel%40MARAMBASHI%20%F0%9F%87%AB%F0%9F%87%B7",
-      "name": "MARAMBASHI",
-      "source": "MARAMBASHI",
-      "date": "2026-11-06T17:31:32.815Z"
     }
   ]
 }
