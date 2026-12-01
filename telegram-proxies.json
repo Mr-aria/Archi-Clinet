@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-01T10:00:32.759Z",
-  "count": 2748,
+  "updated": "2026-12-01T10:46:41.989Z",
+  "count": 2749,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=rain.mur-mur.cv.&port=6600&secret=1320PuNyHw_LQKT_Y7XNJw",
+      "name": "MyPoroxy",
+      "source": "MyPoroxy",
+      "date": "2026-12-01T10:46:30.739Z"
+    },
     {
       "url": "https://t.me/proxy?server=jadaid.pspro9.co.uk&port=4455&secret=dd104462821249bd7ac519130220c25d09",
       "name": "ProxyMTProto",
