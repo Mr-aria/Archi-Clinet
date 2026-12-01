@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-01T02:31:42.172Z",
-  "count": 2745,
+  "updated": "2026-12-01T07:30:34.998Z",
+  "count": 2747,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=bastani.mikham.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-01T07:30:30.142Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=chai.mikham.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-01T07:30:30.142Z"
+    },
     {
       "url": "https://t.me/proxy?server=FaJan.goalir.co.uk&port=9443&secret=YyEEgYdJXfrFmgMCIMJdjjAB",
       "name": "v2ryNG01",
