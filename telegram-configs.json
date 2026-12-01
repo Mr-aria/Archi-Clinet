@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-01T20:15:32.242Z",
+  "updated": "2026-12-01T20:16:38.176Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.224.229.184:22222?encryption=none&security=none&type=tcp#(S104",
+      "name": "PrivateVPNs",
+      "source": "PrivateVPNs",
+      "date": "2026-12-01T20:16:35.088Z"
+    },
     {
       "url": "vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@45.86.158.248:443?encryption=none&fp=&mode=auto&path=%2F405a9161442e&pbk=_NYsDQ9L1VzkIq24rFHS6jhqZS-0MoWnH1niOwlon1U&security=reality&sid=5f848932f8ec5dcd&sni=878a3bx.pl17.h1clayd.shop&type=xhttp#%F0%9F%9A%A691@oneclickvpnkeys",
       "name": "oneclickvpnkeys",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://e60f4255-3cf2-483b-b6d3-3e302f431ef3@176.122.188.184:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&fp=ios&sni=portal.citygrainla.com&pbk=BlSccfT5tvDIOS7v9VaPd0ulUNhUdvlMjGiNzDNDUHE&sid=051f20c2344a2dfd#%E2%9A%A1%EF%B8%8F%20@V2rayng_Fast%20%F0%9F%87%BA%F0%9F%87%B8",
-      "name": "V2rayng_Fast",
-      "source": "V2rayng_Fast",
-      "date": "2026-11-07T14:46:33.191Z"
-    },
-    {
-      "url": "vless://33751cb1-43ea-458c-8dc5-0b8993746bce@199.232.249.131:443?encryption=none&type=ws&host=copy_az_channel_NUFiLTER_17i.global.ssl.fastly.net.&path=/?Telegram—mtmvpn—mtmvpn—mtmvpn—mtmvpn&security=tls&sni=cdn.akamai.steamstatic.com&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e#%E2%9A%A1%EF%B8%8F%20@V2rayng_Fast%20%F0%9F%87%BA%F0%9F%87%B8",
       "name": "V2rayng_Fast",
       "source": "V2rayng_Fast",
       "date": "2026-11-07T14:46:33.191Z"
