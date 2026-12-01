@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-01T07:46:37.762Z",
+  "updated": "2026-12-01T08:01:36.803Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://c514a68a-3386-44ff-a2fe-ace2de9fb204@leviko-us2619.shopingggg.ir:2083?&security=tls&fp=firefox&sni=onecloudstream.com&type=ws&headerType=none&host=leviko-us2619.shopingggg.ir&path=%2Fvless-ws#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-01T08:01:33.814Z"
+    },
     {
       "url": "vless://f71db281-a189-47f0-b6db-9909083d399d@zibanabz.jonsonvip.ir:8080?encryption=mlkem768x25519plus.native.0rtt._fFH4skXICMnTh4JT8Z-opz_fEPLVLD1w2NW3PN7tgQ&security=none&type=tcp&headerType=none#%DA%A9%D8%A7%D9%86%D9%81%DB%8C%DA%AF%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%20%40zibanabz",
       "name": "ZibaNabz",
@@ -29995,12 +30001,6 @@
       "name": "MARAMBASHI",
       "source": "MARAMBASHI",
       "date": "2026-11-06T17:31:32.815Z"
-    },
-    {
-      "url": "vless://d40d524e-fb95-48be-99b4-8eb252aebd83@199.232.78.159:443?pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=%2F%3Fmtmvpn---mtmvpn---mtmvpn---mtmvpn---mtmvpn---mtmvpn---mtmvpn---mtmvpn---mtmvpn---mtmvpn&security=tls&encryption=none&insecure=0&host=frenchanjaai.global.ssl.fastly.net&type=ws&allowInsecure=0&sni=community.fastly.steamstatic.com#",
-      "name": "proxy_mtm",
-      "source": "proxy_mtm",
-      "date": "2026-11-06T17:16:39.706Z"
     }
   ]
 }
