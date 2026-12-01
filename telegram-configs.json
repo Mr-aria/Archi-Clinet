@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-01T10:46:34.279Z",
+  "updated": "2026-12-01T11:00:32.381Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.111.38.72:19999#%F0%9F%87%BA%F0%9F%87%B8%40FreakConfig",
+      "name": "freakconfig",
+      "source": "freakconfig",
+      "date": "2026-12-01T11:00:28.853Z"
+    },
+    {
+      "url": "vless://c297349a-02e0-435e-99e9-d6364cba6afd@tr.subscriptionservice.ir:8443?security=&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com&headerType=http&type=tcp#%F0%9F%87%B9%F0%9F%87%B7%40FreakConfig",
+      "name": "freakconfig",
+      "source": "freakconfig",
+      "date": "2026-12-01T11:00:28.853Z"
+    },
     {
       "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.224.42.45:22222?encryption=none&security=none&type=tcp#(S103",
       "name": "PrivateVPNs",
@@ -29986,18 +29998,6 @@
     },
     {
       "url": "vmess://5c040f1d-45db-43bd-8d46-e4950e433735@162.251.60.97:1270?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp#%F0%9F%A7%AB95@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-11-06T19:15:32.450Z"
-    },
-    {
-      "url": "vless://2dacc738-5720-4824-b8bc-e3db57596ba7@178.94.25.73:10443?encryption=none&security=none&type=tcp#%F0%9F%A7%AB96@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-11-06T19:15:32.450Z"
-    },
-    {
-      "url": "vmess://5c040f1d-45db-43bd-8d46-e4950e433735@162.251.62.42:1270?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp#%F0%9F%A7%AB97@oneclickvpnkeys",
       "name": "oneclickvpnkeys",
       "source": "oneclickvpnkeys",
       "date": "2026-11-06T19:15:32.450Z"
