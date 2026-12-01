@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-01T12:30:33.625Z",
+  "updated": "2026-12-01T12:46:37.469Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.38.236.77:22222?encryption=none&security=none&type=tcp#(S104",
+      "name": "PrivateVPNs",
+      "source": "PrivateVPNs",
+      "date": "2026-12-01T12:46:35.110Z"
+    },
     {
       "url": "vless://4fe4a4ad-0150-44da-91ca-8a804163726a@ipfast.kingmna.com:443?pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=%2F%3FTelegram---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24%2F&security=tls&encryption=none&insecure=0&host=polandboijji.global.ssl.fastly.net&type=ws&allowInsecure=0&sni=community.fastly.steamstatic.com#%F0%9F%87%B5%F0%9F%87%B1%40FreakConfig",
       "name": "freakconfig",
@@ -29995,12 +30001,6 @@
       "name": "Farah_VPN",
       "source": "Farah_VPN",
       "date": "2026-11-06T21:31:44.693Z"
-    },
-    {
-      "url": "vless://8bac7917-b4d2-4338-bbfc-5d47bda8c5ab@213.182.201.18:3090?encryption=none&security=none&type=grpc&serviceName=vless&mode=multi#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-11-06T21:31:44.692Z"
     }
   ]
 }
