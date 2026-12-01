@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-01T07:30:34.998Z",
-  "count": 2747,
+  "updated": "2026-12-01T10:00:32.759Z",
+  "count": 2748,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=jadaid.pspro9.co.uk&port=4455&secret=dd104462821249bd7ac519130220c25d09",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-01T10:00:29.518Z"
+    },
     {
       "url": "https://t.me/proxy?server=bastani.mikham.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
       "name": "ProxyMTProto",
