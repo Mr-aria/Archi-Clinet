@@ -1,7 +1,37 @@
 {
-  "updated": "2026-12-02T17:46:33.643Z",
-  "count": 2829,
+  "updated": "2026-12-02T18:15:36.268Z",
+  "count": 2834,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=85-133-233-108.sslip.io&port=2083&secret=dd74b45099b0c6151f6a19bd50d0e23d3d",
+      "name": "V2rayng_Fast",
+      "source": "V2rayng_Fast",
+      "date": "2026-12-02T18:15:34.857Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=85-133-233-108.sslip.io&port=2083&secret=dd9c01115a2519ee30ae7680980dc8c7ec",
+      "name": "V2rayng_Fast",
+      "source": "V2rayng_Fast",
+      "date": "2026-12-02T18:15:34.857Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=85-133-233-108.sslip.io&port=2083&secret=dd5d203617b72f1fb51ac81c8fcfa517be",
+      "name": "V2rayng_Fast",
+      "source": "V2rayng_Fast",
+      "date": "2026-12-02T18:15:34.857Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=85-133-233-108.sslip.io&port=2083&secret=dd0d7d3d0683aab1a05aff6dc8cd715dee",
+      "name": "V2rayng_Fast",
+      "source": "V2rayng_Fast",
+      "date": "2026-12-02T18:15:34.857Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=85-133-233-108.sslip.io&port=2083&secret=dd18aa0efb86c13147893df8ea6af2be37",
+      "name": "V2rayng_Fast",
+      "source": "V2rayng_Fast",
+      "date": "2026-12-02T18:15:34.857Z"
+    },
     {
       "url": "https://t.me/proxy?server=rain.Mur-Mur.cv.&port=6600&secret=1320PuNyHw_LQKT_Y7XNJw",
       "name": "MyPoroxy",
