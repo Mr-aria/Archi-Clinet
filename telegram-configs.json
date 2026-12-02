@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-02T20:45:35.974Z",
+  "updated": "2026-12-02T21:00:33.145Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://442a3ff4-fa21-45b8-b043-5f20cac365c0@5.222.38.50:4680?mode=auto&path=%2F%3FTelegram---mehrosaboran&security=reality&alpn=h3%2Ch2%2Chttp%2F1.1&encryption=mlkem768x25519plus.native.0rtt.4a_Jxqlbd5fyAvoUrwVy3sYbIiKe38d5MXfecwBc1EE&pbk=MLHfoPXVTlNVdyNlWs_m7WwCMwEFGsJfiKYXKp4Ex1E&host=germanyvaslll.tulnaro.ir&fp=chrome&type=xhttp&sni=germanyvaslll.tulnaro.ir&sid=6124c31616e6e29f#%40mehrosaboran",
+      "name": "mehrosaboran",
+      "source": "mehrosaboran",
+      "date": "2026-12-02T21:00:32.401Z"
+    },
     {
       "url": "vless://f961f022-999a-4ab0-b875-d19c03ad2c1c@196.240.125.18:8443?security=tls&encryption=none&insecure=0&headerType=none&fp=firefox&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=api-v1-6b0eb825.vmagnum.win#@ICV2RAY",
       "name": "icv2ray",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vmess://eyJhZGQiOiJ0LmNubWpjbi5jeW91IiwiYWlkIjowLCJob3N0IjoiYmMzNWRkOGY5YmI0NzhmZGYyNzg1NjgxNWE2ZDFkYzgubW9iZ3NsYi50YmNhY2hlLmNvbSIsImlkIjoiNTIyYmY4MzItY2I5NC00NTg4LWJiNGUtYTU3OGQxZjcyNjAzIiwibmV0Ijoid3MiLCJwYXRoIjoiLyIsInBvcnQiOjE2NjMyLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoibm9uZSIsInR5cGUiOiJub25lIiwidiI6IjIiLCJwcyI6Ilx1ZDgzY1x1ZGRlZFx1ZDgzY1x1ZGRmMCBKb2luK1RlbGVncmFtOkBGYXJhaF9WUE4gXHVkODNjXHVkZGVkXHVkODNjXHVkZGYwIiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZX0=",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-11-08T11:45:31.937Z"
-    },
-    {
-      "url": "ss://YWVzLTI1Ni1nY206ZG9uZ3RhaXdhbmcuY29t@137.175.73.178:35678#",
       "name": "Farah_VPN",
       "source": "Farah_VPN",
       "date": "2026-11-08T11:45:31.937Z"
