@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-02T04:31:35.809Z",
+  "updated": "2026-12-02T04:45:34.791Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://e47a6dd6-77ba-4752-9c26-0ae8e7d51e72@66.90.92.93:443/?type=tcp&encryption=none&flow=&security=tls&sni=slopworks.co.uk&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA2%40exclavevpn",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-02T04:45:34.394Z"
+    },
     {
       "url": "ss://YWVzLTI1Ni1nY206cEtFVzhKUEJ5VFZUTHRN@38.54.59.102:443#",
       "name": "Farah_VPN",
@@ -29995,12 +30001,6 @@
       "name": "PrivateVPNs",
       "source": "PrivateVPNs",
       "date": "2026-11-07T16:30:29.998Z"
-    },
-    {
-      "url": "vless://c16e8cdb-65dd-4049-bc65-14c051b8a6c6@2.26.251.236:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=1iVMMhJZgXHRY7tRlR-1kypF0YeaBcB7EjcfHRsYZX4&security=reality&sid=4ff31b18d1bd8227&sni=mental-deprivation.ru&type=tcp#%F0%9F%9A%A961@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-11-07T15:46:32.130Z"
     }
   ]
 }
