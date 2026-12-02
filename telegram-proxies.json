@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-01T22:02:14.843Z",
-  "count": 2798,
+  "updated": "2026-12-02T05:30:32.350Z",
+  "count": 2799,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=event.iaubpanel.info&port=8443&secret=1603010200010001fc030386e24c3add",
+      "name": "YamYamProxy",
+      "source": "YamYamProxy",
+      "date": "2026-12-02T05:30:29.928Z"
+    },
     {
       "url": "https://t.me/proxy?server=mahditst2.goalir.co.uk&port=8443&secret=TcdgNgKloiUytfrFmgMCIMJdjjRueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
       "name": "v2ryNG01",
