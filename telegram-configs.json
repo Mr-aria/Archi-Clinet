@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-02T01:31:43.155Z",
+  "updated": "2026-12-02T02:31:41.038Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://d1ae5c78-3b70-40e6-899d-9f3650208368@grimness-backlogs.cdn-content.com:443?&security=tls&fp=chrome&alpn=http%2F1.1&sni=grimness-backlogs.cdn-content.com&type=ws&headerType=none&host=grimness-backlogs.cdn-content.com&path=%2Fws#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-02T02:31:37.567Z"
+    },
+    {
+      "url": "vless://ebdfaf99-41d8-4e48-8196-d54510ffb556@45.129.242.56:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=YURKlEQ3rap4KOXXGsVFZyYev2oDU2gCEbNTXPdKWRY&sid=abcdef&type=tcp&headerType=none#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-02T02:31:37.567Z"
+    },
     {
       "url": "vless://5f11c240-89df-494c-9c81-8b619023bb58@789156.xyz:443?sni=789156.xyz&type=ws&host=789156.xyz&path=/fp=chromefp=chrome&security=tls#",
       "name": "Farah_VPN",
@@ -29986,18 +29998,6 @@
     },
     {
       "url": "vmess://f8c8dc3d-0d37-46b0-8b34-a7232882fcfe@67.220.85.46:18000?encryption=auto&security=none&type=tcp#%F0%9F%9A%A964@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-11-07T15:46:32.130Z"
-    },
-    {
-      "url": "vless://af185070-7170-46a8-b1e9-d61a035f4691@147.45.104.86:7443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=KbjX7IJnVtwq2USeRmLgXzACOtFCiA5lnsXhIFOX3ho&security=reality&sid=a7eb8a4e&sni=max.ru&type=tcp#%F0%9F%9A%A965@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-11-07T15:46:32.130Z"
-    },
-    {
-      "url": "vless://a35c508f-4d5d-4531-842e-6e9d43c762c0@swo2.nexfile.net:4443?allowInsecure=1&encryption=none&fp=chrome&host=swo2.nexfile.net&mode=auto&path=%2Fapi%2Fv1%2Fsync%2F&security=tls&sni=swo2.nexfile.net&type=xhttp#%F0%9F%9A%A966@oneclickvpnkeys",
       "name": "oneclickvpnkeys",
       "source": "oneclickvpnkeys",
       "date": "2026-11-07T15:46:32.130Z"
