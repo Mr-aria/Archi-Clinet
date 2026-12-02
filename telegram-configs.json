@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-02T05:01:39.671Z",
+  "updated": "2026-12-02T05:31:39.064Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0=@47.254.149.216:443#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-02T05:31:36.458Z"
+    },
     {
       "url": "vless://ae63fc82-33cf-4e57-abf1-431067ee54ff@179.254.166.8:443?sni=rankbackoff.cleanfoodshop.org&type=grpc&serviceName=/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/&fp=firefox&security=tls#",
       "name": "Farah_VPN",
@@ -29995,12 +30001,6 @@
       "name": "outline_vpn",
       "source": "outline_vpn",
       "date": "2026-11-07T18:15:30.300Z"
-    },
-    {
-      "url": "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@163.245.42.56:443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=mother-earth.fyi#Tel%40MARAMBASHI%20%F0%9F%A9%B5",
-      "name": "MARAMBASHI",
-      "source": "MARAMBASHI",
-      "date": "2026-11-07T17:45:33.747Z"
     }
   ]
 }
