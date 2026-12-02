@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-02T21:01:38.337Z",
+  "updated": "2026-12-02T22:31:40.887Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vmess://eyJhZGQiOiIxNzIuMTExLjM2LjI1MyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiJcdWQ4M2NcdWRkZmFcdWQ4M2NcdWRkZjggSm9pbitUZWxlZ3JhbTpARmFyYWhfVlBOIFx1ZDgzY1x1ZGRmYVx1ZDgzY1x1ZGRmOCIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlfQ==",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-02T22:31:38.188Z"
+    },
     {
       "url": "vless://d6f86ea2-e932-4ee8-aa54-e5203d42c173@31.58.212.76:8443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=frames.larchstatic.com&fp=chrome&pbk=wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM&sid=8c5d1aac44870976&type=tcp&headerType=none#",
       "name": "Farah_VPN",
@@ -29995,12 +30001,6 @@
       "name": "oneclickvpnkeys",
       "source": "oneclickvpnkeys",
       "date": "2026-11-08T12:16:31.097Z"
-    },
-    {
-      "url": "vmess://eyJhZGQiOiJ0LmNubWpjbi5jeW91IiwiYWlkIjowLCJob3N0IjoiYmMzNWRkOGY5YmI0NzhmZGYyNzg1NjgxNWE2ZDFkYzgubW9iZ3NsYi50YmNhY2hlLmNvbSIsImlkIjoiNTIyYmY4MzItY2I5NC00NTg4LWJiNGUtYTU3OGQxZjcyNjAzIiwibmV0Ijoid3MiLCJwYXRoIjoiLyIsInBvcnQiOjE2NjMyLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoibm9uZSIsInR5cGUiOiJub25lIiwidiI6IjIiLCJwcyI6Ilx1ZDgzY1x1ZGRlZFx1ZDgzY1x1ZGRmMCBKb2luK1RlbGVncmFtOkBGYXJhaF9WUE4gXHVkODNjXHVkZGVkXHVkODNjXHVkZGYwIiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZX0=",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-11-08T11:45:31.937Z"
     }
   ]
 }
