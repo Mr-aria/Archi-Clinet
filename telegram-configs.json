@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-03T10:01:37.141Z",
+  "updated": "2026-12-03T10:46:32.425Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.188.109.188:22222?encryption=none&security=none&type=tcp#(S103",
+      "name": "PrivateVPNs",
+      "source": "PrivateVPNs",
+      "date": "2026-12-03T10:46:30.326Z"
+    },
     {
       "url": "vless://d6f86ea2-e932-4ee8-aa54-e5203d42c173@217.60.57.76:8443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=glyphs.larchstatic.com&fp=chrome&pbk=17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM&sid=c41e35299956dfb4&type=tcp&headerType=none&host=glyphs.larchstatic.com&path=%2F#",
       "name": "Farah_VPN",
@@ -29995,12 +30001,6 @@
       "name": "proxy_mtm",
       "source": "proxy_mtm",
       "date": "2026-11-08T16:30:32.149Z"
-    },
-    {
-      "url": "hysteria2://YV1sd3tfCZngTtnvRmy7@206.189.229.48:443/?insecure=1&obfs=salamander&obfs-password=ZuPf4OcXKvotJdDxlTus&sni=www.microsoft.com#%F0%9F%92%AB61@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-11-08T15:46:34.209Z"
     }
   ]
 }
