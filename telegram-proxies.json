@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-03T18:47:08.250Z",
-  "count": 2920,
+  "updated": "2026-12-03T19:32:04.192Z",
+  "count": 2921,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=142.132.247.79&port=443&secret=TcdgNgKloiUytfrFmgMCIMJdjjRueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "name": "v2ryNG01",
+      "source": "v2ryNG01",
+      "date": "2026-12-03T19:31:33.071Z"
+    },
     {
       "url": "https://t.me/proxy?server=cloudflare.com.you-you.cv&port=443&secret=FgMBAgABAAH8AwOG4kw63Q==",
       "name": "MyPoroxy",
