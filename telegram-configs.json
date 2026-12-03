@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-03T18:00:37.040Z",
+  "updated": "2026-12-03T18:01:44.582Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://62713f49-9138-410b-b249-7a53c843c5d2@5.23.53.44:443?path=%2F&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=baza221.wba-pn.ru&fp=edge&type=ws&allowInsecure=0&sni=baza221.wba-pn.ru#%40V2ray_Alpha%F0%9F%AB%91%205",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2026-12-03T18:01:41.632Z"
+    },
+    {
+      "url": "vless://62713f49-9138-410b-b249-7a53c843c5d2@leviko-ru0379.shopingggg.ir:443?path=%2F&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=baza221.wba-pn.ru#%40V2ray_Alpha%F0%9F%AB%91%204",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2026-12-03T18:01:41.632Z"
+    },
+    {
+      "url": "vless://55ba7b31-b0eb-4362-9c9b-fc53b0a53fab@78.40.209.80:8443?mode=auto&path=%2Ffb807c95ba03&security=reality&encryption=none&pbk=QU4n3DF9dYHCdZt3YYw-SqYfKUkmWotvdC3dYXDVOVk&fp=chrome&type=xhttp&sni=fi4.setlocation.top&sid=3e3d7181236de369#%40V2ray_Alpha%F0%9F%AB%91%202",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2026-12-03T18:01:41.632Z"
+    },
     {
       "url": "vmess://eyJhZGQiOiIxODguMTE0Ljk2LjIiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6Ind3dy53aW5kb3dzbXNpZG93bmxvYWRzLmNvbSIsImlkIjoiODBiZTJkZWItM2IyNy00Nzc1LTliZDEtN2YyYTJiOWMyNjFiIiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiL3RydXRoIiwicGNzIjoiIiwicG9ydCI6IjQ0MyIsInBzIjoi8J+HqPCfh6ZARnJlYWtDb25maWciLCJzY3kiOiJhdXRvIiwic25pIjoid3d3LndpbmRvd3Ntc2lkb3dubG9hZHMuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Ii0tLSIsInYiOiIyIiwidmNuIjoiIn0=",
       "name": "freakconfig",
@@ -29983,24 +30001,6 @@
       "name": "oneclickvpnkeys",
       "source": "oneclickvpnkeys",
       "date": "2026-11-09T05:46:34.022Z"
-    },
-    {
-      "url": "vless://1653818d-532e-46be-b825-384107fb7c3a@89.105.195.151:443?encryption=none&fp=firefox&security=tls&serviceName=hub.v1.ObjectService&sni=assets.mediacorphub.org&type=grpc#%F0%9F%AA%AD15@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-11-09T05:46:34.022Z"
-    },
-    {
-      "url": "vless://3c4aa500-e3ae-4778-837b-f02dfea8c85f@193.233.127.149:443?mode=stream-one&path=%2Fstatic%2Fjs%2Fchunk&security=tls&encryption=none&insecure=0&host=nep.qiksme.com&fp=chrome&type=xhttp&allowInsecure=0&sni=nep.qiksme.com#@ICV2RAY",
-      "name": "icv2ray",
-      "source": "icv2ray",
-      "date": "2026-11-09T03:46:38.605Z"
-    },
-    {
-      "url": "vless://95d0e214-eab0-4701-93ed-fea4f1b56062@book.jarbook.net:443?mode=gun&security=reality&encryption=none&pbk=nUUSNvkc5Xy6LRCP4yeFvbI8wFMx7gdgruPMNBq7jzo&fp=chrome&type=grpc&serviceName=BookCatalog&sni=reg.jarbook.net&sid=dceb4214#@ICV2RAY",
-      "name": "icv2ray",
-      "source": "icv2ray",
-      "date": "2026-11-09T03:46:38.605Z"
     }
   ]
 }
