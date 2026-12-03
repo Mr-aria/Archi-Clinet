@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-03T05:00:32.124Z",
-  "count": 2854,
+  "updated": "2026-12-03T07:00:32.972Z",
+  "count": 2855,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=https-dns.dnstls.info.&port=443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-03T07:00:29.483Z"
+    },
     {
       "url": "https://t.me/proxy?server=85.133.219.13&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
       "name": "ProxyMTProto",
