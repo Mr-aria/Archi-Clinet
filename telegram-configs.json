@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-03T05:01:37.990Z",
+  "updated": "2026-12-03T05:31:36.358Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://076799f8-d922-4bf1-805d-e758e6eb925f@172.104.55.246:443?security=tls&type=tcp&packetEncoding=xudp&sni=free.server.darknetlk.com&fp=chrome#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-03T05:31:33.067Z"
+    },
+    {
+      "url": "vless://d6f86ea2-e932-4ee8-aa54-e5203d42c173@31.58.212.76:8443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=frames.larchstatic.com&fp=chrome&pbk=wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM&sid=8c5d1aac44870976&type=tcp&headerType=none&host=frames.larchstatic.com&path=%2F#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-03T05:31:33.067Z"
+    },
+    {
+      "url": "vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGVkXHVkODNjXHVkZGYwIEpvaW4rVGVsZWdyYW06QEZhcmFoX1ZQTiBcdWQ4M2NcdWRkZWRcdWQ4M2NcdWRkZjAiLCJhZGQiOiJtYWludGFpbmVkLXRoZXJlZm9yZS1wdWJsaWNhdGlvbnMtdHJhbnNwb3J0LnRyeWNsb3VkZmxhcmUuY29tIiwicG9ydCI6NDQzLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiJub25lIiwidGxzIjoidGxzIiwiaWQiOiIyYTRkMjRiZi0zNjdhLTQ5NTEtYmZlNi01MGM3YTBiZGI1ZWEiLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlLCJzbmkiOiJtYWludGFpbmVkLXRoZXJlZm9yZS1wdWJsaWNhdGlvbnMtdHJhbnNwb3J0LnRyeWNsb3VkZmxhcmUuY29tIiwiaG9zdCI6Im1haW50YWluZWQtdGhlcmVmb3JlLXB1YmxpY2F0aW9ucy10cmFuc3BvcnQudHJ5Y2xvdWRmbGFyZS5jb20iLCJwYXRoIjoiLzJhNGQyNGJmLTM2N2EtNDk1MS1iZmU2LTUwYzdhMGJkYjVlYS12bSJ9",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-03T05:31:33.067Z"
+    },
     {
       "url": "vless://fbe22815-0718-4eae-816f-e91c67d15b54@94.159.98.82:2053?flow=xtls-rprx-vision&fp=chrome&security=tls#",
       "name": "Farah_VPN",
@@ -29983,24 +30001,6 @@
       "name": "MARAMBASHI",
       "source": "MARAMBASHI",
       "date": "2026-11-08T12:45:32.565Z"
-    },
-    {
-      "url": "vless://0083a0f5-4418-44c2-a9ec-6dce0c26fb94@5.104.74.26:8443?security=reality&encryption=none&pbk=48j01Jsa4o8zfmCGEFoVjn-YeALM80-DSG_-nAZUBDM&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=uk-room07.filesnap.tech&sid=dbef98744832b751#Tel%40MARAMBASHI%20%F0%9F%87%BA%F0%9F%87%B8",
-      "name": "MARAMBASHI",
-      "source": "MARAMBASHI",
-      "date": "2026-11-08T12:45:32.565Z"
-    },
-    {
-      "url": "vless://64c5f924-1c24-44a5-acff-2e3ebcd2f807@188.114.98.0:443?mode=auto&path=%2F%3F%40MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI%3Fed%3D2048&security=tls&alpn=h3%2Ch2%2Chttp%2F1.1&encryption=none&insecure=0&fp=ios&type=xhttp&allowInsecure=0&sni=nl29.dr-ping.ir#Tel%40MARAMBASHI%20%F0%9F%87%BA%F0%9F%87%B8",
-      "name": "MARAMBASHI",
-      "source": "MARAMBASHI",
-      "date": "2026-11-08T12:45:32.565Z"
-    },
-    {
-      "url": "hysteria2://ba3aeb91-2ed0-45d3-8dcf-81e5ed45168b@89.105.218.106:8443/?sni=speedtestmark.com#%F0%9F%92%AB31@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-11-08T12:16:31.097Z"
     }
   ]
 }
