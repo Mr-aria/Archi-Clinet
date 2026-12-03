@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-03T18:00:44.869Z",
-  "count": 2919,
+  "updated": "2026-12-03T18:47:08.250Z",
+  "count": 2920,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=cloudflare.com.you-you.cv&port=443&secret=FgMBAgABAAH8AwOG4kw63Q==",
+      "name": "MyPoroxy",
+      "source": "MyPoroxy",
+      "date": "2026-12-03T18:46:53.712Z"
+    },
     {
       "url": "https://t.me/proxy?server=hi.asabaniat.co.uk&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ",
       "name": "YamYamProxy",
