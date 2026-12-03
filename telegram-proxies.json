@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-03T22:01:49.591Z",
-  "count": 2942,
+  "updated": "2026-12-03T23:16:35.108Z",
+  "count": 2943,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=room.fanzon.co.uk&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+      "name": "iRoProxy",
+      "source": "iRoProxy",
+      "date": "2026-12-03T23:16:30.428Z"
+    },
     {
       "url": "https://t.me/proxy?server=168.119.50.35&port=443&secret=TcdgNgKloiUytfrFmgMCIMJdjjRueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
       "name": "v2ryNG01",
