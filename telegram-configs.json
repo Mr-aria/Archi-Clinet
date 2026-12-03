@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-03T08:15:31.767Z",
+  "updated": "2026-12-03T09:00:32.482Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://a0b49379-5ab4-4ca4-a868-e38db34f3555@game.celvixo.ir:2087?path=%2F&security=none&encryption=none&host=cp.xelzano.ir&type=ws#%F0%9F%87%B9%F0%9F%87%B7%40FreakConfig",
+      "name": "freakconfig",
+      "source": "freakconfig",
+      "date": "2026-12-03T09:00:28.677Z"
+    },
+    {
+      "url": "vless://ea2bd725-312e-43f3-9b23-4a1db3dcf437@login.arakphone.ir:5856?security=reality&encryption=mlkem768x25519plus.native.0rtt.QqINAHsy4TALEd8eYzSpnZNF0W8o5IA0C4kEO3sWySc&pbk=nBD2ihLe0x5LzNWwktlZ3TizzxbY0GycKD99ttVem3c&host=%2F%3FTelegram---%40pirozi_ArGaP---%40pirozi_ArGaP---%40pirozi_ArGaP---%40pirozi_ArGaP&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=play.google.com&sid=199c327616462c83#%F0%9F%87%AC%F0%9F%87%A7%40FreakConfig",
+      "name": "freakconfig",
+      "source": "freakconfig",
+      "date": "2026-12-03T09:00:28.677Z"
+    },
     {
       "url": "vless://e5827b6d-aa77-4ab8-a670-24193cfd1ec5@194.15.36.61:443?encryption=none&fp=&pbk=K41mxSIT1WcM8QEiZQxs7n_qOroaPucFMHamzWICKVQ&security=reality&sni=playza-app.com&type=tcp#%F0%9F%9B%9C1@oneclickvpnkeys",
       "name": "oneclickvpnkeys",
@@ -29986,18 +29998,6 @@
     },
     {
       "url": "vmess://296ce89e-03c8-40ed-aca1-736005884460@23.95.165.21:52080?encryption=auto&headerType=http&path=%2FQQqun-737805443&security=none&type=tcp#%F0%9F%92%AB71@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-11-08T15:46:34.209Z"
-    },
-    {
-      "url": "vless://39826f32-f5ca-42a5-ab33-188f7d199478@149.56.209.48:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=rV2Qmjr31w2nxtnMcbwHJNY2wxJynjmxwbKPlfSgET4&security=reality&sid=1c72fb25098b8807&sni=www.apple.com&type=tcp#%F0%9F%92%AB72@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-11-08T15:46:34.209Z"
-    },
-    {
-      "url": "vless://23b848b7-93e5-4d96-b36d-ed704912e5b7@5.34.178.120:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=4RaNuv9yehmcfpdzvRxCWWzEWERWzZSIHqcgg3l35Cw&security=reality&sid=e16bbf1a5bee2321&sni=www.cloudflare.com&type=tcp#%F0%9F%92%AB73@oneclickvpnkeys",
       "name": "oneclickvpnkeys",
       "source": "oneclickvpnkeys",
       "date": "2026-11-08T15:46:34.209Z"
