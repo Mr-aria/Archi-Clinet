@@ -1,7 +1,49 @@
 {
-  "updated": "2026-12-03T12:01:36.491Z",
+  "updated": "2026-12-03T12:15:31.179Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpuY0lrdWJtb0RHc2xBQQ@208.69.78.133:443#@ICV2RAY",
+      "name": "icv2ray",
+      "source": "icv2ray",
+      "date": "2026-12-03T12:15:30.509Z"
+    },
+    {
+      "url": "vmess://eyJhZGQiOiIxNTQuNDcuMTkuMjI1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ4bWZobHB5LmNvbSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwY3MiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoiSUNWMlJBWUAgIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9",
+      "name": "icv2ray",
+      "source": "icv2ray",
+      "date": "2026-12-03T12:15:30.509Z"
+    },
+    {
+      "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@leviko-ch9937.shopingggg.ir:19999#@ICV2RAY",
+      "name": "icv2ray",
+      "source": "icv2ray",
+      "date": "2026-12-03T12:15:30.509Z"
+    },
+    {
+      "url": "vless://e5827b6d-aa77-4ab8-a670-24193cfd1ec5@176.100.36.188:443?security=reality&encryption=none&pbk=K41mxSIT1WcM8QEiZQxs7n_qOroaPucFMHamzWICKVQ&headerType=none&fp=firefox&type=tcp&sni=graff.cosmograff.com#@ICV2RAY",
+      "name": "icv2ray",
+      "source": "icv2ray",
+      "date": "2026-12-03T12:15:30.509Z"
+    },
+    {
+      "url": "vless://e5827b6d-aa77-4ab8-a670-24193cfd1ec5@194.15.36.61:443?security=reality&encryption=none&pbk=K41mxSIT1WcM8QEiZQxs7n_qOroaPucFMHamzWICKVQ&headerType=none&fp=firefox&type=tcp&sni=playza-app.com#@ICV2RAY",
+      "name": "icv2ray",
+      "source": "icv2ray",
+      "date": "2026-12-03T12:15:30.509Z"
+    },
+    {
+      "url": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpuY0lrdWJtb0RHc2xBQQ@leviko-ch0671.shopingggg.ir:443#@ICV2RAY",
+      "name": "icv2ray",
+      "source": "icv2ray",
+      "date": "2026-12-03T12:15:30.509Z"
+    },
+    {
+      "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.99.189.142:19999#@ICV2RAY",
+      "name": "icv2ray",
+      "source": "icv2ray",
+      "date": "2026-12-03T12:15:30.509Z"
+    },
     {
       "url": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpoQ2diVW5NYW9BZlNndkU4SUtkbkd1@77.221.132.206:24759#",
       "name": "Farah_VPN",
@@ -29959,48 +30001,6 @@
       "name": "freakconfig",
       "source": "freakconfig",
       "date": "2026-11-08T19:01:39.358Z"
-    },
-    {
-      "url": "vless://0809eed6-5204-49b8-8312-b82a10024022@94.249.195.239:43000?security=reality&encryption=none&pbk=U_dxFnbfesmgSwL-SlpvGYFbpY5vlJ1kb52knlCXkkI&headerType=none&fp=chrome&spx=%2F&type=tcp&flow=xtls-rprx-vision&sid=8cfe1563#%F0%9F%87%A9%F0%9F%87%AA%40FreakConfig",
-      "name": "freakconfig",
-      "source": "freakconfig",
-      "date": "2026-11-08T19:01:39.358Z"
-    },
-    {
-      "url": "vless://2e5713f7-93c6-43f5-bb0f-e6bf88910a71@t2.zynexoz.ir:9593?security=reality&encryption=none&pbk=z7KGy_XXNAisx54zJb1Lzfz-7xSgUjICpsg-6wgJaTQ&headerType=none&fp=chrome&type=tcp&sni=t2.zynexoz.ir&sid=13015adb35046407#%F0%9F%87%A9%F0%9F%87%AA%40FreakConfig",
-      "name": "freakconfig",
-      "source": "freakconfig",
-      "date": "2026-11-08T19:01:39.358Z"
-    },
-    {
-      "url": "vless://4a414062-e1b2-496a-bf50-d447e786f3f4@tr.0a0.uk:443?security=reality&encryption=none&pbk=U-2PKc5vWQ8drgWUeoxL58r4v_GNpmuvxarkDRat9R0&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=2eec85de34f4cc39#%F0%9F%87%B9%F0%9F%87%B7%40FreakConfig",
-      "name": "freakconfig",
-      "source": "freakconfig",
-      "date": "2026-11-08T19:01:39.358Z"
-    },
-    {
-      "url": "vless://b519e782-fb87-48bf-9935-20a8a5350852@194.135.32.187:443?security=reality&encryption=none&pbk=CMkW1axrhEXoiJ6anMz9XEjlfqlAtEZya7L0b5ZPMyw&headerType=none&fp=firefox&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=match4-114deaf482f681.gismeteo.ru&sid=99e78ee91698aaaa#%F0%9F%87%AC%F0%9F%87%A7%40FreakConfig",
-      "name": "freakconfig",
-      "source": "freakconfig",
-      "date": "2026-11-08T19:01:39.358Z"
-    },
-    {
-      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.236.195.220:22222?encryption=none&security=none&type=tcp#(S103",
-      "name": "PrivateVPNs",
-      "source": "PrivateVPNs",
-      "date": "2026-11-08T19:00:29.789Z"
-    },
-    {
-      "url": "vless://9d979dd1-1760-4c76-8881-b05a09b4d795@198.2.251.107:45197?encryption=none&flow=xtls-rprx-vision&fp=&pbk=LqXTJ-JXo1CgjUQT8trI3OEhY2qOr1YAin2YLuLZFx0&security=reality&sni=www.amazon.com&type=tcp#%F0%9F%92%AB95@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-11-08T18:16:34.910Z"
-    },
-    {
-      "url": "trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.112.242:443?sni=resources.unlockyourfuturefindyourperfectcareer.com#%F0%9F%92%AB96@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-11-08T18:16:34.910Z"
     }
   ]
 }
