@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-03T12:15:31.179Z",
+  "updated": "2026-12-03T12:46:37.682Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.237.230.48:22222?encryption=none&security=none&type=tcp#(S104",
+      "name": "PrivateVPNs",
+      "source": "PrivateVPNs",
+      "date": "2026-12-03T12:46:35.039Z"
+    },
     {
       "url": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpuY0lrdWJtb0RHc2xBQQ@208.69.78.133:443#@ICV2RAY",
       "name": "icv2ray",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://fc1aae3b-e361-416c-aebf-cebdcceedae9@arsalanvpn.trapxan.ir:8443?path=%2F---%40ArsalanVPN%2F---%40ArsalanVPN%2F---%40ArsalanVPN%2F---%40ArsalanVPN%2F---%40ArsalanVPN&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=arsalanvpn.trapxan.ir&fp=firefox&type=ws&allowInsecure=0&sni=arsalanvpn.trapxan.ir#%F0%9F%87%A9%F0%9F%87%AA%40FreakConfig",
-      "name": "freakconfig",
-      "source": "freakconfig",
-      "date": "2026-11-08T19:01:39.358Z"
-    },
-    {
-      "url": "vless://2e5713f7-93c6-43f5-bb0f-e6bf88910a71@t.zynexoz.ir:9593?security=reality&encryption=none&pbk=z7KGy_XXNAisx54zJb1Lzfz-7xSgUjICpsg-6wgJaTQ&headerType=none&fp=chrome&type=tcp&sni=t2.zynexoz.ir&sid=13015adb35046407#%F0%9F%87%A9%F0%9F%87%AA%40FreakConfig",
       "name": "freakconfig",
       "source": "freakconfig",
       "date": "2026-11-08T19:01:39.358Z"
