@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-03T19:47:15.023Z",
-  "count": 2922,
+  "updated": "2026-12-03T20:16:50.322Z",
+  "count": 2923,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=samsung.com.mur-mur.cv&port=443&secret=FgMBAgABAAH8AwOG4kw63Q==",
+      "name": "MyPoroxy",
+      "source": "MyPoroxy",
+      "date": "2026-12-03T20:16:37.593Z"
+    },
     {
       "url": "https://t.me/proxy?server=gmail.com.you-you.cv&port=443&secret=FgMBAgABAAH8AwOG4kw63Q==",
       "name": "MyPoroxy",
