@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-03T11:01:42.207Z",
-  "count": 2863,
+  "updated": "2026-12-03T11:46:41.812Z",
+  "count": 2864,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=google.com.you-you.cv&port=443&secret=FgMBAgABAAH8AwOG4kw63Q==",
+      "name": "MyPoroxy",
+      "source": "MyPoroxy",
+      "date": "2026-12-03T11:46:30.080Z"
+    },
     {
       "url": "https://t.me/proxy?server=running.pelnaro.ir.&port=8443&secret=3TSAhEzkhBGDlAAAAAAAAAA%3D",
       "name": "PewezaTech",
