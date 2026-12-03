@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-03T02:01:36.005Z",
+  "updated": "2026-12-03T02:31:33.993Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGVkXHVkODNjXHVkZGYwIEpvaW4rVGVsZWdyYW06QEZhcmFoX1ZQTiBcdWQ4M2NcdWRkZWRcdWQ4M2NcdWRkZjAiLCJhZGQiOiJtYWludGFpbmVkLXRoZXJlZm9yZS1wdWJsaWNhdGlvbnMtdHJhbnNwb3J0LnRyeWNsb3VkZmxhcmUuY29tIiwicG9ydCI6IjQ0MyIsInR5cGUiOiJub25lIiwiaWQiOiIyYTRkMjRiZi0zNjdhLTQ5NTEtYmZlNi01MGM3YTBiZGI1ZWEiLCJhaWQiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiLzJhNGQyNGJmLTM2N2EtNDk1MS1iZmU2LTUwYzdhMGJkYjVlYS12bSIsImhvc3QiOiJtYWludGFpbmVkLXRoZXJlZm9yZS1wdWJsaWNhdGlvbnMtdHJhbnNwb3J0LnRyeWNsb3VkZmxhcmUuY29tIiwidGxzIjoidGxzIiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZX0=",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-03T02:31:31.409Z"
+    },
     {
       "url": "vmess://eyJhZGQiOiAiMTA5Ljk0LjE2NC4yOCIsICJhaWQiOiAiMCIsICJpZCI6ICIxNGU3NTczMi1mOTg1LTQ0NzItOWMwMS1jNGYzZmQwOGI1YTkiLCAibmV0IjogInRjcCIsICJwb3J0IjogNDQzLCAicHMiOiAiR2VybWFuIElyYW4gU2VydmVyXHVkODNjXHVkZGVlXHVkODNjXHVkZGY3XHVkODNjXHVkZGU5XHVkODNjXHVkZGVhIiwgInNjeSI6ICJhdXRvIiwgInR5cGUiOiAibm9uZSIsICJ2IjogIjIifQ==",
       "name": "v2ryNG01",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "hysteria2://146d567c-6335-4e63-a8aa-7ec068642440@177.202.75.56:443/?sni=fi1.obxodvpn.us#%F0%9F%92%AB35@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-11-08T12:16:31.097Z"
-    },
-    {
-      "url": "vless://f293db4d-7ab1-4faf-bb15-89540d8709cb@147.45.42.73:20443?encryption=none&fp=chrome&host=8n9qi6t-owl.gevc9s4n60cc3wzcmwhjyezydpmbchocxp.workers.dev&path=%2F%40Marisa_kristi&security=tls&sni=8n9qi6t-owl.gevc9s4n60cc3wzcmwhjyezydpmbchocxp.workers.dev&type=ws#%F0%9F%92%AB36@oneclickvpnkeys",
       "name": "oneclickvpnkeys",
       "source": "oneclickvpnkeys",
       "date": "2026-11-08T12:16:31.097Z"
