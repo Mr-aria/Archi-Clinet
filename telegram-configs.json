@@ -1,7 +1,61 @@
 {
-  "updated": "2026-12-03T13:02:12.899Z",
+  "updated": "2026-12-03T15:45:33.207Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://62713f49-9138-410b-b249-7a53c843c5d2@5.23.53.44:443?path=%2F&security=tls&encryption=none&insecure=0&fp=safari&type=ws&allowInsecure=0&sni=baza221.wba-pn.ru#@ICV2RAY",
+      "name": "icv2ray",
+      "source": "icv2ray",
+      "date": "2026-12-03T15:45:32.200Z"
+    },
+    {
+      "url": "vless://fbe22815-0718-4eae-816f-e91c67d15b54@191.217.215.228:2096?path=%2Fcdn%2Fv3%2Flive%3Fed%23%2F%3FTELEGRAM------ICV2RAY--%3Fed%3D2560&security=tls&encryption=none&insecure=0&fp=firefox&type=ws&allowInsecure=0&sni=st3b6e5.rumedia-cdn.com#@ICV2RAY",
+      "name": "icv2ray",
+      "source": "icv2ray",
+      "date": "2026-12-03T15:45:32.200Z"
+    },
+    {
+      "url": "vless://167a7d61-fcba-44c9-b8cd-5e4c7fe5ad16@node.glad-tree.boxd.sh:443?path=%2Fvless&security=tls&alpn=h2&encryption=none&insecure=0&host=node.glad-tree.boxd.sh&fp=chrome&type=ws&allowInsecure=0&sni=node.glad-tree.boxd.sh#@ICV2RAY",
+      "name": "icv2ray",
+      "source": "icv2ray",
+      "date": "2026-12-03T15:45:32.200Z"
+    },
+    {
+      "url": "vless://732065d9-b731-4199-95ce-232baf296246@trtn.fusetea.ir:4545?mode=auto&path=%2F&security=reality&encryption=none&pbk=NzBAI3nli7Fb9FwociYTkMlpSF9uWaB2IbtI5glHMDM&fp=chrome&type=xhttp&sni=www.aparat.com&sid=1d1307693a8f18f9#@ICV2RAY",
+      "name": "icv2ray",
+      "source": "icv2ray",
+      "date": "2026-12-03T15:45:32.200Z"
+    },
+    {
+      "url": "vless://ece66edc-d282-49ce-8ccb-283f6320ec33@static.95.180.233.167.clients.your-server.de:8089?pcs=7a8213fb3f6f08187ea15a1ea22aa74d279cfefe0c5743def3d237f58727ee36&security=tls&alpn=h2%2Chttp%2F1.1&encryption=mlkem768x25519plus.native.0rtt.PGuGokK3QYNoASmFMZKRW0ffuZYoqJUHmSgHdxSEFFM&insecure=0&headerType=&fp=chrome&type=tcp&allowInsecure=0&sni=static.95.180.233.167.clients.your-server.de#@ICV2RAY",
+      "name": "icv2ray",
+      "source": "icv2ray",
+      "date": "2026-12-03T15:45:32.200Z"
+    },
+    {
+      "url": "vmess://eyJhZGQiOiIxNTQuNDcuMTkuMjI1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicGNzIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6IklDVjJSQVlAICIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==",
+      "name": "icv2ray",
+      "source": "icv2ray",
+      "date": "2026-12-03T15:45:32.200Z"
+    },
+    {
+      "url": "vless://3c100886-f0c3-49da-9b0d-626201511d35@sos.zompen.ir:2087?pcs=3e0818a513cbaca9222e4caab62116db19a88139c57fdb34d8d4e9559378efd4&alpn=h2%2Chttp%2F1.1%2Ch3&fp=chrome&type=xhttp&sni=sos.zompen.ir&mode=auto&path=%2FBetForward&security=tls&encryption=none&extra=%7B%22mode%22%3A%22auto%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&insecure=0&host=sos.zompen.ir&allowInsecure=0#@ICV2RAY",
+      "name": "icv2ray",
+      "source": "icv2ray",
+      "date": "2026-12-03T15:45:32.200Z"
+    },
+    {
+      "url": "vless://37af0181-5598-4aad-a040-d926bcb65757@78.159.240.11:445?mode=gun&security=reality&encryption=none&pbk=VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA&fp=edge&type=grpc&serviceName=grpc&sni=passport.yandex.ru#@ICV2RAY",
+      "name": "icv2ray",
+      "source": "icv2ray",
+      "date": "2026-12-03T15:45:32.200Z"
+    },
+    {
+      "url": "vless://37af0181-5598-4aad-a040-d926bcb65757@78.159.246.83:445?security=reality&encryption=none&pbk=VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA&fp=safari&type=grpc&serviceName=grpc&sni=passport.yandex.ru#@ICV2RAY",
+      "name": "icv2ray",
+      "source": "icv2ray",
+      "date": "2026-12-03T15:45:32.200Z"
+    },
     {
       "url": "vless://076799f8-d922-4bf1-805d-e758e6eb925f@172.104.55.246:443?sni=free.server.darknetlk.com&fp=chrome&security=tls#",
       "name": "Farah_VPN",
@@ -29947,60 +30001,6 @@
       "name": "V2ray_official",
       "source": "V2ray_official",
       "date": "2026-11-08T19:16:37.146Z"
-    },
-    {
-      "url": "vless://0d4a33f9-04db-4ee9-b949-b34174908fee@16.16.173.242:8443?security=reality&encryption=mlkem768x25519plus.native.0rtt.rF_cl48Yv8W4QWB0GzBSa56xN0ZNZFHjvuxddubsEzw&pbk=OVvzlEBdZN0zHuJB2IgMg24EPD5MSbvwIJEnWlZiqEM&headerType=none&fp=chrome&spx=%2Fa9ca3b7bf06bd84&type=tcp&sni=www.cloudflare.com&sid=ede6#",
-      "name": "V2ray_official",
-      "source": "V2ray_official",
-      "date": "2026-11-08T19:16:37.146Z"
-    },
-    {
-      "url": "vless://0d4a33f9-04db-4ee9-b949-b34174908fee@16.16.173.242:8443?security=reality&encryption=mlkem768x25519plus.native.0rtt.rF_cl48Yv8W4QWB0GzBSa56xN0ZNZFHjvuxddubsEzw&pbk=OVvzlEBdZN0zHuJB2IgMg24EPD5MSbvwIJEnWlZiqEM&headerType=&fp=chrome&spx=%2Fa9ca3b7bf06bd84&type=tcp&sni=blog.api.www.cloudflare.com&sid=8fa328#",
-      "name": "V2ray_official",
-      "source": "V2ray_official",
-      "date": "2026-11-08T19:16:37.146Z"
-    },
-    {
-      "url": "vless://0c94a375-2388-41ae-b43f-7b40374b0d1b@[2a03:90c0:382:1::38f",
-      "name": "V2ray_official",
-      "source": "V2ray_official",
-      "date": "2026-11-08T19:16:37.146Z"
-    },
-    {
-      "url": "vless://0dcefe19-a42a-4d57-96be-83dcbffd425f@200.96.106.2:9889?security=reality&encryption=none&pbk=GPwEGfRBoztNbcAvfX4ojY9FJ1vaMD3v21tnIrN2xyE&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=tiktok2.transitbp2systems.com#%40V2ray_Alpha%E2%99%A0%EF%B8%8F%202",
-      "name": "V2ray_Alpha",
-      "source": "V2ray_Alpha",
-      "date": "2026-11-08T19:15:29.954Z"
-    },
-    {
-      "url": "vless://9dd38d60-e683-47c6-bd53-d71bdfee78f3@179.43.187.67:443?security=tls&encryption=none&insecure=0&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=portal.mavexa.ir#%40V2ray_Alpha%E2%99%A0%EF%B8%8F%206",
-      "name": "V2ray_Alpha",
-      "source": "V2ray_Alpha",
-      "date": "2026-11-08T19:15:29.954Z"
-    },
-    {
-      "url": "vmess://eyJhZGQiOiI0Ni4xMDUuMjIyLjE1NyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6IkBWMnJheV9BbHBoYeKZoO+4jyA1Iiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9",
-      "name": "V2ray_Alpha",
-      "source": "V2ray_Alpha",
-      "date": "2026-11-08T19:15:29.954Z"
-    },
-    {
-      "url": "trojan://883e3cc8-9613-4f2d-8c42-0dd3d429db55@104.25.95.49:443?path=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&insecure=0&host=ltf8.jueson.de5.net&type=ws&allowInsecure=0&sni=ltf8.jueson.de5.net#%40V2ray_Alpha%E2%99%A0%EF%B8%8F%207",
-      "name": "V2ray_Alpha",
-      "source": "V2ray_Alpha",
-      "date": "2026-11-08T19:15:29.954Z"
-    },
-    {
-      "url": "vless://ead9f716-0131-4c16-a107-6b9b16090961@78.17.39.129:443?mode=packet-up&path=%2Fassets%2Ffinvip02%2F&security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&fp=safari&type=xhttp&allowInsecure=0&sni=78.17.39.129#%40V2ray_Alpha%E2%99%A0%EF%B8%8F%209",
-      "name": "V2ray_Alpha",
-      "source": "V2ray_Alpha",
-      "date": "2026-11-08T19:15:29.954Z"
-    },
-    {
-      "url": "vless://b229d38c-35ec-4a0b-9c86-8fceba243d6c@95.129.234.108:8443?mode=auto&path=%2Fccxf5snr06b8xxb6&security=tls&alpn=h2&encryption=none&insecure=0&host=fafeqdhlett2p5la6d.cdn.cachefleet.com&fp=firefox&type=xhttp&allowInsecure=0&sni=hazel-beacon.cdn.cachefleet.com#%40V2ray_Alpha%E2%99%A0%EF%B8%8F%2010",
-      "name": "V2ray_Alpha",
-      "source": "V2ray_Alpha",
-      "date": "2026-11-08T19:15:29.954Z"
     }
   ]
 }
