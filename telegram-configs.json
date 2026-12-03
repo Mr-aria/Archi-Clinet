@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-03T18:31:48.712Z",
+  "updated": "2026-12-03T18:46:58.469Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@51.44.90.253:22222?encryption=none&security=none&type=tcp#(S103",
+      "name": "PrivateVPNs",
+      "source": "PrivateVPNs",
+      "date": "2026-12-03T18:46:55.105Z"
+    },
     {
       "url": "vless://bf9cb7b9-48d8-480a-b391-17b324565b53@www.wjzhx.com:443?path=%2Fcss%23TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI%3Fed%3D2560&security=tls&encryption=mlkem768x25519plus.native.0rtt.iqnXaQPt9c10ZFihvdjnPE3Aw2vRFvgf6igl0KkMJHg&insecure=0&host=d1w.ircloud.space&fp=chrome&type=ws&allowInsecure=0&sni=www.wjzhx.com#Tel%40MARAMBASHI%20%F0%9F%92%8E",
       "name": "MARAMBASHI",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://68a67906-5b37-4779-a6cc-58a1655f18b4@13.143.185.22:6443?encryption=none&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=api-italy.locallynet.org&type=tcp#%F0%9F%AA%AD7@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-11-09T05:46:34.022Z"
-    },
-    {
-      "url": "vless://667016ca-f02e-4b5f-bfc3-3d8ed81e9bec@87.248.149.50:443?encryption=none&fp=firefox&security=tls&sni=base.hosamobenl.co.uk&type=tcp#%F0%9F%AA%AD8@oneclickvpnkeys",
       "name": "oneclickvpnkeys",
       "source": "oneclickvpnkeys",
       "date": "2026-11-09T05:46:34.022Z"
