@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-03T21:01:34.961Z",
+  "updated": "2026-12-03T22:01:41.005Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://d6f86ea2-e932-4ee8-aa54-e5203d42c173@217.60.57.76:8443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=glyphs.larchstatic.com&fp=random&pbk=17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM&sid=c41e35299956dfb4&type=tcp&headerType=none#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-03T22:01:38.226Z"
+    },
+    {
+      "url": "vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@6bf329t.nl22.h1clayd.shop:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=6bf329t.nl22.h1clayd.shop&fp=firefox&pbk=p35RUaaaItuoyNiCrLpGeStBUpEJMSiZ2AajdfhhmiM&sid=92aee92130b46fe2&type=tcp&headerType=none&host=6bf329t.nl22.h1clayd.shop#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-03T22:01:38.226Z"
+    },
     {
       "url": "vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@153.56.231.163:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=6bf329t.nl22.h1clayd.shop&fp=firefox&pbk=p35RUaaaItuoyNiCrLpGeStBUpEJMSiZ2AajdfhhmiM&sid=92aee92130b46fe2&type=tcp&headerType=none#",
       "name": "Farah_VPN",
@@ -29986,18 +29998,6 @@
     },
     {
       "url": "vless://3bb97d46-789b-4229-88f6-9beb222a4137@217.25.93.165:443?security=reality&encryption=none&pbk=ZJlfiMh4ebjrTl2_kwAk_zXMAaCiwNS7yMd5XzlUgmI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=yoy-api.bachidze.com#%40V2ray_Alpha%F0%9F%8D%B5%2010",
-      "name": "V2ray_Alpha",
-      "source": "V2ray_Alpha",
-      "date": "2026-11-09T12:15:34.120Z"
-    },
-    {
-      "url": "vless://146d567c-6335-4e63-a8aa-7ec068642440@pl1.obxodvpn.us:443?mode=packet-up&path=%2Fxhttp&security=reality&encryption=none&pbk=fDrDDz_GCqhDgG8kMxWXk2vRuyfBHTTNwVa7k7nJHgw&host=pl1.obxodvpn.us&fp=firefox&type=xhttp&sni=pl1.obxodvpn.us&sid=5c42ed8c#%40V2ray_Alpha%F0%9F%8D%B5%209",
-      "name": "V2ray_Alpha",
-      "source": "V2ray_Alpha",
-      "date": "2026-11-09T12:15:34.120Z"
-    },
-    {
-      "url": "vless://90157e25-cee1-4217-921e-91f300bc1a24@ee.subv.ru:443?security=reality&encryption=none&pbk=1vSZjvhZO01oAEH3b7eebR1qF5dLU1Dq2E7xu8pwGSs&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=dvizhok.su&sid=428ef87fd47a3a32#%40V2ray_Alpha%F0%9F%8D%B5%208",
       "name": "V2ray_Alpha",
       "source": "V2ray_Alpha",
       "date": "2026-11-09T12:15:34.120Z"
