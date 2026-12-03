@@ -1,7 +1,43 @@
 {
-  "updated": "2026-12-03T11:16:36.323Z",
+  "updated": "2026-12-03T11:46:33.602Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://0a2204e1-ff34-469d-bfa3-c0a6604e4986@48.102.180.148:443?security=reality&encryption=none&pbk=GAIZDuAJwN733w6uXc_IkbO0ro1gKCPr34XShx9PlyE&headerType=none&fp=edge&type=tcp&flow=xtls-rprx-vision&sni=addons.mozilla.org&sid=583e00d5#",
+      "name": "proxy_mtm",
+      "source": "proxy_mtm",
+      "date": "2026-12-03T11:46:32.203Z"
+    },
+    {
+      "url": "vless://0a2204e1-ff34-469d-bfa3-c0a6604e4986@83.141.71.5:443?security=reality&encryption=none&pbk=PaQb6LRErhK7aFR5SCK205gr5fxCtYRUJSBGCXOs51o&headerType=none&fp=edge&type=tcp&flow=xtls-rprx-vision&sni=addons.mozilla.org&sid=1ef51449#",
+      "name": "proxy_mtm",
+      "source": "proxy_mtm",
+      "date": "2026-12-03T11:46:32.203Z"
+    },
+    {
+      "url": "vless://0a2204e1-ff34-469d-bfa3-c0a6604e4986@48.102.180.149:443?security=reality&encryption=none&pbk=mLMX_KlzKDAnXwu4fMhVGegk01bI1uf9lk6Vor1HcTA&headerType=none&fp=edge&type=tcp&flow=xtls-rprx-vision&sni=addons.mozilla.org&sid=aed729cd#MTMVPN%20",
+      "name": "proxy_mtm",
+      "source": "proxy_mtm",
+      "date": "2026-12-03T11:46:32.203Z"
+    },
+    {
+      "url": "vless://d6517c1d-f348-4435-a82d-a8c0f6ceef5a@141.133.189.53:443?mode=stream-one&security=reality&encryption=none&pbk=wAWxIR1XNmf1L2AtUCs29Yhie00F9htUWDw3crx9um8&fp=firefox&type=xhttp&sni=cold-brew.orkhan-d.dev&sid=d48c244e542d8a42#MTMVPN%20",
+      "name": "proxy_mtm",
+      "source": "proxy_mtm",
+      "date": "2026-12-03T11:46:32.203Z"
+    },
+    {
+      "url": "vless://1472de90-39c6-44d8-8e40-eb770b2157ff@93.115.24.179:8443?mode=auto&path=%2Fastral-edge-h1&security=reality&encryption=none&pbk=OlPWlKmD5GYqS1ZlHYAxvJrNUwMdkkjiVDKYy7fWiTk&host=www.apple.com&fp=firefox&type=xhttp&sni=www.apple.com&sid=a321feb4cb08b202#MTMVPN%20",
+      "name": "proxy_mtm",
+      "source": "proxy_mtm",
+      "date": "2026-12-03T11:46:32.203Z"
+    },
+    {
+      "url": "vless://c5738c94-aa61-4699-b60b-fdc2855febe5@92.223.124.62:443?pcs=2f46da1aa616ddbabd59b4ddd2338505dd0c0ed52fbabac6fa3eedc14117a06b&alpn=h2&fp=chrome&type=xhttp&sni=portal.gcore.com&mode=auto&path=%2Fsakeneko%3Fed%3D2048&security=tls&encryption=none&extra=%7B%22mode%22%3A%22auto%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&insecure=0&host=my-site-44imwqft.gcorecdn.com&allowInsecure=0#MTMVPN%20",
+      "name": "proxy_mtm",
+      "source": "proxy_mtm",
+      "date": "2026-12-03T11:46:32.203Z"
+    },
     {
       "url": "vless://6513383a-0ddf-4a92-9174-c0fcb2c3796a@login.arakphone.ir:5856?security=reality&encryption=mlkem768x25519plus.native.0rtt.QqINAHsy4TALEd8eYzSpnZNF0W8o5IA0C4kEO3sWySc&pbk=nBD2ihLe0x5LzNWwktlZ3TizzxbY0GycKD99ttVem3c&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=play.google.com&sid=f4d2522dc36529d1#",
       "name": "proxy_mtm",
@@ -29965,42 +30001,6 @@
       "name": "oneclickvpnkeys",
       "source": "oneclickvpnkeys",
       "date": "2026-11-08T18:16:34.910Z"
-    },
-    {
-      "url": "trojan://f0eb8c92ce8946aaba856569cff1a16b@216.106.186.33:443?fp=chrome&sni=resources.findlocaljobnetworkandbuildcommunityconnections.com#%F0%9F%92%AB98@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-11-08T18:16:34.910Z"
-    },
-    {
-      "url": "vless://352ff568-f971-4613-bf48-92997a5d44ed@23.95.222.127:8443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=ribQDOlZ69PzvZ1EDF0EcmMvbq_T5RQrVRBSGUU2riU&security=reality&sid=35cd899f8de04801&sni=www.apple.com&type=tcp#%F0%9F%92%AB99@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-11-08T18:16:34.910Z"
-    },
-    {
-      "url": "tuic://73bfcc1c-5814-5f2a-b43a-3ef6af011db8:73bfcc1c-5814-5f2a-b43a-3ef6af011db8@54fb07dd-tk7400-toh6wi-jx5r.pccw3.hyhuawei.com:443?alpn=h3&congestion_control=bbr&congestion_controller=bbr&sni=54fb07dd-tk7400-toh6wi-jx5r.pccw3.hyhuawei.com&udp_relay_mode=native&version=5#%F0%9F%92%AB100@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-11-08T18:16:34.910Z"
-    },
-    {
-      "url": "vless://b71ae017-e2f6-439f-a9a3-0b0af5f067c5@159.200.230.2:443?encryption=none&fp=&pbk=ca6zu1GzzE4DotOlZz_eC4_ecunFZjmH82NA632obBc&security=reality&sid=81abfb97c660e8b7&sni=9e75c7t.de11.h1clayd.click&type=tcp#%F0%9F%92%AB91@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-11-08T18:16:34.909Z"
-    },
-    {
-      "url": "hysteria2://MZKlrFbG73bKvCDe8VPul5PR9xQm@35.207.53.51:20999/?insecure=1&sni=www.apple.com#%F0%9F%92%AB92@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-11-08T18:16:34.909Z"
-    },
-    {
-      "url": "trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.112.147:443?fp=chrome&sni=courses.unlockyourfuturefindyourperfectcareer.com#%F0%9F%92%AB93@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-11-08T18:16:34.909Z"
     }
   ]
 }
