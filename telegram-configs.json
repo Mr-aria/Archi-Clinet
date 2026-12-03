@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-03T18:46:58.469Z",
+  "updated": "2026-12-03T19:01:37.349Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://37af0181-5598-4aad-a040-d926bcb65757@78.159.246.83:445?mode=gun&security=reality&encryption=none&pbk=VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA&fp=edge&type=grpc&serviceName=grpc&sni=passport.yandex.ru#%40V2ray_Alpha%F0%9F%8C%BD%205",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2026-12-03T19:01:34.398Z"
+    },
+    {
+      "url": "vless://00000000-0000-0001-0000-000000000000@136.148.83.70:443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=aszbk-ru-78dc.my-fade.cloud#%40V2ray_Alpha%F0%9F%8C%BD%204",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2026-12-03T19:01:34.398Z"
+    },
+    {
+      "url": "vless://37af0181-5598-4aad-a040-d926bcb65757@78.159.240.11:445?mode=gun&security=reality&encryption=none&pbk=VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA&fp=random&spx=%2Fv%2F7zpcygyz3dulk&type=grpc&serviceName=grpc&sni=passport.yandex.ru#%40V2ray_Alpha%F0%9F%8C%BD%201",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2026-12-03T19:01:34.398Z"
+    },
     {
       "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@51.44.90.253:22222?encryption=none&security=none&type=tcp#(S103",
       "name": "PrivateVPNs",
@@ -29980,24 +29998,6 @@
     },
     {
       "url": "vmess://5c040f1d-45db-43bd-8d46-e4950e433735@193.108.117.61:1270?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp#%F0%9F%AA%AD4@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-11-09T05:46:34.022Z"
-    },
-    {
-      "url": "vless://68a67906-5b37-4779-a6cc-58a1655f18b4@kam332.topupaxme.icu:4443?alpn=h2%2Chttp%2F1.1&encryption=none&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=kam332.topupaxme.icu&type=tcp#%F0%9F%AA%AD5@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-11-09T05:46:34.022Z"
-    },
-    {
-      "url": "vless://90157e25-cee1-4217-921e-91f300bc1a24@89.105.218.143:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=1vSZjvhZO01oAEH3b7eebR1qF5dLU1Dq2E7xu8pwGSs&security=reality&sid=428ef87fd47a3a32&sni=golos.mail.ru&type=tcp#%F0%9F%AA%AD6@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-11-09T05:46:34.022Z"
-    },
-    {
-      "url": "vless://68a67906-5b37-4779-a6cc-58a1655f18b4@13.143.185.22:6443?encryption=none&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=api-italy.locallynet.org&type=tcp#%F0%9F%AA%AD7@oneclickvpnkeys",
       "name": "oneclickvpnkeys",
       "source": "oneclickvpnkeys",
       "date": "2026-11-09T05:46:34.022Z"
