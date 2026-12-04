@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-04T08:00:32.686Z",
-  "count": 2951,
+  "updated": "2026-12-04T08:30:32.290Z",
+  "count": 2952,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=fast.telehelp.top&port=443&secret=eea767a7821af88983492880c0752e434264726976652e676f6f676c652e636f6d",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-04T08:30:29.101Z"
+    },
     {
       "url": "https://t.me/proxy?server=85.133.219.15&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
       "name": "ProxyMTProto",
