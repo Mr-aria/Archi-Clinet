@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-04T12:01:46.060Z",
+  "updated": "2026-12-04T12:47:11.471Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@52.47.206.153:22222?encryption=none&security=none&type=tcp#(S104",
+      "name": "PrivateVPNs",
+      "source": "PrivateVPNs",
+      "date": "2026-12-04T12:47:09.055Z"
+    },
     {
       "url": "vless://b432a23a-acff-425c-bf69-70480cd6ed09@a58n97qm.newdomain.pro:443?security=reality&encryption=none&pbk=EJHvw5K-FdQG4uUrOhb0rTfdDTXGqQpZmaF7RajRgW8&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=noda2.worldfly.io&sid=24bdc58c105351b9#%40V2ray_Alpha%F0%9F%A6%93%205",
       "name": "V2ray_Alpha",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://d645a01f-adf4-4755-a13f-4f3c7aad3ab5@de.trackless.sbs:19444?security=reality&encryption=none&pbk=gU7zZLaPvCNsgvu4DFSo7K6wD47Al2IWDqtHCjkKyXs&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=44ae4d30a085848f#",
-      "name": "V2ray_official",
-      "source": "V2ray_official",
-      "date": "2026-11-09T20:16:31.053Z"
-    },
-    {
-      "url": "vless://c6683832-d6e2-4814-ab10-77cf4ab27368@179.61.145.164:443?security=reality&encryption=none&pbk=72QcQtX7aWGEcUQock3IzNypWaIH118df2kui1gDdiA&headerType=none&fp=edge&type=tcp&flow=xtls-rprx-vision&sni=speedtest.net&sid=71d0188b#",
       "name": "V2ray_official",
       "source": "V2ray_official",
       "date": "2026-11-09T20:16:31.053Z"
