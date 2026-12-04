@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-04T16:16:49.947Z",
+  "updated": "2026-12-04T16:31:47.958Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGVlXHVkODNjXHVkZGY5IEpvaW4rVGVsZWdyYW06QEZhcmFoX1ZQTiBcdWQ4M2NcdWRkZWVcdWQ4M2NcdWRkZjkiLCJhZGQiOiJkYXNoYm9hcmQuZ3JlZW5zdG9yZS50b3AiLCJwb3J0IjoiNTM4OSIsInR5cGUiOiJub25lIiwiaWQiOiJjZDM4ZWQxYS04NGExLTQ2NmItOWMzOS0wYjYzNjZiMjliMDAiLCJhaWQiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJob3N0IjoiZGFzaGJvYXJkLmdyZWVuc3RvcmUudG9wIiwidGxzIjoiIiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZX0=",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-04T16:31:37.662Z"
+    },
+    {
+      "url": "vless://fbef0181-7398-41da-9862-98344df04ad4@www.visa.com.hk:443?&security=tls&fp=random&sni=jp-osa.862400.xyz&type=ws&headerType=none&host=jp-osa.862400.xyz&path=%2Fannouncement#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-04T16:31:37.662Z"
+    },
+    {
+      "url": "vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.18.37.228:8080?type=ws&host=free.nadun.store&path=/#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-04T16:31:37.662Z"
+    },
     {
       "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@35.176.79.141:22222?encryption=none&security=none&type=tcp#(S101",
       "name": "PrivateVPNs",
@@ -29983,24 +30001,6 @@
       "name": "Farah_VPN",
       "source": "Farah_VPN",
       "date": "2026-11-09T21:15:35.604Z"
-    },
-    {
-      "url": "vmess://eyJhZGQiOiIxMDkuNzAuNzQuMTEzIiwiYWlkIjoiMCIsImhvc3QiOiIiLCJpZCI6Ijg4NDZlMThmLTEwOWEtNGQ4Zi1hMzJmLTFhNDFmZDZhZmM4ZSIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMzA1NTMiLCJwcyI6Ilx1ZDgzY1x1ZGRlOFx1ZDgzY1x1ZGRlZCBKb2luK1RlbGVncmFtOkBGYXJhaF9WUE4gXHVkODNjXHVkZGU4XHVkODNjXHVkZGVkIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIiLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlfQ==",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-11-09T21:15:35.604Z"
-    },
-    {
-      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.188.106.143:22222?encryption=none&security=none&type=tcp#(S104",
-      "name": "PrivateVPNs",
-      "source": "PrivateVPNs",
-      "date": "2026-11-09T20:30:33.804Z"
-    },
-    {
-      "url": "vless://6430ede6-3f43-4beb-95c0-0fb29e9ea76d@estonia2.banovano.space:17417?mode=auto&path=%2F&security=reality&encryption=none&pbk=yhOC-2sFjE59lY3n0IA0AAluzIpjoJiL0QH1SQ_ZZQ8&fp=edge&spx=%2FyGKROYpW7YoNBsh&type=xhttp&sni=yandex-cdn-mirror.ru&sid=728f3f459ddf#@ICV2RAY",
-      "name": "icv2ray",
-      "source": "icv2ray",
-      "date": "2026-11-09T20:16:32.009Z"
     }
   ]
 }
