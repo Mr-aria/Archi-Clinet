@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-04T06:31:39.612Z",
+  "updated": "2026-12-04T06:46:37.518Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.135.143.20:22222?encryption=none&security=none&type=tcp#(S101",
+      "name": "PrivateVPNs",
+      "source": "PrivateVPNs",
+      "date": "2026-12-04T06:46:35.144Z"
+    },
     {
       "url": "vless://855c7aaa-e7d6-463e-971e-d36032744428@159.195.207.238:49313?&type=tcp&headerType=none&path=%2F#",
       "name": "Farah_VPN",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://88742d38-3f5c-4b9c-b256-7df5db8257ec@107.181.151.128:443?security=reality&encryption=none&pbk=zfsjt2A8ur0qHWIuCG7F9W4wZN3VTuL6fkTljC-9R0s&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=www.mozilla.org&sid=8f79726c5002#@ICV2RAY",
-      "name": "icv2ray",
-      "source": "icv2ray",
-      "date": "2026-11-09T17:16:35.533Z"
-    },
-    {
-      "url": "vless://1cdafc9c-ae44-44d6-a048-8454c5d26733@82.148.227.171:2066?security=reality&encryption=none&pbk=bhujWErtWJ3sKja_9K0VUGYd-Y0mfpPj97AYYoeou34&headerType=&fp=chrome&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=node-9ef92f49.g-magnum.icu&sid=d18f4e#@ICV2RAY",
       "name": "icv2ray",
       "source": "icv2ray",
       "date": "2026-11-09T17:16:35.533Z"
