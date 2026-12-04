@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-04T09:46:33.327Z",
-  "count": 2953,
+  "updated": "2026-12-04T10:00:33.898Z",
+  "count": 2954,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=broxy.saatchi.space&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-04T10:00:29.413Z"
+    },
     {
       "url": "https://t.me/proxy?server=api.com.mur-mur.cv&port=443&secret=FgMBAgABAAH8AwOG4kw63Q==",
       "name": "MyPoroxy",
