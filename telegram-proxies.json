@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-04T10:00:33.898Z",
-  "count": 2954,
+  "updated": "2026-12-04T12:16:34.064Z",
+  "count": 2955,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=poo.fanzon.co.uk&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+      "name": "iRoProxy",
+      "source": "iRoProxy",
+      "date": "2026-12-04T12:16:30.331Z"
+    },
     {
       "url": "https://t.me/proxy?server=broxy.saatchi.space&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
       "name": "ProxyMTProto",
