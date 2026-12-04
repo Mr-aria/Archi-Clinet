@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-04T17:31:36.803Z",
+  "updated": "2026-12-04T18:01:36.648Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://b19c62cc-f2c2-4895-aee1-978a0f58f8c8@170.114.52.2:443?path=%2F&security=tls&encryption=none&insecure=0&host=matrix.phonicsindia.mobi&fp=chrome&type=ws&allowInsecure=0&sni=matrix.phonicsindia.mobi#%40V2ray_Alpha%F0%9F%90%86%204",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2026-12-04T18:01:34.257Z"
+    },
+    {
+      "url": "vless://85efb161-05b3-4329-a061-4a9acf11cd0c@145.249.109.248:443?security=reality&encryption=none&pbk=gM_rANbedeIHB3Y1ltLG60xS1i2TuYt0PKgAgC1TzR4&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=mcsp.67resserv67.info&sid=29455a3a790acbd0#%40V2ray_Alpha%F0%9F%90%86%203",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2026-12-04T18:01:34.257Z"
+    },
+    {
+      "url": "ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.18.139:5555#%40V2ray_Alpha%F0%9F%90%86%205",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2026-12-04T18:01:34.256Z"
+    },
     {
       "url": "vless://855c7aaa-e7d6-463e-971e-d36032744428@159.195.207.238:49313?#",
       "name": "Farah_VPN",
@@ -29983,24 +30001,6 @@
       "name": "Farah_VPN",
       "source": "Farah_VPN",
       "date": "2026-11-09T23:15:31.679Z"
-    },
-    {
-      "url": "vless://99c5b713-dedf-4a10-8070-916ff3f49b0e@193.219.97.198:443?&security=tls&fp=chrome&sni=fs.qicai99.com&type=ws&headerType=none&host=fs.qicai99.com&path=%2F#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-11-09T23:15:31.679Z"
-    },
-    {
-      "url": "vmess://eyJhZGQiOiI1MS42OC4zNC43OCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1NDg1ZGRjZi01NjJiLTQ2MzgtYjkyZS01ZWFiZmU2MGFkODYiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvYnAtdm1lc3MiLCJwY3MiOiIiLCJwb3J0IjoiMjAzMjciLCJwcyI6Ilx1ZDgzY1x1ZGRlYlx1ZDgzY1x1ZGRmNyBKb2luK1RlbGVncmFtOkBGYXJhaF9WUE4gXHVkODNjXHVkZGViXHVkODNjXHVkZGY3Iiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiItLS0iLCJ2IjoiMiIsInZjbiI6IiIsInNraXAtY2VydC12ZXJpZnkiOnRydWV9",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-11-09T23:15:31.679Z"
-    },
-    {
-      "url": "vless://e6df2095-a73c-4043-8693-8d5a03686870@188.114.97.6:443?allowInsecure=0&sni=lucasjow.us.ci&alpn=http/1.1&type=ws&host=lucasjow.us.ci&path=/?Telegram---mehrosaboranfp=chrome&security=tls#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-11-09T21:45:31.700Z"
     }
   ]
 }
