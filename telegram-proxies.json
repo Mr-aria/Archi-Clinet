@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-04T14:47:02.264Z",
-  "count": 2963,
+  "updated": "2026-12-04T15:00:32.027Z",
+  "count": 2965,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=5.222.35.110&port=8443&secret=dd104462821249bd7ac519130220c25d09",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-04T15:00:28.752Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=5.222.35.117&port=8443&secret=dd104462821249bd7ac519130220c25d09",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-04T15:00:28.752Z"
+    },
     {
       "url": "https://t.me/proxy?server=moon.fanzon.co.uk&port=2096&secret=ee79e344818749bd7ac519130220c25d096d6f6f6e2e66616e7a6f6e2e636f2e756b",
       "name": "iRoProxy",
