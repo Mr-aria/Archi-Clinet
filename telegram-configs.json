@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-03T22:16:35.346Z",
+  "updated": "2026-12-04T01:01:39.820Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://bf14dc50-e9f2-49fd-8642-620446edeafb@www.visa.com:2083?sni=v4-77j.pages.dev&type=ws&host=v4-77j.pages.dev&path=/fp=chrome&security=tls#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-04T01:01:37.082Z"
+    },
     {
       "url": "vless://989e7365-cea8-4003-8d6a-70c46b1faadb@static.231.96.98.91.clients.your-server.de:443?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=static.162.118.47.78.clients.your-server.de#MTMVPN",
       "name": "proxy_mtm",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://99c5b713-dedf-4a10-8070-916ff3f49b0e@85.90.197.158:443?&security=tls&fp=chrome&sni=fs.qicai99.com&type=ws&headerType=none&host=fs.qicai99.com&path=%2F#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-11-09T15:45:31.274Z"
-    },
-    {
-      "url": "vless://9e3132b8-b595-444a-833a-2de44789f9d7@91.190.155.173:2083?encryption=none&fp=chrome&host=shephe.dpdns.org&path=%2F&security=tls&sni=shephe.dpdns.org&type=ws#",
       "name": "Farah_VPN",
       "source": "Farah_VPN",
       "date": "2026-11-09T15:45:31.274Z"
