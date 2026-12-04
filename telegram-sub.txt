@@ -1,3 +1,4 @@
+vless://301d514e-4aa0-47b0-ba44-a0cb891cd52f@2.59.183.167:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.samsung.com&fp=chrome&sid=a1b2c3d4&pbk=OZVjfQBboTDTBw0baMFqzVPsVUI4FNQmspTEb0b0zW4#
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.99:19999#
 vless://411ea31f-a1ba-4a70-9cfc-c59b00a6932d@tr.subscriptionservice.ir:8443?security=&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com&headerType=http&type=tcp#%40Shh_Proxy-New%C2%B9
 vless://5d5b329e-857c-4403-85ab-ef32e3251496@tr.subscriptionservice.ir:8443?security=&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com&headerType=http&type=tcp#%40Shh_Proxy-New%E2%81%B5
@@ -4997,4 +4998,3 @@ vless://1653818d-532e-46be-b825-384107fb7c3a@gateway.mediacorphub.org:443?encryp
 vless://a35c508f-4d5d-4531-842e-6e9d43c762c0@2.26.93.109:4443?encryption=none&fp=firefox&mode=auto&path=%2Fapi%2Fv1%2Fsync%2F&security=tls&sni=swo2.nexfile.net&type=xhttp#%F0%9F%AA%AD68@oneclickvpnkeys
 vless://3f5e89d5-591f-4ac9-b071-b05680b573c3@bg2.gacvpn.site:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=SgFQg7srP1xgjWhnSU9lpUMDRlsoLIXlw6nX-mfOdlg&security=reality&sid=1f8bab7ad81089f2&sni=bg2.gacvpn.site&type=tcp#%F0%9F%AA%AD69@oneclickvpnkeys
 vmess://a98a98cb-ae86-43ae-b695-cf0dbcad3fc2@176.65.151.175:11674?encryption=auto&security=none&type=tcp#%F0%9F%AA%AD70@oneclickvpnkeys
-vless://53555197-bf0a-49e6-bea1-211fcfc1d962@45.81.252.143:2053?alpn=h2&encryption=none&security=tls&sni=germany3.banovano.space&type=grpc#%F0%9F%AA%AD71@oneclickvpnkeys
