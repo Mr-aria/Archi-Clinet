@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-05T21:31:43.808Z",
-  "count": 3084,
+  "updated": "2026-12-05T22:00:30.771Z",
+  "count": 3085,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=host.bahraman.co.uk&port=443&secret=ee79e344818749bd7ac519130220c25d09686f73742e62616872616d616e2e636f2e756b",
+      "name": "YamYamProxy",
+      "source": "YamYamProxy",
+      "date": "2026-12-05T22:00:29.066Z"
+    },
     {
       "url": "https://t.me/proxy?server=46.224.81.232&port=2087&secret=TcdgNgKloiUytfrFmgMCIMJdjjRueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
       "name": "v2ryNG01",
