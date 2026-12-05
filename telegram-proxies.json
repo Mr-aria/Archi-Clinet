@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-05T18:00:35.262Z",
-  "count": 3060,
+  "updated": "2026-12-05T18:30:37.764Z",
+  "count": 3061,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=85.133.200.149&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+      "name": "YamYamProxy",
+      "source": "YamYamProxy",
+      "date": "2026-12-05T18:30:32.398Z"
+    },
     {
       "url": "https://t.me/proxy?server=Samecore.sincevidaokthen.co.uk&port=443&secret=ca2a359591ad2004613c455c1f4d8d90",
       "name": "ProxyMTProto",
