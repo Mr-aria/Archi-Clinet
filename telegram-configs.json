@@ -1,7 +1,49 @@
 {
-  "updated": "2026-12-05T17:31:34.808Z",
+  "updated": "2026-12-05T17:46:33.645Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://6ff8a124-831e-457f-b63b-1a87f82fe2cf@45.145.56.87:443?security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=edge&type=grpc&allowInsecure=0&sni=de.omgcloud.ru#",
+      "name": "proxy_mtm",
+      "source": "proxy_mtm",
+      "date": "2026-12-05T17:46:32.477Z"
+    },
+    {
+      "url": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpoNER2WTVBSnFvcG56b3A0ZFN1eWFlZ3lHcU9LTmtOeg@213.176.16.147:1080#",
+      "name": "proxy_mtm",
+      "source": "proxy_mtm",
+      "date": "2026-12-05T17:46:32.477Z"
+    },
+    {
+      "url": "vmess://eyJhZGQiOiJubGRpcmVjdC5tZWhjaGFubmVsLmlyIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6ImRhMTFiYzdmLTFiNjAtNDNjYi1iMzE0LWYxYWVmOWU5YmY5MyIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMjA5NSIsInBzIjoiVGVsZWdyYW0gQG10bXZwbiAiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9",
+      "name": "proxy_mtm",
+      "source": "proxy_mtm",
+      "date": "2026-12-05T17:46:32.477Z"
+    },
+    {
+      "url": "vless://2268adb8-613b-42ec-85d4-abc53051517b@103.246.248.3:443?security=tls&encryption=none&insecure=0&headerType=&fp=firefox&type=tcp&allowInsecure=0&sni=pl.slopworks.co.uk#",
+      "name": "proxy_mtm",
+      "source": "proxy_mtm",
+      "date": "2026-12-05T17:46:32.477Z"
+    },
+    {
+      "url": "vless://6ff8a124-831e-457f-b63b-1a87f82fe2cf@45.145.56.87:443?mode=gun&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=edge&type=grpc&allowInsecure=0&sni=de.omgcloud.ru#",
+      "name": "proxy_mtm",
+      "source": "proxy_mtm",
+      "date": "2026-12-05T17:46:32.477Z"
+    },
+    {
+      "url": "vless://IMBAVPN_ebe820b6_1_1@155.212.190.83:443?security=reality&encryption=none&pbk=bdfd_LB5pYNEg8uYGOikTbAiGnRcvdla0EG5jr99gR0&headerType=&fp=firefox&spx=%2FTRwCijNnVTcT8OH&type=tcp&flow=xtls-rprx-vision&sni=amd.com&sid=02#",
+      "name": "proxy_mtm",
+      "source": "proxy_mtm",
+      "date": "2026-12-05T17:46:32.477Z"
+    },
+    {
+      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@18.134.114.42:22222?encryption=none&security=none&type=tcp#(S101",
+      "name": "PrivateVPNs",
+      "source": "PrivateVPNs",
+      "date": "2026-12-05T17:46:31.796Z"
+    },
     {
       "url": "vless://c9c0a897-3a9a-461d-9185-50654ed88180@cdn.plumstatic.com:443?path=%2Fws%23TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI%3Fed%3D2048&security=tls&encryption=none&insecure=0&host=cdn.plumstatic.com&fp=chrome&type=ws&allowInsecure=0&sni=cdn.plumstatic.com#Tel%40MARAMBASHI%20%F0%9F%87%BA%F0%9F%87%A6",
       "name": "MARAMBASHI",
@@ -29959,48 +30001,6 @@
       "name": "MARAMBASHI",
       "source": "MARAMBASHI",
       "date": "2026-11-11T17:15:30.361Z"
-    },
-    {
-      "url": "vless://99c5b713-dedf-4a10-8070-916ff3f49b0e@162.159.198.1:443?path=%2F%3FTELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI%3Fed%3D2560&security=tls&encryption=none&insecure=0&host=fs.qicai99.com&fp=chrome&type=ws&allowInsecure=0&sni=fs.qicai99.com#Tel%40MARAMBASHI%20%F0%9F%87%A7%F0%9F%87%B7",
-      "name": "MARAMBASHI",
-      "source": "MARAMBASHI",
-      "date": "2026-11-11T17:15:30.361Z"
-    },
-    {
-      "url": "vless://4054fdc2-ee80-4419-8a8e-d937df4719e2@78.159.250.107:443?security=reality&encryption=none&pbk=drY21DHNOr6ezJLA2B10mzTExeJ9-gVBfTBNLwVBtWI&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=qq.utiltools.site#Tel%40MARAMBASHI%20%F0%9F%87%A7%F0%9F%87%B7",
-      "name": "MARAMBASHI",
-      "source": "MARAMBASHI",
-      "date": "2026-11-11T17:15:30.361Z"
-    },
-    {
-      "url": "vless://Fluffy_VPN-Oth8rOq3@104.171.135.229:443?security=reality&encryption=none&pbk=mpo4BIcoWiMXAQGt5a8IJ4MFkPJQyLC50dO_bXzC7z0&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=absolute-disaster.org#Tel%40MARAMBASHI%20%F0%9F%87%A7%F0%9F%87%B7",
-      "name": "MARAMBASHI",
-      "source": "MARAMBASHI",
-      "date": "2026-11-11T17:15:30.361Z"
-    },
-    {
-      "url": "vless://67cd3349-f789-4cbb-8b91-4b6b1654ce7c@151.101.36.88:443?mode=auto&path=%2F%3F%40MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI%3Fed%3D2048&security=tls&encryption=none&insecure=0&host=ovd5.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=accounts.fastly.com#Tel%40MARAMBASHI%20%F0%9F%87%A7%F0%9F%87%B7",
-      "name": "MARAMBASHI",
-      "source": "MARAMBASHI",
-      "date": "2026-11-11T17:15:30.361Z"
-    },
-    {
-      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@18.169.33.146:22222?encryption=none&security=none&type=tcp#(S102",
-      "name": "PrivateVPNs",
-      "source": "PrivateVPNs",
-      "date": "2026-11-11T17:00:32.720Z"
-    },
-    {
-      "url": "vless://9443badf-414f-4b12-b19a-7cc2c7431163@190.93.244.47:8443?path=%2Fman&security=tls&encryption=none&insecure=0&host=moz.ar-marz.fun&fp=firefox&type=ws&allowInsecure=0&sni=moz.ar-marz.fun#%40V2ray_Alpha%F0%9F%8D%B6%205",
-      "name": "V2ray_Alpha",
-      "source": "V2ray_Alpha",
-      "date": "2026-11-11T16:45:31.148Z"
-    },
-    {
-      "url": "vless://9443badf-414f-4b12-b19a-7cc2c7431163@173.245.49.114:8443?path=%2Fman&security=tls&encryption=none&insecure=0&host=moz.ar-marz.fun&fp=firefox&type=ws&allowInsecure=0&sni=moz.ar-marz.fun#%40V2ray_Alpha%F0%9F%8D%B6%204",
-      "name": "V2ray_Alpha",
-      "source": "V2ray_Alpha",
-      "date": "2026-11-11T16:45:31.148Z"
     }
   ]
 }
