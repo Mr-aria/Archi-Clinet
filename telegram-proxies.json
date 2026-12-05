@@ -1,7 +1,85 @@
 {
-  "updated": "2026-12-05T08:00:34.757Z",
-  "count": 3012,
+  "updated": "2026-12-05T08:16:49.917Z",
+  "count": 3025,
   "proxies": [
+    {
+      "url": "tg://proxy?server=194.60.228.173&port=8880&secret=79e344818749bd7ac519130220c25d09",
+      "name": "proxy_badss",
+      "source": "proxy_badss",
+      "date": "2026-12-05T08:16:37.948Z"
+    },
+    {
+      "url": "tg://proxy?server=mizaneshgh2.co.uk&port=4455&secret=dd104462821249bd7ac519130220c25d09",
+      "name": "proxy_badss",
+      "source": "proxy_badss",
+      "date": "2026-12-05T08:16:37.948Z"
+    },
+    {
+      "url": "tg://proxy?server=85.133.200.41&port=8880&secret=dd79e344818749bd7ac519130220c25d09",
+      "name": "proxy_badss",
+      "source": "proxy_badss",
+      "date": "2026-12-05T08:16:37.948Z"
+    },
+    {
+      "url": "tg://proxy?server=87.248.144.254&port=2053&secret=79e344818749bd7ac519130220c25d09",
+      "name": "proxy_badss",
+      "source": "proxy_badss",
+      "date": "2026-12-05T08:16:37.948Z"
+    },
+    {
+      "url": "tg://proxy?server=112u.masi.ir.he6fhd.ru&port=8443&secret=dd104462821249bd7ac519130220c25d09",
+      "name": "proxy_badss",
+      "source": "proxy_badss",
+      "date": "2026-12-05T08:16:37.948Z"
+    },
+    {
+      "url": "tg://proxy?server=172.104.203.20&port=4366&secret=79e344818749bd7ac519130220c25d09",
+      "name": "proxy_badss",
+      "source": "proxy_badss",
+      "date": "2026-12-05T08:16:37.948Z"
+    },
+    {
+      "url": "tg://proxy?server=194.60.228.29&port=2096&secret=79e344818749bd7ac519130220c25d09",
+      "name": "proxy_badss",
+      "source": "proxy_badss",
+      "date": "2026-12-05T08:16:37.948Z"
+    },
+    {
+      "url": "tg://proxy?server=85.133.219.13&port=8443&secret=104462821249bd7ac519130220c25d09",
+      "name": "proxy_badss",
+      "source": "proxy_badss",
+      "date": "2026-12-05T08:16:37.948Z"
+    },
+    {
+      "url": "tg://proxy?server=178.104.218.207&port=8443&secret=dd104462821249bd7ac519130220c25d09",
+      "name": "proxy_badss",
+      "source": "proxy_badss",
+      "date": "2026-12-05T08:16:37.948Z"
+    },
+    {
+      "url": "tg://proxy?server=85.8.231.219&port=8443&secret=dd64757374696e74686577696e642e6972",
+      "name": "proxy_badss",
+      "source": "proxy_badss",
+      "date": "2026-12-05T08:16:37.947Z"
+    },
+    {
+      "url": "tg://proxy?server=https-dns.dnstls.info&port=443&secret=79e344818749bd7ac519130220c25d09",
+      "name": "proxy_badss",
+      "source": "proxy_badss",
+      "date": "2026-12-05T08:16:37.947Z"
+    },
+    {
+      "url": "tg://proxy?server=45.135.194.195&port=443&secret=373b504976180b29fca91048925c0a75",
+      "name": "proxy_badss",
+      "source": "proxy_badss",
+      "date": "2026-12-05T08:16:37.947Z"
+    },
+    {
+      "url": "tg://proxy?server=167.235.128.85&port=443&secret=dddccf216b15975abd2ef0243d1f3723c0",
+      "name": "proxy_badss",
+      "source": "proxy_badss",
+      "date": "2026-12-05T08:16:37.947Z"
+    },
     {
       "url": "https://t.me/proxy?server=167.233.176.245&port=443&secret=3WnC67mHdpigPII8f31lFVQ",
       "name": "ProxyMTProto",
