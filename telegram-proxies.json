@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-05T12:00:37.171Z",
-  "count": 3032,
+  "updated": "2026-12-05T12:46:58.730Z",
+  "count": 3033,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=api.google.com.shansibezanim-co.cfd.&port=443&secret=FpABAiIBhwH8AwOG42xL3Q%3D%3D",
+      "name": "MyPoroxy",
+      "source": "MyPoroxy",
+      "date": "2026-12-05T12:46:46.217Z"
+    },
     {
       "url": "https://t.me/proxy?server=shop.maheno.cn.com&port=443&secret=ee79e344818749bd7ac519130220c25d0973686f702e6d6168656e6f2e636e2e636f6d",
       "name": "YamYamProxy",
