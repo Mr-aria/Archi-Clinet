@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-04T23:00:37.113Z",
+  "updated": "2026-12-05T00:01:35.968Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vmess://eyJhZGQiOiIzOC4yMi4xNy44OSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiJcdWQ4M2NcdWRkZmFcdWQ4M2NcdWRkZjggSm9pbitUZWxlZ3JhbTpARmFyYWhfVlBOIFx1ZDgzY1x1ZGRmYVx1ZDgzY1x1ZGRmOCIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlfQ==",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-05T00:01:33.176Z"
+    },
     {
       "url": "vmess://eyJhZGQiOiJkYXNoYm9hcmQuZGF5bGlzaG9wLnRvcCIsImFpZCI6IjAiLCJob3N0IjoiIiwiaWQiOiIzNGUxNjhlNS02MWQ4LTRlYzUtODMzMS1iZmRjNzYxNzgxMzciLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjUzODgiLCJwcyI6IlN2cvCfh7Pwn4exIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIifQ==",
       "name": "V2rayNG3",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpTTEZ3SXBVZTc5TXV1RmNx@20.164.212.218:443#",
-      "name": "V2ray_official",
-      "source": "V2ray_official",
-      "date": "2026-11-10T20:46:31.599Z"
-    },
-    {
-      "url": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4ZHMxMGJRcnZZNEtFOFR6@68.219.96.146:443#",
       "name": "V2ray_official",
       "source": "V2ray_official",
       "date": "2026-11-10T20:46:31.599Z"
