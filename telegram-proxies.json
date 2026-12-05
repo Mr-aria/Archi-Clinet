@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-05T18:30:37.764Z",
-  "count": 3061,
+  "updated": "2026-12-05T18:31:45.590Z",
+  "count": 3064,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=85.133.199.14&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "free_netplus",
+      "source": "free_netplus",
+      "date": "2026-12-05T18:31:33.478Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=85.133.199.15&port=8443&secret=EERighJJvXrFGRMCIMJdCQAAq5W5G55ZWt0YW5ldC5jb21mYXJheqF2LmNvbXZhbi5uYWp2YS5jb20AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "name": "free_netplus",
+      "source": "free_netplus",
+      "date": "2026-12-05T18:31:33.478Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=85.133.199.17&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "free_netplus",
+      "source": "free_netplus",
+      "date": "2026-12-05T18:31:33.478Z"
+    },
     {
       "url": "https://t.me/proxy?server=85.133.200.149&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ",
       "name": "YamYamProxy",
