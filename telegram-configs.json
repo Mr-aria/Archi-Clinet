@@ -1,7 +1,61 @@
 {
-  "updated": "2026-12-05T20:30:31.311Z",
+  "updated": "2026-12-05T20:45:33.032Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://8bb77b5e-1570-403f-b83c-829c4e455f77@172.96.192.167:8443?encryption=none&fp=&pbk=c00UqbEvKwmOxuFrUDwtDUc_pkaSWIJdnNB9oR4j_WU&security=reality&sid=c9de415d4fbfe49f&sni=www.cloudflare.com&type=tcp#%E2%9C%8591@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-05T20:45:32.514Z"
+    },
+    {
+      "url": "trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@66.212.28.12:8620?sni=t07.emfast.top#%E2%9C%8592@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-05T20:45:32.514Z"
+    },
+    {
+      "url": "vmess://8a3d03bc-9b35-43b4-d901-c8531f2bbc6d@8.222.172.146:54327?encryption=auto&host=8.222.172.146&path=%2Fpages&security=none&type=ws#%E2%9C%8593@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-05T20:45:32.514Z"
+    },
+    {
+      "url": "trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t06.emfast.top:3756#%E2%9C%8594@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-05T20:45:32.514Z"
+    },
+    {
+      "url": "hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.54:443/?insecure=1&sni=vpn-hk-004.fastervpn.world#%E2%9C%8596@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-05T20:45:32.514Z"
+    },
+    {
+      "url": "hysteria2://self%3Ax6uDCwbYrdqPUcmotDvuGXOi@vps.wannian.fun:8444/?sni=vps.wannian.fun#%E2%9C%8597@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-05T20:45:32.514Z"
+    },
+    {
+      "url": "vless://3c17ead6-201a-4fba-8246-6327b911a1be@172.235.51.71:443?encryption=none&fp=&path=%2Fws&pbk=rzeXNEmuocvPVMnmettRsJbHQGjQGaZoH7jNw_3GUD8&security=reality&sid=4bf84b30&sni=itunes.apple.com&type=ws#%E2%9C%8598@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-05T20:45:32.514Z"
+    },
+    {
+      "url": "vless://cb42c4e1-bf58-4236-b2ca-80683b1f2562@47.77.239.41:443?allowInsecure=1&encryption=none&flow=xtls-rprx-vision&fp=chrome&security=tls&sni=47.77.239.41&type=tcp#%E2%9C%8599@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-05T20:45:32.514Z"
+    },
+    {
+      "url": "hysteria2://YlijfGmWucFyK7CWFSvhzNw9@103.246.219.152:443/?sni=sky1.tw.fastline0927.com#%E2%9C%85100@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-05T20:45:32.514Z"
+    },
     {
       "url": "vless://d715256a-732e-4a96-bbcc-cf808040a11e@202.181.148.76:443?security=reality&encryption=none&pbk=JGKUjcu8BHj4ciJsms_Lro3ZZTAM4gUfq7YreLdPNSU&headerType=none&fp=firefox&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=www.yandex.ru&sid=344dfc08248a9815#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29",
       "name": "prrofile_purple",
@@ -29947,60 +30001,6 @@
       "name": "Farah_VPN",
       "source": "Farah_VPN",
       "date": "2026-11-11T19:15:31.078Z"
-    },
-    {
-      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.224.233.144:22222?encryption=none&security=none&type=tcp#(S103",
-      "name": "PrivateVPNs",
-      "source": "PrivateVPNs",
-      "date": "2026-11-11T19:00:34.725Z"
-    },
-    {
-      "url": "vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGYyXHVkODNjXHVkZGZlIEpvaW4rVGVsZWdyYW06QEZhcmFoX1ZQTiBcdWQ4M2NcdWRkZjJcdWQ4M2NcdWRkZmUiLCJhZGQiOiI0Ny4yNTAuMTM1LjI0NCIsInBvcnQiOiIxMDAwMCIsImlkIjoiYWVkYzY2YjgtOTlkNy00YTIxLTgzMTAtNjE4NzBlN2Y4NzBkIiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoiIiwidGxzIjoiIiwiYWxwbiI6IiIsInNraXAtY2VydC12ZXJpZnkiOnRydWV9",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-11-11T18:45:44.412Z"
-    },
-    {
-      "url": "vless://1d4e18bd-1f26-4915-b35a-7ace4826e76a@194.61.31.126:2053?security=reality&encryption=none&pbk=PuAGLfJy6cu1TNoHuKIKSxPetCbZI41fc8hQDjWPIAU&headerType=&fp=chrome&type=tcp&sni=www.apple.com&sid=9980e0609b0d3891#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-11-11T18:45:44.412Z"
-    },
-    {
-      "url": "vless://4201786b-d99b-4147-a5f0-20d47acddb81@4935e4t.de25.h1clayd.click:443?security=reality&type=tcp&packetEncoding=xudp&sni=4935e4t.de25.h1clayd.click&fp=firefox&flow=xtls-rprx-vision&sid=6976d670818644cc&pbk=MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-11-11T18:15:30.066Z"
-    },
-    {
-      "url": "vless://dbf3f074-3b18-43f3-b82a-debd8c879c69@167.17.64.67:10303?security=reality&type=tcp&packetEncoding=xudp&sni=www.apple.com&fp=chrome&flow=xtls-rprx-vision&sid=14f18ef16e7c32cc&pbk=RCm8x1FrSdaJ2NY9k5deQQZilwbubeK-4bcH_6E31wk#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-11-11T18:15:30.066Z"
-    },
-    {
-      "url": "vless://1d1eda2e-0bd7-4478-877b-1c5425c6c4dd@144.31.157.41:443?security=reality&type=tcp&packetEncoding=xudp&sni=tradingview.com&fp=firefox&flow=xtls-rprx-vision&sid=8f3c6e2a1b5d4f09&pbk=yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38&encryption=none#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-11-11T17:45:29.968Z"
-    },
-    {
-      "url": "vless://dbf3f074-3b18-43f3-b82a-debd8c879c69@66.163.118.113:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.apple.com&fp=chrome&flow=xtls-rprx-vision&sid=32209e627ee109c7&pbk=PwN5VWqwWKVfrqqrbLE4kzVu9vIXSENAUiAPjMWIrVY&encryption=none#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-11-11T17:45:29.968Z"
-    },
-    {
-      "url": "vless://3f5e89d5-591f-4ac9-b071-b05680b573c3@131.123.43.103:443?security=reality&type=tcp&packetEncoding=xudp&sni=bg2.gacvpn.site&fp=firefox&flow=xtls-rprx-vision&sid=1f8bab7ad81089f2&pbk=SgFQg7srP1xgjWhnSU9lpUMDRlsoLIXlw6nX-mfOdlg#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-11-11T17:45:29.968Z"
-    },
-    {
-      "url": "vless://dbf3f074-3b18-43f3-b82a-debd8c879c69@31.22.10.239:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.apple.com&fp=chrome&flow=xtls-rprx-vision&sid=09af1b0c92e6fed4&pbk=5rF9gThFLwVXRoVF8CQXcZbNXACv3SR4ob0TVyfbCWI&encryption=none#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-11-11T17:45:29.968Z"
     }
   ]
 }
