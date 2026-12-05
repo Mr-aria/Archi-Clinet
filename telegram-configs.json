@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-05T11:46:38.565Z",
+  "updated": "2026-12-05T12:00:31.952Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://a5ab68e6-705d-4df6-af68-a6968d11f0bb@179.254.166.7:443?mode=gun&security=tls&encryption=none&insecure=0&fp=chrome&type=grpc&serviceName=%2Fgrpc.reflection.v1alpha.ServerReflection%2FServerReflectionInfo%2F&allowInsecure=0&sni=slotsecondary.cleanfoodshop.org#%F0%9F%87%A9%F0%9F%87%AA%40FreakConfig",
+      "name": "freakconfig",
+      "source": "freakconfig",
+      "date": "2026-12-05T12:00:28.901Z"
+    },
     {
       "url": "vless://76110fbf-c291-4a30-8d19-bd4d42609562@185.62.58.37:8443?security=reality&encryption=none&pbk=XwaezAKw_APVi8TnZZK5awWzIQolSuXU_lChaXdY1yQ&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cdn.bobrui.ca&sid=fa4d4384c8965775#MTMVPN-304",
       "name": "proxy_mtm",
@@ -29995,12 +30001,6 @@
       "name": "mehrosaboran",
       "source": "mehrosaboran",
       "date": "2026-11-11T11:31:34.854Z"
-    },
-    {
-      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.36.154.160:22222?encryption=none&security=none&type=tcp#(S103",
-      "name": "PrivateVPNs",
-      "source": "PrivateVPNs",
-      "date": "2026-11-11T11:00:32.667Z"
     }
   ]
 }
