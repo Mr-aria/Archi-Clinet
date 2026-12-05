@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-05T08:16:49.917Z",
-  "count": 3025,
+  "updated": "2026-12-05T08:46:32.604Z",
+  "count": 3027,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=srv-rnfxra.nether.cfd&port=443&secret=ee1bb22ea6a544ba8bc309deba31a869e5646c2e676f6f676c652e636f6d",
+      "name": "proxy_mtm",
+      "source": "proxy_mtm",
+      "date": "2026-12-05T08:46:31.289Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=srv-jstvbp.giverra.sbs&port=443&secret=eeb7954a8260a8a93d5f1c2b3eb1567df7646c2e676f6f676c652e636f6d",
+      "name": "proxy_mtm",
+      "source": "proxy_mtm",
+      "date": "2026-12-05T08:46:31.289Z"
+    },
     {
       "url": "tg://proxy?server=194.60.228.173&port=8880&secret=79e344818749bd7ac519130220c25d09",
       "name": "proxy_badss",
