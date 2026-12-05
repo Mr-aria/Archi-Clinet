@@ -1,7 +1,37 @@
 {
-  "updated": "2026-12-05T05:01:37.314Z",
+  "updated": "2026-12-05T05:31:35.180Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://792adb6f-cf3d-0001-92a7-018295ec24e6@94.228.222.89:443?security=reality&encryption=none&pbk=6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=key-master-saver.com&sid=1c3e8241a8743df9#Tel%40MARAMBASHI%20%F0%9F%87%A7%F0%9F%87%B7",
+      "name": "MARAMBASHI",
+      "source": "MARAMBASHI",
+      "date": "2026-12-05T05:31:32.448Z"
+    },
+    {
+      "url": "vless://4b1f802a-1004-4ab1-8f8a-a44c0cb70f87@de1.0a0.uk:443?security=reality&encryption=none&pbk=rrpk5WSvxhvJQeXsGHN74r9umdeyrp76BkkPDjAgBDM&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=d7f53772804d2cd0#Tel%40MARAMBASHI%20%F0%9F%87%A7%F0%9F%87%B7",
+      "name": "MARAMBASHI",
+      "source": "MARAMBASHI",
+      "date": "2026-12-05T05:31:32.448Z"
+    },
+    {
+      "url": "vless://5f4e9bd0-4c9a-416b-92c3-ca43174728de@104.20.0.89:2053?path=%2F%3FTELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI%3Fed%3D2560&security=tls&encryption=none&insecure=0&host=farsnewsir.pages.dev&fp=chrome&type=ws&allowInsecure=0&sni=farsnewsir.pages.dev#Tel%40MARAMBASHI%20%F0%9F%87%A7%F0%9F%87%B7",
+      "name": "MARAMBASHI",
+      "source": "MARAMBASHI",
+      "date": "2026-12-05T05:31:32.448Z"
+    },
+    {
+      "url": "vless://fedcf544-dc4f-4160-affc-d6aa35fc7e58@nl.alpheratzz.org:8443?security=tls&alpn=h2&encryption=none&insecure=0&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=firefox&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=api-v1-6b10251e.vmagnum.win#Tel%40MARAMBASHI%20%F0%9F%87%A7%F0%9F%87%B7",
+      "name": "MARAMBASHI",
+      "source": "MARAMBASHI",
+      "date": "2026-12-05T05:31:32.448Z"
+    },
+    {
+      "url": "vless://e5827b6d-aa77-4ab8-a670-24193cfd1ec5@45.131.65.242:443?security=reality&encryption=none&pbk=K41mxSIT1WcM8QEiZQxs7n_qOroaPucFMHamzWICKVQ&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&sni=playza-app.com#Tel%40MARAMBASHI%20%F0%9F%87%A7%F0%9F%87%B7",
+      "name": "MARAMBASHI",
+      "source": "MARAMBASHI",
+      "date": "2026-12-05T05:31:32.448Z"
+    },
     {
       "url": "vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@89.40.0.183:443?&security=reality&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&sid=0b7a02ad3ef5b4e3&fp=firefox&sni=bdc5a0t.lt3.h1clayd.click&type=tcp&headerType=none&host=bdc5a0t.lt3.h1clayd.click&path=%2F#",
       "name": "Farah_VPN",
@@ -29968,36 +29998,6 @@
     },
     {
       "url": "vless://57beeeb0-03fc-4fc9-94da-7604488a7134@zftr.zalolink.com:22152?security=reality&encryption=none&pbk=dDf2TcDNn3Kk8pAp4EnNC4ZUAmGkzAapRFGFe-41IEk&headerType=&fp=ios&type=tcp&flow=xtls-rprx-vision&sni=iosapps.itunes.apple.com&sid=86f6705960e3e3#",
-      "name": "V2ray_official",
-      "source": "V2ray_official",
-      "date": "2026-11-10T21:16:29.632Z"
-    },
-    {
-      "url": "vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@15.204.97.197:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn&sid=01#",
-      "name": "V2ray_official",
-      "source": "V2ray_official",
-      "date": "2026-11-10T21:16:29.632Z"
-    },
-    {
-      "url": "vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@62.210.91.10:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn&sid=01#",
-      "name": "V2ray_official",
-      "source": "V2ray_official",
-      "date": "2026-11-10T21:16:29.632Z"
-    },
-    {
-      "url": "vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.86:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn&sid=01#",
-      "name": "V2ray_official",
-      "source": "V2ray_official",
-      "date": "2026-11-10T21:16:29.632Z"
-    },
-    {
-      "url": "vless://1eb33701-6461-4678-8190-330304d762c9@jar.onlinevip1.ir:2053?security=reality&encryption=none&pbk=ZiIizosCKGTTeP9eipq17Q7NnWZvMb44kvmdNqEmtFY&headerType=&fp=chrome&spx=%2F9448ecba0b08d02&type=tcp&sni=amazon.com&sid=376fe4#",
-      "name": "V2ray_official",
-      "source": "V2ray_official",
-      "date": "2026-11-10T21:16:29.632Z"
-    },
-    {
-      "url": "vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.103:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn&sid=01#",
       "name": "V2ray_official",
       "source": "V2ray_official",
       "date": "2026-11-10T21:16:29.632Z"
