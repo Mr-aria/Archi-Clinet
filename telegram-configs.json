@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-05T10:15:31.574Z",
+  "updated": "2026-12-05T10:16:35.946Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@18.135.170.68:22222?encryption=none&security=none&type=tcp#(S102",
+      "name": "PrivateVPNs",
+      "source": "PrivateVPNs",
+      "date": "2026-12-05T10:16:33.762Z"
+    },
     {
       "url": "hysteria2://2f0fccb6-4a86-4d9f-9e03-a2dfee6ed7f5@89.105.219.106:8443/?sni=speedtestmark.com#%E2%9C%851@oneclickvpnkeys",
       "name": "oneclickvpnkeys",
@@ -29995,12 +30001,6 @@
       "name": "Farah_VPN",
       "source": "Farah_VPN",
       "date": "2026-11-11T09:15:33.637Z"
-    },
-    {
-      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.42.168.161:22222?encryption=none&security=none&type=tcp#(S102",
-      "name": "PrivateVPNs",
-      "source": "PrivateVPNs",
-      "date": "2026-11-11T09:00:32.848Z"
     }
   ]
 }
