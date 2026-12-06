@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-06T02:31:42.311Z",
+  "updated": "2026-12-06T03:31:38.552Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://47525ee4-b128-444a-bcc6-95917b5e2053@104.21.87.20:2083?&security=tls&fp=chrome&alpn=http%2F1.1&sni=cdn.crackerbinam.org&type=ws&headerType=none&host=cdn.crackerbinam.org&path=%2Fconnect-a7b2#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-06T03:31:35.665Z"
+    },
+    {
+      "url": "vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.16.148.244:8080?&type=ws&headerType=none&host=free.nadun.store&path=%2F#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-06T03:31:35.665Z"
+    },
+    {
+      "url": "vless://c9c0a897-3a9a-461d-9185-50654ed88180@cdn2.plumstatic.com:443?&security=tls&fp=chrome&sni=cdn2.plumstatic.com&type=ws&headerType=none&host=cdn2.plumstatic.com&path=%2Fws#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-06T03:31:35.664Z"
+    },
     {
       "url": "vmess://eyJhZGQiOiIxOTMuMTA4LjExOS44NyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiJcdWQ4M2NcdWRkZTlcdWQ4M2NcdWRkZWEgSm9pbitUZWxlZ3JhbTpARmFyYWhfVlBOIFx1ZDgzY1x1ZGRlOVx1ZDgzY1x1ZGRlYSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlfQ==",
       "name": "Farah_VPN",
@@ -29983,24 +30001,6 @@
       "name": "MARAMBASHI",
       "source": "MARAMBASHI",
       "date": "2026-11-11T20:15:33.540Z"
-    },
-    {
-      "url": "vless://efd11a89-7506-44ce-95b6-6654859f155b@170.114.46.6:2096?path=%2F%3FTELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI%3Fed%3D2048&security=tls&encryption=none&insecure=0&host=pcloud.z-tas.com&fp=chrome&type=ws&allowInsecure=0&sni=pcloud.z-tas.com#Tel%40MARAMBASHI%20%F0%9F%87%A9%F0%9F%87%AA",
-      "name": "MARAMBASHI",
-      "source": "MARAMBASHI",
-      "date": "2026-11-11T20:15:33.540Z"
-    },
-    {
-      "url": "vless://ab223342-2da1-447b-8c38-6f58f12b92b0@95.169.9.188:42127?security=reality&encryption=none&pbk=PrT425XRELfK8LyAggHgC0JvyO7Aow7ccx9safXkjnY&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.bing.com&sid=13d2fb17c035fa9d#Tel%40MARAMBASHI%20%F0%9F%87%A9%F0%9F%87%AA",
-      "name": "MARAMBASHI",
-      "source": "MARAMBASHI",
-      "date": "2026-11-11T20:15:33.540Z"
-    },
-    {
-      "url": "vless://90157e25-cee1-4217-921e-91f300bc1a24@89.105.218.154:443?security=reality&encryption=none&pbk=1vSZjvhZO01oAEH3b7eebR1qF5dLU1Dq2E7xu8pwGSs&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=golos.mail.ru&sid=428ef87fd47a3a32#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29",
-      "name": "prrofile_purple",
-      "source": "prrofile_purple",
-      "date": "2026-11-11T20:01:32.390Z"
     }
   ]
 }
