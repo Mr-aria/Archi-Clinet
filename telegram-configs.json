@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-06T03:31:38.552Z",
+  "updated": "2026-12-06T05:01:32.133Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://88281d02-b387-4fe3-918e-26ed331e6d08@2.59.134.226:443?encryption=none&security=tls&type=tcp&sni=rich-falcon.cdn.cachefleet.com&flow=xtls-rprx-vision&fp=qq&pbk=1sSmdw90uTiGuitDvp_q8zcXTcHXKQS3IVjA7T1UNiY#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-06T05:01:29.983Z"
+    },
     {
       "url": "vless://47525ee4-b128-444a-bcc6-95917b5e2053@104.21.87.20:2083?&security=tls&fp=chrome&alpn=http%2F1.1&sni=cdn.crackerbinam.org&type=ws&headerType=none&host=cdn.crackerbinam.org&path=%2Fconnect-a7b2#",
       "name": "Farah_VPN",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://dc620cd6-a9d8-4a0f-8f18-006b895db77e@66.70.179.198:2053?security=reality&encryption=none&pbk=k4l6TxwkBbx9DhZAFpByq5rfCWFSgyOex3f_eFe9CWU&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&sni=www.cloudflare.com&sid=83f8317a948bb769#Tel%40MARAMBASHI%20%F0%9F%87%A9%F0%9F%87%AA",
-      "name": "MARAMBASHI",
-      "source": "MARAMBASHI",
-      "date": "2026-11-11T20:15:33.540Z"
-    },
-    {
-      "url": "vless://ecc0e60a-f2cc-4266-8353-b228df89730a@45.92.219.47:443?security=reality&encryption=none&pbk=GBO_paFyK9FihgPMH8r_vHa4IKMkSGfvAQ2fhPK_1H4&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=ty.galactichub.online#Tel%40MARAMBASHI%20%F0%9F%87%A9%F0%9F%87%AA",
       "name": "MARAMBASHI",
       "source": "MARAMBASHI",
       "date": "2026-11-11T20:15:33.540Z"
