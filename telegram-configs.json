@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-06T17:31:33.867Z",
+  "updated": "2026-12-06T18:00:32.035Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vmess://eyJhZGQiOiIxNjkuMTk3LjE0Mi4yMiIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiMTY5LjE5Ny4xNDIuMjIiLCJpZCI6ImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTgwMDAiLCJwcyI6IvCfh7rwn4e4QEZyZWFrQ29uZmlnIiwic2N5IjoiYXV0byIsInNuaSI6IjE2OS4xOTcuMTQyLjIyIiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9",
+      "name": "freakconfig",
+      "source": "freakconfig",
+      "date": "2026-12-06T18:00:29.001Z"
+    },
     {
       "url": "vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@193.3.189.14:443?security=reality&encryption=none&pbk=WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY&headerType=none&fp=chrome&type=tcp&sni=ea3933t.fi1.h1clayd.click&sid=8bb8b79f1b956c75#%40V2ray_Alpha%F0%9F%A4%A9%202",
       "name": "V2ray_Alpha",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://60a2998c-cd85-562e-a3fd-396e4925dd3a@web.turbooserver.net.tr:8443?security=none&encryption=none&host=dynu.com&headerType=http&type=tcp#Free%20x330%20%40Outline_Vpn",
-      "name": "outline_vpn",
-      "source": "outline_vpn",
-      "date": "2026-12-06T11:02:25.209Z"
-    },
-    {
-      "url": "vless://e5cc16a6-ea42-46b2-82ae-ad2157e1641b@172.64.150.28:2082?path=%2Ffp&security=none&encryption=none&host=hhlfy.twiladaphne.ndjp.net&type=ws#Free%20x331%20%40Outline_Vpn",
       "name": "outline_vpn",
       "source": "outline_vpn",
       "date": "2026-12-06T11:02:25.209Z"
