@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-06T15:00:34.667Z",
-  "count": 3121,
+  "updated": "2026-12-06T15:01:35.063Z",
+  "count": 3123,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=mci.ertasf.co.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09",
+      "name": "MTP_roto",
+      "source": "MTP_roto",
+      "date": "2026-12-06T15:01:30.188Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=31.56.183.140&port=443&secret=TcdgNgKloiUytfrFmgMCIMJdjjRueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "name": "v2ryNG01",
+      "source": "v2ryNG01",
+      "date": "2026-12-06T15:01:29.894Z"
+    },
     {
       "url": "https://t.me/proxy?server=85.133.200.161&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
       "name": "YamYamProxy",
