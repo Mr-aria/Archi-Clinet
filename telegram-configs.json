@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-07T13:30:31.920Z",
+  "updated": "2026-12-07T13:45:31.999Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=1&security=tls&sni=hk.catxstar.com#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-07T13:45:30.671Z"
+    },
     {
       "url": "vless://f87fe217-b5e1-4e50-80f0-2f4a08149e05@107.191.62.157:12190?security=reality&encryption=none&pbk=33hVTwP-1rQYG0F92oXJ-o1zPo4Cc8n2Uml_i9tv6XM&headerType=none&fp=firefox&type=tcp&sni=delivery.mp.microsoft.com&sid=aa74a7a98e86f2ed#Telegram%20%40mtmvpn%20",
       "name": "proxy_mtm",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://e3c3b722-1264-4cdc-a97c-b0a1bb73cd67@140.225.208.50:2083?path=%2Fvless-ws&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=random&type=ws&allowInsecure=0&sni=speedtestmark.com#Free%20x740%20%40Outline_Vpn",
-      "name": "outline_vpn",
-      "source": "outline_vpn",
-      "date": "2026-12-06T11:02:25.211Z"
-    },
-    {
-      "url": "vless://bfd5fea1-e0b5-48e2-b1e3-aabdd2eee95a@146.75.59.186:443?path=%2F&security=tls&alpn=h2&encryption=none&insecure=0&host=loogggaboijji.global.ssl.fastly.net&type=ws&allowInsecure=0&sni=Axontriol.fastly.com#Free%20x741%20%40Outline_Vpn",
       "name": "outline_vpn",
       "source": "outline_vpn",
       "date": "2026-12-06T11:02:25.211Z"
