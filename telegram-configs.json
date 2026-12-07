@@ -1,7 +1,79 @@
 {
-  "updated": "2026-12-07T06:15:33.784Z",
+  "updated": "2026-12-07T06:46:35.647Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@89.124.99.206:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I&security=reality&sid=76fcb5564b425e62&sni=nl3.nfnpx.online&type=tcp#%F0%9F%9A%B931@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-07T06:46:34.094Z"
+    },
+    {
+      "url": "hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-fr-001.fastervpn.world:443/?insecure=1&sni=vpn-fr-001.fastervpn.world#%F0%9F%9A%B915@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-07T06:46:34.094Z"
+    },
+    {
+      "url": "vless://390117f1-8962-4d27-a904-a6cbfbb4b81d@5.39.223.19:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=BeEUQshz_u54FTx8_szLoiIgeC8oOB2faHrE9m4_SG0&security=reality&sid=2f&sni=dl.google.com&type=tcp#%F0%9F%9A%B97@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-07T06:46:34.094Z"
+    },
+    {
+      "url": "vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@212.17.225.65:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw&security=reality&sid=7a0120ca0e48b68d&sni=ger10.starmy.store&type=tcp#%F0%9F%9A%B94@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-07T06:46:34.094Z"
+    },
+    {
+      "url": "hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@31.58.118.183:443/?sni=dc1.evilnet.lat#%F0%9F%9A%B911@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-07T06:46:34.094Z"
+    },
+    {
+      "url": "vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@144.31.4.91:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4&security=reality&sid=c47eebaddf019503&sni=pl2.nfnpx.online&type=tcp#%F0%9F%9A%B938@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-07T06:46:34.094Z"
+    },
+    {
+      "url": "vless://3fca127d-f515-4afe-8742-32478fc784e4@212.16.92.154:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&security=reality&sni=crops-video.download&type=tcp#%F0%9F%9A%B933@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-07T06:46:34.094Z"
+    },
+    {
+      "url": "vless://3fca127d-f515-4afe-8742-32478fc784e4@us-tube-01.kolhoz.fuck-rkn.xyz:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&security=reality&sni=crops-video.download&type=tcp#%F0%9F%9A%B940@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-07T06:46:34.094Z"
+    },
+    {
+      "url": "vless://6b9e1acd-643a-446a-be0b-a59f85d8e9dc@144.31.242.217:3443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=4fD2bZLgwAjMkggeLpddM3wdlCfx3eLJghtthLOr8Vg&security=reality&sid=419f18419de495ed&sni=dan.appict.vip&type=tcp#%F0%9F%9A%B98@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-07T06:46:34.094Z"
+    },
+    {
+      "url": "vless://06fcc3c9-1853-4eaa-8ba4-de6b9a798939@109.122.195.183:25565?encryption=none&fp=&mode=auto&path=%2F%3FTELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&pbk=SH1_0D6JE-K7bwRHK8vQGfFWv19R9vTH9IBrFm-VfWo&security=reality&sid=fdf99d671c6af0&sni=www.pinterest.com&type=xhttp#%F0%9F%9A%B939@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-07T06:46:34.094Z"
+    },
+    {
+      "url": "vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@91.217.206.61:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=dKvUWTu7FLs8g46_N_-FSMeGd9OWBFH3x9NrS71bNFM&security=reality&sid=e956f10dc81ca4e0&sni=no2.starmy.store&type=tcp#%F0%9F%9A%B943@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-07T06:46:34.094Z"
+    },
+    {
+      "url": "vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@148.135.208.211:24471?encryption=none&flow=xtls-rprx-vision&fp=&pbk=_Dw5-iVhzv4hG9nVX530fvVuGUbYnZD1U9s17CJoqio&security=reality&sid=a8a92bcc6870ff9d&sni=golubka-kzn.ru&type=tcp#%F0%9F%9A%B941@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-07T06:46:34.094Z"
+    },
     {
       "url": "vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@144.31.130.140:443?&security=reality&flow=xtls-rprx-vision&pbk=nvdzu8ldQpQG4mvSQO9qOaePyHmaezdqB7VI80y4sFo&sid=eda3fdbedf69a6a3&fp=chrome&sni=ae1.nfnpx.online&type=tcp&headerType=none&host=ae1.nfnpx.online&path=%2F#",
       "name": "Farah_VPN",
@@ -29926,78 +29998,6 @@
     },
     {
       "url": "vless://71091100-c6ed-41fa-84ac-acf7ff9eeb7f@slowkd.sadiepinki.com:443?security=reality&encryption=none&pbk=z37XIezsPyfMgmdXyFd9qT4C4maDAs1OcRt-wfyrXVo&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=slowkd.sadiepinki.com&sid=9c2378562188c3cb#Free%20x466%20%40Outline_Vpn",
-      "name": "outline_vpn",
-      "source": "outline_vpn",
-      "date": "2026-12-06T11:02:25.210Z"
-    },
-    {
-      "url": "vless://5d16ac22-6eea-426f-b778-6f4c2961faef@176.109.106.182:9881?mode=gun&security=reality&encryption=none&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&type=grpc&serviceName=grpc-tunnel&sni=dl.google.com#Free%20x467%20%40Outline_Vpn",
-      "name": "outline_vpn",
-      "source": "outline_vpn",
-      "date": "2026-12-06T11:02:25.210Z"
-    },
-    {
-      "url": "vless://607fbd26-4bd6-4e16-a74b-a0d9894866e7@2.26.3.81:443?security=reality&encryption=none&pbk=fkZTYNydTBVO-1LSiTvDcyBMx-zBP5Am780jECmUgg0&headerType=none&fp=safari&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=fi03.mcloud.mov#Free%20x468%20%40Outline_Vpn",
-      "name": "outline_vpn",
-      "source": "outline_vpn",
-      "date": "2026-12-06T11:02:25.210Z"
-    },
-    {
-      "url": "vless://dcf8e133-09a2-4884-abf9-80356bb334ac@23.132.28.51:443?security=reality&encryption=none&pbk=xcTXD3of3Yt5hHdIwYGZ1LjMBgiL6sqj5J33J4U4ozM&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=candy.atlasparser.site&sid=a7c31f92#Free%20x469%20%40Outline_Vpn",
-      "name": "outline_vpn",
-      "source": "outline_vpn",
-      "date": "2026-12-06T11:02:25.210Z"
-    },
-    {
-      "url": "vless://a54166f2-56c7-44f6-abc5-24dbed940bc3@TurkeyNewSpeed1234554321.alphavpscloud.ir:33017?security=none&encryption=none&host=TurkeyNewSpeed1234554321.alphavpscloud.ir&headerType=http&type=tcp#Free%20x500%20%40Outline_Vpn",
-      "name": "outline_vpn",
-      "source": "outline_vpn",
-      "date": "2026-12-06T11:02:25.210Z"
-    },
-    {
-      "url": "vless://a54166f2-56c7-44f6-abc5-24dbed940bc3@turkey3fcsdkck432cjk423kck4c32klj4clk23cjldjslcrjkl32ckl4jdsckl.nevoxa.ir:32210?security=none&encryption=none&headerType=none&type=tcp#Free%20x501%20%40Outline_Vpn",
-      "name": "outline_vpn",
-      "source": "outline_vpn",
-      "date": "2026-12-06T11:02:25.210Z"
-    },
-    {
-      "url": "ss://YWVzLTI1Ni1nY206cFgwdWhVM1pqVWNMV1lzMFZlejU1Qk8zSm9RclJsTA@206.189.52.4:17000#Free%20x502%20%40Outline_Vpn",
-      "name": "outline_vpn",
-      "source": "outline_vpn",
-      "date": "2026-12-06T11:02:25.210Z"
-    },
-    {
-      "url": "vless://c5694dc5-39fd-4a92-8430-3837baa522a3@31.76.39.141:443?security=reality&encryption=none&pbk=G2U8_BvRAgcOw0sX8u_0yYdVAlD8CWLSi-uYjvH07hw&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=gb.superbuba.top&sid=4fa44664f6a566d3#Free%20x503%20%40Outline_Vpn",
-      "name": "outline_vpn",
-      "source": "outline_vpn",
-      "date": "2026-12-06T11:02:25.210Z"
-    },
-    {
-      "url": "vless://71091100-c6ed-41fa-84ac-acf7ff9eeb7f@212.46.33.5:443?security=reality&encryption=none&pbk=z37XIezsPyfMgmdXyFd9qT4C4maDAs1OcRt-wfyrXVo&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=slowkd.sadiepinki.com&sid=9c2378562188c3cb#Free%20x504%20%40Outline_Vpn",
-      "name": "outline_vpn",
-      "source": "outline_vpn",
-      "date": "2026-12-06T11:02:25.210Z"
-    },
-    {
-      "url": "vless://78abbe41-95dd-4f6f-a500-1450913fb933@o.server3peekconfig.workers.dev:443?path=%2FeyJqdW5rIjoiZ3VVMHdacGtDIiwicHJvdG9jb2wiOiJ2bCIsIm1vZGUiOiJwcmVmaXgiLCJwYW5lbElQcyI6WyJbMmEwMjo4OTg6MTQ2OjY0OjpdIl19%3Fed&security=tls&encryption=none&insecure=0&host=o.server3peekconfig.workers.dev&type=ws&allowInsecure=0&sni=o.SERVeR3PeEkConFIG.WOrKerS.dEv#Free%20x505%20%40Outline_Vpn",
-      "name": "outline_vpn",
-      "source": "outline_vpn",
-      "date": "2026-12-06T11:02:25.210Z"
-    },
-    {
-      "url": "vless://dac0bd30-008f-42c9-b377-bfc0dcfa6f0b@212.46.33.90:443?security=reality&encryption=none&pbk=z37XIezsPyfMgmdXyFd9qT4C4maDAs1OcRt-wfyrXVo&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=slowkd.sadiepinki.com&sid=9c2378562188c3cb#Free%20x506%20%40Outline_Vpn",
-      "name": "outline_vpn",
-      "source": "outline_vpn",
-      "date": "2026-12-06T11:02:25.210Z"
-    },
-    {
-      "url": "vless://c5694dc5-39fd-4a92-8430-3837baa522a3@45.95.96.236:443?security=reality&encryption=none&pbk=rCkSHJ7goy7ZvSlau4LfXF-QLloOJMNeMxpeeQtwtVs&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=gesmankos.sadiepinki.com&sid=4fa44664f6a566d3#Free%20x507%20%40Outline_Vpn",
-      "name": "outline_vpn",
-      "source": "outline_vpn",
-      "date": "2026-12-06T11:02:25.210Z"
-    },
-    {
-      "url": "vless://71091100-c6ed-41fa-84ac-acf7ff9eeb7f@212.46.33.90:443?security=reality&encryption=none&pbk=z37XIezsPyfMgmdXyFd9qT4C4maDAs1OcRt-wfyrXVo&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=slowkd.sadiepinki.com&sid=9c2378562188c3cb#Free%20x508%20%40Outline_Vpn",
       "name": "outline_vpn",
       "source": "outline_vpn",
       "date": "2026-12-06T11:02:25.210Z"
