@@ -1,7 +1,31 @@
 {
-  "updated": "2026-12-07T19:45:33.382Z",
-  "count": 3164,
+  "updated": "2026-12-07T20:45:34.130Z",
+  "count": 3168,
   "proxies": [
+    {
+      "url": "tg://proxy?server=65.109.183.100&port=443&secret=ameuTC0XO0FodFQ1yzE6OQQ1yzE60Q",
+      "name": "PewezaTech",
+      "source": "PewezaTech",
+      "date": "2026-12-07T20:45:28.831Z"
+    },
+    {
+      "url": "tg://proxy?server=hamash.delhore.info&port=469&secret=ee97ce971d58cd3e145381259136da34447765622e62616c652e636f6d",
+      "name": "PewezaTech",
+      "source": "PewezaTech",
+      "date": "2026-12-07T20:45:28.831Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=140.233.177.242&port=2096&secret=dd85c237bbb675b459728bf63d1063c3e9",
+      "name": "PewezaTech",
+      "source": "PewezaTech",
+      "date": "2026-12-07T20:45:28.831Z"
+    },
+    {
+      "url": "tg://proxy?server=93.113.230.210&port=443&secret=3XnjRIGHSb16xRkTAiDCXQk",
+      "name": "PewezaTech",
+      "source": "PewezaTech",
+      "date": "2026-12-07T20:45:28.831Z"
+    },
     {
       "url": "https://t.me/proxy?server=ir.com.tst.goalir.co.uk&port=2087&secret=eeRighJJvXrFGRMCIMJdCQtY2RueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
       "name": "v2ryNG01",
