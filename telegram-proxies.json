@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-07T05:01:31.510Z",
-  "count": 3139,
+  "updated": "2026-12-07T06:45:32.122Z",
+  "count": 3140,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=hide.novcae.co.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09",
+      "name": "MTP_roto",
+      "source": "MTP_roto",
+      "date": "2026-12-07T06:45:30.122Z"
+    },
     {
       "url": "https://t.me/proxy?server=scofield.iaubpanel.info&port=8443&secret=1603010200010001fc030386e24c3add",
       "name": "YamYamProxy",
