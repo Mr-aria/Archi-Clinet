@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-08T19:00:32.436Z",
+  "updated": "2026-12-08T19:45:30.829Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://e73df646-1f62-41bf-8c50-653497d603d0@163.172.213.174:80?type=ws&host=SC-TheNetherlands2.09vpn.com&path=/vless/#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-08T19:45:29.790Z"
+    },
     {
       "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.38.240.194:22222?encryption=none&security=none&type=tcp#(S103",
       "name": "PrivateVPNs",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://8034b9fc-fcb8-4ff1-92e1-856eb256840e@mtn-iTV2RAY.ddns.net:2087?mode=gun&security=tls&encryption=none&type=grpc&serviceName=@iTV2RAY:تلگرام&sni=ViP.iTV2RAY.lol#%40iTV2RAY+%2F+MTN",
-      "name": "iTV2RAY",
-      "source": "iTV2RAY",
-      "date": "2026-12-06T11:03:41.515Z"
-    },
-    {
-      "url": "vless://8034b9fc-fcb8…",
       "name": "iTV2RAY",
       "source": "iTV2RAY",
       "date": "2026-12-06T11:03:41.515Z"
