@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-08T19:16:36.970Z",
-  "count": 3193,
+  "updated": "2026-12-08T19:30:31.370Z",
+  "count": 3194,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=85.133.200.210&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "iRoProxy",
+      "source": "iRoProxy",
+      "date": "2026-12-08T19:30:29.720Z"
+    },
     {
       "url": "https://t.me/proxy?server=212.108.98.97&port=2020&secret=FgMBAgABAAH8AwOG4kw63Q",
       "name": "oneclickvpnkeys",
