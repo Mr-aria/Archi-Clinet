@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-08T19:46:48.230Z",
+  "updated": "2026-12-08T20:15:31.576Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://b789f9f2-4c24-49f5-8c8d-d023b8777f3f@104.17.115.244:443?&security=tls&fp=chrome&packet-encoding=xudp&sni=senflarelink-node-l6kpt0.pages.dev&type=ws&headerType=none&host=senflarelink-node-l6kpt0.pages.dev&path=%2F#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-08T20:15:30.220Z"
+    },
+    {
+      "url": "vless://edc2eab1-0fd6-4d8c-948e-37a4348ee2e4@91.98.97.161:48544?security=none&encryption=mlkem768x25519plus.native.0rtt.xjO5lir0vybEg8T7UJ5rwJJygMeRcfDAqC9Pp3C0WCg&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&type=tcp#Tel%40MARAMBASHI%20%F0%9F%87%AE%F0%9F%87%B9",
+      "name": "MARAMBASHI",
+      "source": "MARAMBASHI",
+      "date": "2026-12-08T20:15:29.746Z"
+    },
+    {
+      "url": "vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@201.8.89.174:2053?path=%2Falfa-ws%23TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI%3Fed%3D2560&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=denode174.pirs.dev#Tel%40MARAMBASHI%20%F0%9F%87%AE%F0%9F%87%B9",
+      "name": "MARAMBASHI",
+      "source": "MARAMBASHI",
+      "date": "2026-12-08T20:15:29.746Z"
+    },
     {
       "url": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.179:443#",
       "name": "V2ray_official",
@@ -29980,24 +29998,6 @@
     },
     {
       "url": "vless://91d277cf-4093-40da-ab2a-feb5feb1a40a@mci-iTV2RAY.ddns.net:2083?mode=gun&security=tls&encryption=none&alpn=h2,http/1.1&type=grpc&serviceName=@iTV2RAY:تلگرام&sni=tm.iTV2RAY.lol#%40iTV2RAY+%2F+MCI",
-      "name": "iTV2RAY",
-      "source": "iTV2RAY",
-      "date": "2026-12-06T11:03:41.515Z"
-    },
-    {
-      "url": "vless://e8e8a8e3-cd4e-4e83-a0fb-265d68b3cfe1@mtn-iTV2RAY.ddns.net:2087?mode=gun&security=tls&encryption=none&type=grpc&serviceName=@iTV2RAY&sni=ViP.iTV2RAY.lol#%40iTV2RAY+%2F+MTN",
-      "name": "iTV2RAY",
-      "source": "iTV2RAY",
-      "date": "2026-12-06T11:03:41.515Z"
-    },
-    {
-      "url": "vless://e8e8a8e3-cd4e…",
-      "name": "iTV2RAY",
-      "source": "iTV2RAY",
-      "date": "2026-12-06T11:03:41.515Z"
-    },
-    {
-      "url": "vless://iTV2RAY@mci-iTV2RAY.ddns.net:2083?mode=gun&security=tls&encryption=none&alpn=h2,http/1.1&type=grpc&serviceName=@iTV2RAY:تلگرام&sni=tm.iTV2RAY.lol#%40iTV2RAY+%2F+MCI",
       "name": "iTV2RAY",
       "source": "iTV2RAY",
       "date": "2026-12-06T11:03:41.515Z"
