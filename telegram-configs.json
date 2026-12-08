@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-08T18:46:39.815Z",
+  "updated": "2026-12-08T19:00:32.436Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.38.240.194:22222?encryption=none&security=none&type=tcp#(S103",
+      "name": "PrivateVPNs",
+      "source": "PrivateVPNs",
+      "date": "2026-12-08T19:00:31.171Z"
+    },
     {
       "url": "vless://ef425596-cebf-4b9a-a717-e8723a9af17c@135.126.12.63:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=RKk0ZI_HLCIcKazpSNmHMj8ZSAS9zMbkJyEEOSgGFDs&security=reality&sid=06160f2c28b98314&sni=nl11.haar.lol&type=tcp#%F0%9F%AA%9492@oneclickvpnkeys",
       "name": "oneclickvpnkeys",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://8034b9fc-fcb8…",
-      "name": "iTV2RAY",
-      "source": "iTV2RAY",
-      "date": "2026-12-06T11:03:41.515Z"
-    },
-    {
-      "url": "vless://a5d1dd97-8d0a-407a-bf24-20431599dab9@mci-iTV2RAY.ddns.net:2083?mode=gun&security=tls&encryption=none&alpn=h2,http/1.1&type=grpc&serviceName=@iTV2RAY:تلگرام&sni=tm.iTV2RAY.lol#%40iTV2RAY+%2F+MCI",
       "name": "iTV2RAY",
       "source": "iTV2RAY",
       "date": "2026-12-06T11:03:41.515Z"
