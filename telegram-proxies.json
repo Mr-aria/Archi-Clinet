@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-08T16:00:45.072Z",
-  "count": 3180,
+  "updated": "2026-12-08T17:00:38.215Z",
+  "count": 3181,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=thomas.proxy.rlwy.net&port=23731&secret=eebb46b0320db64504748d618fa056fb8b7777772e636c6f7564666c6172652e636f6d",
+      "name": "BlueKnight_Net",
+      "source": "BlueKnight_Net",
+      "date": "2026-12-08T17:00:30.940Z"
+    },
     {
       "url": "https://t.me/proxy?server=random.ir.rotinwest.com&port=8770&secret=10400103324995b07c030386e886e7f1",
       "name": "MyPoroxy",
