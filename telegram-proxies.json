@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-08T06:01:31.224Z",
-  "count": 3170,
+  "updated": "2026-12-08T06:31:29.948Z",
+  "count": 3172,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=math-test.azadaiu.info&port=8443&secret=1603010200010001fc030386e24c3add",
+      "name": "YamYamProxy",
+      "source": "YamYamProxy",
+      "date": "2026-12-08T06:31:26.881Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=really.azadaiu.info&port=8443&secret=1603010200010001fc030386e24c3add",
+      "name": "YamYamProxy",
+      "source": "YamYamProxy",
+      "date": "2026-12-08T06:31:26.881Z"
+    },
     {
       "url": "https://t.me/proxy?server=85.133.219.31&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
       "name": "ProxyMTProto",
