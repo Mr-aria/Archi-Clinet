@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-08T17:00:33.268Z",
+  "updated": "2026-12-08T18:00:31.111Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://df0680ca-e43c-498d-ed86-8e196eedd012ijnqibqygqo98710@138.199.175.204:8880?type=grpc&mode=gun&security=none#&v2ray_cartel+join+sho",
+      "name": "ZibaNabz",
+      "source": "ZibaNabz",
+      "date": "2026-12-08T18:00:30.278Z"
+    },
     {
       "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@51.200.67.55:22222?encryption=none&security=none&type=tcp#(S102",
       "name": "PrivateVPNs",
@@ -29995,12 +30001,6 @@
       "name": "MARAMBASHI",
       "source": "MARAMBASHI",
       "date": "2026-12-06T11:03:08.999Z"
-    },
-    {
-      "url": "vless://dc620cd6-a9d8-4a0f-8f18-006b895db77e@66.70.179.198:2053?security=reality&encryption=none&pbk=k4l6TxwkBbx9DhZAFpByq5rfCWFSgyOex3f_eFe9CWU&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=firefox&type=tcp&sni=www.cloudflare.com&sid=83f8317a948bb769#Tel%40MARAMBASHI%20%F0%9F%87%BA%F0%9F%87%B8",
-      "name": "MARAMBASHI",
-      "source": "MARAMBASHI",
-      "date": "2026-12-06T11:03:08.998Z"
     }
   ]
 }
