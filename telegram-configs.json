@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-08T11:45:33.175Z",
+  "updated": "2026-12-08T12:01:35.198Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.208:8080#%F0%9F%87%B3%F0%9F%87%B1%40FreakConfig",
+      "name": "freakconfig",
+      "source": "freakconfig",
+      "date": "2026-12-08T12:01:29.707Z"
+    },
     {
       "url": "vless://1b62ebfb-0329-42c5-b26c-358c9efa8a14@nl-egl-1.opentun.net:2053?mode=auto&path=%2Fopentun-xhttp&security=reality&encryption=none&pbk=6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA&host=www.bing.com&type=xhttp&sni=www.bing.com&sid=be7988e8#%40V2ray_Alpha%F0%9F%A7%A3%201",
       "name": "V2ray_Alpha",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://556e306b-e0a1-4832-80e5-575696c27f88@dearv.moon-night.ir:443?security=reality&encryption=none&pbk=dMBDL7ry94pavIxYmzimeyaCqor6fUNb0v3dzHif9xY&headerType=none&fp=ios&type=tcp&flow=xtls-rprx-vision&sni=play.google.com&sid=e64e9f5eefbffc15#YFZ%2078%20%40Outline_Vpn",
-      "name": "outline_vpn",
-      "source": "outline_vpn",
-      "date": "2026-12-06T11:02:25.212Z"
-    },
-    {
-      "url": "vless://556e306b-e0a1-4832-80e5-575696c27f88@199.232.237.79:443?pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=%2F&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=de-mohamad.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=speedtest.net#YFZ%2079%20%40Outline_Vpn",
       "name": "outline_vpn",
       "source": "outline_vpn",
       "date": "2026-12-06T11:02:25.212Z"
