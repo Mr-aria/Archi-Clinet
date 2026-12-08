@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-08T18:16:48.548Z",
+  "updated": "2026-12-08T18:45:33.706Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://8e348ebd-1258-4d83-9721-81f922d314e9@178.239.145.21:101?security=none&encryption=none&host=mci.neteaderType=htp&type=tcp#%%5DwolfNET-4",
+      "name": "free_netplus",
+      "source": "free_netplus",
+      "date": "2026-12-08T18:45:31.922Z"
+    },
     {
       "url": "vless://11fbe374-35e9-45f7-8402-01a7b6842768@185.134.203.106:443?security=reality&encryption=none&pbk=fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI&host=1.3.3.7&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=1.3.3.7&sid=db04ce8bdb8900f1#@ICV2RAY",
       "name": "icv2ray",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://fe491316-eee8-4421-84a1-4d2acf0aebac@mci-iTV2RAY.ddns.net:2087?mode=gun&security=tls&encryption=none&type=grpc&serviceName=@iTV2RAY:تلگرام&sni=ViP.iTV2RAY.lol#%40iTV2RAY+%2F+MCI",
-      "name": "iTV2RAY",
-      "source": "iTV2RAY",
-      "date": "2026-12-06T11:03:41.515Z"
-    },
-    {
-      "url": "vless://91911fc8-cfde-4cf4-8b89-e3e711cca586@mtn-iTV2RAY.ddns.net:2083?mode=gun&security=tls&encryption=none&alpn=h2,http/1.1&type=grpc&serviceName=@iTV2RAY:تلگرام&sni=tm.iTV2RAY.fun#%40iTV2RAY+%2F+MTN",
       "name": "iTV2RAY",
       "source": "iTV2RAY",
       "date": "2026-12-06T11:03:41.515Z"
