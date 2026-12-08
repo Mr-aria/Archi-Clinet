@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-08T07:45:30.725Z",
+  "updated": "2026-12-08T09:00:32.922Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@18.134.27.193:22222?encryption=none&security=none&type=tcp#(S102",
+      "name": "PrivateVPNs",
+      "source": "PrivateVPNs",
+      "date": "2026-12-08T09:00:31.819Z"
+    },
     {
       "url": "vless://3e0d1767-7d1b-49ca-80b1-134926d6aaac@wallweb-c24d-3e0d-2uwfg2.cranl.net:443?&security=tls&fp=chrome&sni=wallweb-c24d-3e0d-2uwfg2.cranl.net&type=ws&headerType=none&host=wallweb-c24d-3e0d-2uwfg2.cranl.net&path=%2Fvless#",
       "name": "Farah_VPN",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://deba253c-fceb-4efb-b1b8-f7295ef2ec36@45.142.44.112:8443?security=reality&encryption=none&pbk=1ZjjxRjaJlzXQOupvNZ5pyK5xbaZGskjC6HkXGzMjys&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=cdn.g.co&sid=1ec515b87b68eab9#YFZ%20145%20%40Outline_Vpn",
-      "name": "outline_vpn",
-      "source": "outline_vpn",
-      "date": "2026-12-06T11:02:25.212Z"
-    },
-    {
-      "url": "vless://0075be7a-1f52-407b-81c1-7a0cb109e814@188.114.97.0:2087?mode=stream-one&path=%2FNothing1&security=tls&alpn=h2&encryption=none&insecure=0&host=smart-hetzner-ed5b25.airpressoini31.com&fp=chrome&type=xhttp&allowInsecure=0&sni=smart-hetzner-ed5b25.airpressoini31.com#YFZ%20148%20%40Outline_Vpn",
       "name": "outline_vpn",
       "source": "outline_vpn",
       "date": "2026-12-06T11:02:25.212Z"
