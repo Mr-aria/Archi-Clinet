@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-08T12:46:31.260Z",
+  "updated": "2026-12-08T13:00:32.830Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.39.145.86:22222?encryption=none&security=none&type=tcp#(S104",
+      "name": "PrivateVPNs",
+      "source": "PrivateVPNs",
+      "date": "2026-12-08T13:00:31.694Z"
+    },
     {
       "url": "vless://845f5627-0cbb-4bd1-b1ce-f50836a18ee9@4263735de24626gem.garluma.ir:3393?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&security=reality&encryption=none&pbk=UOa0v_JpSPRPMO6ABMM7tIir-GclotOVfnbI2WqJGVE&headerType=none&fp=chrome&type=tcp&sni=www.hetzner.com&sid=9791feaccc1ca4d8#@ICV2RAY",
       "name": "icv2ray",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://90157e25-cee1-4217-921e-91f300bc1a24@185.215.184.53:443?security=reality&encryption=none&pbk=1vSZjvhZO01oAEH3b7eebR1qF5dLU1Dq2E7xu8pwGSs&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=dvizhok.su&sid=428ef87fd47a3a32#YFZ%20328%20%40Outline_Vpn",
-      "name": "outline_vpn",
-      "source": "outline_vpn",
-      "date": "2026-12-06T11:02:25.213Z"
-    },
-    {
-      "url": "vless://83633397-3427-4ab1-962a-3574fc5dddb8@whitepanel-ui-production-c905.up.railway.app:443?path=%2Fws%2F83633397-3427-4ab1-962a-3574fc5dddb8&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=whitepanel-ui-production-c905.up.railway.app&fp=chrome&type=ws&allowInsecure=0&sni=whitepanel-ui-production-c905.up.railway.app#YFZ%20329%20%40Outline_Vpn",
       "name": "outline_vpn",
       "source": "outline_vpn",
       "date": "2026-12-06T11:02:25.213Z"
