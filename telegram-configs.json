@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-08T20:31:32.543Z",
+  "updated": "2026-12-08T21:15:33.270Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://53a44f0c-a480-4042-802c-92e796ed77c9@storage-finland.peregrine-sub.net:25353?&security=reality&flow=xtls-rprx-vision&pbk=lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY&sid=664b92f5168dd1b4&fp=chrome&sni=storage-finland.peregrine-sub.net&type=tcp&headerType=none&host=storage-finland.peregrine-sub.net&path=%2F#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-08T21:15:31.743Z"
+    },
     {
       "url": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@34.251.50.14:443#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29",
       "name": "prrofile_purple",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://52d842bd-c366-4bda-9b86-f092a98e9d9a@mci-iTV2RAY.d…",
-      "name": "iTV2RAY",
-      "source": "iTV2RAY",
-      "date": "2026-12-06T11:03:41.515Z"
-    },
-    {
-      "url": "vless://d8ac8f2d-32c7-493e-9535-059132022a5a@mci-iTV2RAY.ddns.net:2096?mode=gun&security=tls&encryption=none&alpn=h2,http/1.1&type=grpc&serviceName=@iTV2RAY:تلگرام&sni=tm.iTV2RAY.lol#%40iTV2RAY+%2F+MCI",
       "name": "iTV2RAY",
       "source": "iTV2RAY",
       "date": "2026-12-06T11:03:41.515Z"
