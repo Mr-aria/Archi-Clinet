@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-08T18:45:33.706Z",
+  "updated": "2026-12-08T18:46:39.815Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://ef425596-cebf-4b9a-a717-e8723a9af17c@135.126.12.63:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=RKk0ZI_HLCIcKazpSNmHMj8ZSAS9zMbkJyEEOSgGFDs&security=reality&sid=06160f2c28b98314&sni=nl11.haar.lol&type=tcp#%F0%9F%AA%9492@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-08T18:46:37.851Z"
+    },
+    {
+      "url": "vless://cc3fa73b-9971-4743-8990-d66ab5acf365@188.225.84.213:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=pIcp1aQHV9D-R2SO8bNRTz3hp1ErytFxsSiX59Ys3Rs&security=reality&sid=8c0c9c38452f4c74&sni=ok.ru&type=tcp#%F0%9F%AA%9493@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-08T18:46:37.851Z"
+    },
+    {
+      "url": "vless://d5b9b669-40f8-4cbb-9920-073e63301391@fi-sn.shelter-vpn.site:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=g8gZlezEPpy5N3ea8Dp8eYqOjqNrlYbMMltuevOMLSk&security=reality&sid=fd68f2d46eb72c06&sni=fi-sn.shelter-vpn.site&type=tcp#%F0%9F%AA%9494@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-08T18:46:37.851Z"
+    },
     {
       "url": "vless://8e348ebd-1258-4d83-9721-81f922d314e9@178.239.145.21:101?security=none&encryption=none&host=mci.neteaderType=htp&type=tcp#%%5DwolfNET-4",
       "name": "free_netplus",
@@ -29980,24 +29998,6 @@
     },
     {
       "url": "vless://a5d1dd97-8d0a-407a-bf24-20431599dab9@mci-iTV2RAY.ddns.net:2083?mode=gun&security=tls&encryption=none&alpn=h2,http/1.1&type=grpc&serviceName=@iTV2RAY:تلگرام&sni=tm.iTV2RAY.lol#%40iTV2RAY+%2F+MCI",
-      "name": "iTV2RAY",
-      "source": "iTV2RAY",
-      "date": "2026-12-06T11:03:41.515Z"
-    },
-    {
-      "url": "vless://e8f5a6f2-6d07-4f19-b2c8-fa50a1c33d6b@mtn-iTV2RAY.ddns.net:2087?mode=gun&security=tls&encryption=none&type=grpc&serviceName=@iTV2RAY:تلگرام&sni=ViP.iTV2RAY.lol#%40iTV2RAY+%2F+MTN",
-      "name": "iTV2RAY",
-      "source": "iTV2RAY",
-      "date": "2026-12-06T11:03:41.515Z"
-    },
-    {
-      "url": "vless://e8f5a6f2-6d07…",
-      "name": "iTV2RAY",
-      "source": "iTV2RAY",
-      "date": "2026-12-06T11:03:41.515Z"
-    },
-    {
-      "url": "vless://fe491316-eee8-4421-84a1-4d2acf0aebac@mci-iTV2RAY.ddns.net:2087?mode=gun&security=tls&encryption=none&type=grpc&serviceName=@iTV2RAY:تلگرام&sni=ViP.iTV2RAY.lol#%40iTV2RAY+%2F+MCI",
       "name": "iTV2RAY",
       "source": "iTV2RAY",
       "date": "2026-12-06T11:03:41.515Z"
