@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-08T22:15:34.665Z",
+  "updated": "2026-12-08T22:45:35.383Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.90:19999#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-08T22:45:32.807Z"
+    },
     {
       "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.45:19999#",
       "name": "Farah_VPN",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://68232963-d775-4fca-9837-d7c57e4a3ede@mtn-iTV2RAY.ddns.net:443?mode=gun&security=tls&encryption=none&type=grpc&serviceName=@iTV2RAY&sni=ViP.iTV2RAY.lol#%40iTV2RAY+%2F+MTN",
-      "name": "iTV2RAY",
-      "source": "iTV2RAY",
-      "date": "2026-12-06T11:03:41.515Z"
-    },
-    {
-      "url": "vless://3c18ee20-d542-4fec-804a-91e4988cb9de@mtn-iTV2RAY.ddns.net:2087?mode=gun&security=tls&encryption=none&type=grpc&serviceName=@iTV2RAY&sni=ViP.iTV2RAY.lol#%40iTV2RAY+%2F+MTN",
       "name": "iTV2RAY",
       "source": "iTV2RAY",
       "date": "2026-12-06T11:03:41.515Z"
