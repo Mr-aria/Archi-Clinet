@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-09T07:00:36.110Z",
-  "count": 3200,
+  "updated": "2026-12-09T08:00:36.355Z",
+  "count": 3201,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=85.133.200.211&port=9443&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "iRoProxy",
+      "source": "iRoProxy",
+      "date": "2026-12-09T08:00:29.001Z"
+    },
     {
       "url": "https://t.me/proxy?server=sanjesh.ir.rotinwest.com&port=8770&secret=10400103324995b07c030386e886e7f1",
       "name": "MyPoroxy",
