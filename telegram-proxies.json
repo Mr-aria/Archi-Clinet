@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-09T14:30:35.146Z",
-  "count": 3205,
+  "updated": "2026-12-09T16:01:47.982Z",
+  "count": 3206,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=canyon.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9463616e796f6e2e7061706572746561706f742e636f6d",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-09T16:01:43.513Z"
+    },
     {
       "url": "https://t.me/proxy?server=hey.mamadkhatar.com&port=2058&secret=eefc799aa05d09d0fc7162bf0ddd880d5c6865792e6d616d61646b68617461722e636f6d",
       "name": "iRoProxy",
