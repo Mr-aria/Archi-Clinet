@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-09T05:31:37.475Z",
-  "count": 3199,
+  "updated": "2026-12-09T07:00:36.110Z",
+  "count": 3200,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=sanjesh.ir.rotinwest.com&port=8770&secret=10400103324995b07c030386e886e7f1",
+      "name": "MyPoroxy",
+      "source": "MyPoroxy",
+      "date": "2026-12-09T07:00:29.130Z"
+    },
     {
       "url": "https://t.me/proxy?server=shahrieh.azadaiu.info&port=8443&secret=1603010200010001fc030386e24c3add",
       "name": "YamYamProxy",
