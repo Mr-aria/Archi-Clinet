@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-09T16:01:47.982Z",
-  "count": 3206,
+  "updated": "2026-12-09T17:46:38.235Z",
+  "count": 3207,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=113h1.ir.ir.ir.meli-n12.info&port=8443&secret=dd104462821249bd7ac519130220c25d09",
+      "name": "MTP_roto",
+      "source": "MTP_roto",
+      "date": "2026-12-09T17:46:33.894Z"
+    },
     {
       "url": "https://t.me/proxy?server=canyon.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9463616e796f6e2e7061706572746561706f742e636f6d",
       "name": "ProxyMTProto",
