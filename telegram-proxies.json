@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-09T08:00:36.355Z",
-  "count": 3201,
+  "updated": "2026-12-09T11:01:54.919Z",
+  "count": 3203,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=tg5.vpncontrol.online&port=8443&secret=eea4df12544d6f295e7e29dfbe6383edb673332e616d617a6f6e6177732e636f6d",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-09T11:01:49.732Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=tg6.vpncontrol.online&port=8443&secret=eebbaf9914b3e66e02ad14c3f99d39d92973332e616d617a6f6e6177732e636f6d",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-09T11:01:49.732Z"
+    },
     {
       "url": "https://t.me/proxy?server=85.133.200.211&port=9443&secret=EERighJJvXrFGRMCIMJdCQ",
       "name": "iRoProxy",
