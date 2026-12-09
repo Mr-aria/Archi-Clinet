@@ -1,7 +1,97 @@
 {
-  "updated": "2026-12-09T02:45:30.643Z",
+  "updated": "2026-12-09T05:16:35.269Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://93f3ef27-7198-4e03-a78c-2065f987d7c1@45.82.120.18:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JT6HOPcYZC8o7eq0OhsvY45HxwopmF-jl9oKS7acbzY&security=reality&sni=moskva.machinavremeni.sbs&type=tcp#%F0%9F%93%9F1@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-09T05:16:33.765Z"
+    },
+    {
+      "url": "vless://5cc1ab60-c507-4dc8-ab31-83b5c2ee5a92@144.31.62.205:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=ev-NKBEGGWsoiRwEuzzU-3SV5XsFyjSyDTi4F601MH0&security=reality&sid=29455a3a790acbd0&sni=31cge.67resserv67.info&type=tcp#%F0%9F%93%9F2@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-09T05:16:33.765Z"
+    },
+    {
+      "url": "vless://5cc1ab60-c507-4dc8-ab31-83b5c2ee5a92@177.1.187.187:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=4hvjCaGIMlFeWxMYoAWTNHQOaZkGvGQREOjB3Unn7iE&security=reality&sid=29455a3a790acbd0&sni=mcde.67resserv67.info&type=tcp#%F0%9F%93%9F3@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-09T05:16:33.765Z"
+    },
+    {
+      "url": "hysteria2://PxIE6CPCwqanLO9RUSz88f9jELFR1H5B@82.27.2.201:8444/?obfs=salamander&obfs-password=s5QzprxeXIlUCLrTILWcY%2Fn7XwLUTzYv&sni=n-eu-oidh.amberfieldtech.com#%F0%9F%93%9F4@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-09T05:16:33.765Z"
+    },
+    {
+      "url": "hysteria2://%2FePbb0p3SYbaNNNHIaV+f9jineCeAv0h@151.244.72.56:8444/?obfs=salamander&obfs-password=sKt8jyHeuoAfPlYZqNqULtZAknPZatHF&sni=n-eu-kdcs.cedarloopsync.com#%F0%9F%93%9F5@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-09T05:16:33.765Z"
+    },
+    {
+      "url": "vless://399c9cc0-6b40-4e09-a1c6-be1aaecedbfe@82.139.242.104:35738?encryption=none&flow=xtls-rprx-vision&fp=&pbk=CM0vAEuuLqfexrGRaaVquGcGU2udn4Y8FbmWVxlYVAo&security=reality&sni=www.ebay.com&type=tcp#%F0%9F%93%9F6@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-09T05:16:33.765Z"
+    },
+    {
+      "url": "vmess://27848739-7e62-4138-9fd3-938a63964b6b@62.60.217.179:8889?encryption=auto&security=none&type=tcp#%F0%9F%93%9F7@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-09T05:16:33.765Z"
+    },
+    {
+      "url": "vless://36c7a91d-d589-4c26-ac59-a4999d700eb2@13.143.185.101:443?alpn=http%2F1.1&encryption=none&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=img.recipedaily.site&type=tcp#%F0%9F%93%9F8@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-09T05:16:33.765Z"
+    },
+    {
+      "url": "vless://1b62ebfb-0329-42c5-b26c-358c9efa8a14@2.27.12.161:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA&security=reality&sid=be7988e8&sni=www.bing.com&type=tcp#%F0%9F%93%9F9@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-09T05:16:33.765Z"
+    },
+    {
+      "url": "vless://b8f74944-eece-4b77-bd5e-d7a37a737275@82.27.2.201:443?encryption=none&fp=firefox&host=n-eu-oidh.amberfieldtech.com&path=%2Fws-vless&security=tls&sni=n-eu-oidh.amberfieldtech.com&type=ws#%F0%9F%93%9F10@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-09T05:16:33.765Z"
+    },
+    {
+      "url": "vless://696a23e6-12b3-43e6-bdfe-e5c0a9d21242@31.76.109.243:44444?encryption=none&flow=xtls-rprx-vision&fp=&pbk=2vftF-6DBvA_YW5FwiSTWamAvZWwNNFmNHCNoQGYxCE&security=reality&sid=54e6b22bb76580ce&sni=nd02.stillgrid.net&type=tcp#%F0%9F%93%9F11@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-09T05:16:33.765Z"
+    },
+    {
+      "url": "vless://a297506d-7144-40dd-95a8-8f36294ca7ba@144.31.166.216:8443?encryption=none&fp=&pbk=P_cdQAUz9wosfHFZp0XcKe5b9cWb0YdBVOA3F9MpPhg&security=reality&serviceName=api&sni=chatgpt.com&type=grpc#%F0%9F%93%9F12@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-09T05:16:33.765Z"
+    },
+    {
+      "url": "vless://ede99a99-241d-4435-9c83-3dc6886afd85@217.69.167.214:43000?encryption=none&flow=xtls-rprx-vision&fp=&pbk=9Tdu4aueAyXP09xWzjsvafcWiJgm6i5t_IyTy2D-L1c&security=reality&sid=1e1ce2f0&sni=217.69.167.214&type=tcp#%F0%9F%93%9F13@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-09T05:16:33.765Z"
+    },
+    {
+      "url": "vless://7d74eae4-8a06-4306-a923-ad686f30bf26@ov-germany1.09vpn.com:80?encryption=none&host=OV-Germany1.09vpn.com&path=%2Fvless%2F&security=none&type=ws#%F0%9F%93%9F14@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-09T05:16:33.765Z"
+    },
+    {
+      "url": "vless://b8f74944-eece-4b77-bd5e-d7a37a737275@n-eu-oidh.amberfieldtech.com:8443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=BSTPquAsnsvB1y9zVfljcvDGPpZFPk6RjAOxrDrhrRw&security=reality&sid=3315a86ce173209a&sni=n-eu-oidh.amberfieldtech.com&type=tcp#%F0%9F%93%9F15@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-09T05:16:33.765Z"
+    },
     {
       "url": "vless://6bdb99f8-ff57-48de-bc83-f81339e95337@150.40.126.36:443?sni=static-7wpa.sagereef.org&alpn=h2&type=grpc&serviceName=mobile.api.Event&fp=firefox&security=tls#",
       "name": "Farah_VPN",
@@ -29908,96 +29998,6 @@
     },
     {
       "url": "vless://bd18ae3f-2d45-4fa5-8f5f-b653983d770c@mci.itv2ray.shop:2083?mode=gun&security=tls&encryption=none&type=grpc&serviceName=@ITv2ray&sni=tel.itv2ray.shop#Tel%3A+%40ITv2ray-hamrahavaal100G",
-      "name": "iTV2RAY",
-      "source": "iTV2RAY",
-      "date": "2026-12-06T11:03:41.515Z"
-    },
-    {
-      "url": "vless://f32f92ec-d0f7-4e40-df57-91b7c1416a25@mtn.itv2ray.shop:2083?mode=gun&security=tls&encryption=none&type=grpc&serviceName=@ITv2ray&sni=tel.itv2ray.shop#Tel%3A+%40ITv2ray-irancell200",
-      "name": "iTV2RAY",
-      "source": "iTV2RAY",
-      "date": "2026-12-06T11:03:41.515Z"
-    },
-    {
-      "url": "vless://bd18ae3f-2d45-4fa5-8f5f-b653983d725c@mci.itv2ray.shop:2083?mode=gun&security=tls&encryption=none&type=grpc&serviceName=@ITv2ray&sni=tel.itv2ray.shop#Tel%3A+%40ITv2ray-hamrahavaal100G",
-      "name": "iTV2RAY",
-      "source": "iTV2RAY",
-      "date": "2026-12-06T11:03:41.515Z"
-    },
-    {
-      "url": "vless://bd18ae3f-2d45-4fa5-8f5f-b653983d779c@tel.itv2ray.shop:2083?mode=gun&security=tls&encryption=none&type=grpc&serviceName=@ITv2ray&sni=tel.itv2ray.shop#Tel%3A+%40ITv2ray-100G+MCI",
-      "name": "iTV2RAY",
-      "source": "iTV2RAY",
-      "date": "2026-12-06T11:03:41.515Z"
-    },
-    {
-      "url": "vless://bd18ae3f-2d45-4fa5-8f5f-b653983d778c@tel.itv2ray.shop:2083?mode=gun&security=tls&encryption=none&type=grpc&serviceName=@ITv2ray&sni=tel.itv2ray.shop#Tel%3A+%40ITv2ray-100G+MCI",
-      "name": "iTV2RAY",
-      "source": "iTV2RAY",
-      "date": "2026-12-06T11:03:41.515Z"
-    },
-    {
-      "url": "vless://f32f92ec-d0f7-4e40-df57-91b7c1416a98@mtn.itv2ray.shop:2083?mode=gun&security=tls&encryption=none&type=grpc&serviceName=@ITv2ray&sni=tel.itv2ray.shop#Tel%3A+%40ITv2ray-200G+MTN",
-      "name": "iTV2RAY",
-      "source": "iTV2RAY",
-      "date": "2026-12-06T11:03:41.515Z"
-    },
-    {
-      "url": "vless://f32f92ec-d0f7-4e40-df57-91b7c1416a97@mtn.itv2ray.shop:2083?mode=gun&security=tls&encryption=none&type=grpc&serviceName=@ITv2ray&sni=tel.itv2ray.shop#Tel%3A+%40ITv2ray-200G+MTN",
-      "name": "iTV2RAY",
-      "source": "iTV2RAY",
-      "date": "2026-12-06T11:03:41.515Z"
-    },
-    {
-      "url": "vless://f32f92ec-d0f7-4e40-df57-91b7c1416a93@mtn.itv2ray.shop:2083?mode=gun&security=tls&encryption=none&type=grpc&serviceName=@ITv2ray&sni=tel.itv2ray.shop#Tel%3A+%40ITv2ray-200G+MTN",
-      "name": "iTV2RAY",
-      "source": "iTV2RAY",
-      "date": "2026-12-06T11:03:41.515Z"
-    },
-    {
-      "url": "vless://f32f92ec-d0f7-4e40-df57-91b7c1…",
-      "name": "iTV2RAY",
-      "source": "iTV2RAY",
-      "date": "2026-12-06T11:03:41.515Z"
-    },
-    {
-      "url": "vless://bd18ae3f-2d45-4fa5-8f5f-b653983d775c@mci.itv2ray.shop:2083?mode=gun&security=tls&encryption=none&type=grpc&serviceName=@ITv2ray&sni=tel.itv2ray.shop#Tel%3A+%40ITv2ray-100G+MCI",
-      "name": "iTV2RAY",
-      "source": "iTV2RAY",
-      "date": "2026-12-06T11:03:41.515Z"
-    },
-    {
-      "url": "vless://f32f92ec-d0f7-4e40-df57-91b7c1416a95@mtn.itv2ray.shop:2083?mode=gun&security=tls&encryption=none&type=grpc&serviceName=@ITv2ray&sni=tel.itv2ray.shop#Tel%3A+%40ITv2ray-200G+MTN",
-      "name": "iTV2RAY",
-      "source": "iTV2RAY",
-      "date": "2026-12-06T11:03:41.515Z"
-    },
-    {
-      "url": "vless://bd18ae3f-2d45-4fa5-8f5f-b653983d785c@mci.itv2ray.shop:2083?mode=gun&security=tls&encryption=none&type=grpc&serviceName=@ITv2ray&sni=tel.itv2ray.shop#Tel%3A+%40ITv2ray-100G+MCI",
-      "name": "iTV2RAY",
-      "source": "iTV2RAY",
-      "date": "2026-12-06T11:03:41.515Z"
-    },
-    {
-      "url": "vless://f32f92ec-d0f7-4e40-df57-91b7c1416a90@mtn.itv2ray.shop:2083?mode=gun&security=tls&encryption=none&type=grpc&serviceName=@ITv2ray&sni=tel.itv2ray.shop#Tel%3A+%40ITv2ray-200G+MTN",
-      "name": "iTV2RAY",
-      "source": "iTV2RAY",
-      "date": "2026-12-06T11:03:41.515Z"
-    },
-    {
-      "url": "vless://f32f92ec-d0f7-4e40-df57-91b7c1416a96@mtn.itv2ray.shop:2083?mode=gun&security=tls&encryption=none&type=grpc&serviceName=@ITv2ray&sni=tel.itv2ray.shop#Tel%3A+%40ITv2ray-200G+MTN",
-      "name": "iTV2RAY",
-      "source": "iTV2RAY",
-      "date": "2026-12-06T11:03:41.515Z"
-    },
-    {
-      "url": "vless://bd18ae3f-2d45-4fa5-8f5f-b653983d787c@mci.itv2ray.shop:2083?mode=gun&security=tls&encryption=none&type=grpc&serviceName=@ITv2ray&sni=tel.itv2ray.shop#Tel%3A+%40ITv2ray-100G+MCI",
-      "name": "iTV2RAY",
-      "source": "iTV2RAY",
-      "date": "2026-12-06T11:03:41.515Z"
-    },
-    {
-      "url": "vless://5a3fb5d7-1e1d-4a2f-aeb4-e673090d11ee@95.179.246.122:2096?path=@itv2ray&security=tls&encryption=none&host=tel.itv2ray.shop&type=ws&sni=tel.itv2ray.shop#Tel%3A+%40ITv2ray-%40itv2ray-irancell",
       "name": "iTV2RAY",
       "source": "iTV2RAY",
       "date": "2026-12-06T11:03:41.515Z"
