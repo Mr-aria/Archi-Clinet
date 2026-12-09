@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-09T16:46:39.481Z",
+  "updated": "2026-12-09T17:01:44.451Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.43.69.176:22222?encryption=none&security=none&type=tcp#(S102",
+      "name": "PrivateVPNs",
+      "source": "PrivateVPNs",
+      "date": "2026-12-09T17:01:41.020Z"
+    },
     {
       "url": "vless://db80088c-32a1-4cb8-a907-0f3cb7844152@ru1.japancase.site:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=ru1.japancase.site&pbk=SiwxBWpYrdcS70DDnr0yBrTgpJY-MiqKiOs3_yjK1Cc&sid=5b555442d5975d6b&fp=edge#",
       "name": "Farah_VPN",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://d0e2ae3e-0be7-4dcf-9abb-dcc82aabc076@germany2.avrilon.us:443?security=reality&encryption=mlkem768x25519plus.native.0rtt.IU93_zTVl-948HR94z9259IKoTU_qSM_0ttmIUamVh8&pbk=rA_ItMaIiG_OUjcaTLpxOoF-OHh4WJsNUfWh7QUn_xU&headerType=none&fp=chrome&spx=%2F0147b059b8565c5&type=tcp&flow=xtls-rprx-vision&sni=qapartners.sec.samsung.com&sid=0a3ff4a7#%40NOFiLTERING2%F0%9F%87%A9%F0%9F%87%AA",
-      "name": "nofiltering2",
-      "source": "nofiltering2",
-      "date": "2026-12-06T11:03:49.852Z"
-    },
-    {
-      "url": "vless://3b42c5de-276f-41db-bd4e-b79038af4b0c@Tamland.ir:2082?path=%2F&security=none&encryption=none&host=FBI.LithiumHost.ir&type=ws#%40NOFiLTERING2%F0%9F%87%A9%F0%9F%87%AA",
       "name": "nofiltering2",
       "source": "nofiltering2",
       "date": "2026-12-06T11:03:49.852Z"
