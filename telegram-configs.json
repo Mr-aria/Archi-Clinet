@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-09T16:00:33.521Z",
+  "updated": "2026-12-09T16:31:36.819Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@18.170.153.38:22222?encryption=none&security=none&type=tcp#(S101",
+      "name": "PrivateVPNs",
+      "source": "PrivateVPNs",
+      "date": "2026-12-09T16:31:33.591Z"
+    },
     {
       "url": "vless://696a23e6-12b3-43e6-bdfe-e5c0a9d21242@pl03.stillgrid.net:44444?security=reality&encryption=none&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22length%22%3A%2210-20%22%2C%22packets%22%3A%22tlshello%22%2C%22interval%22%3A%2210-20%22%7D%7D%5D%2C%22udp%22%3Anull%2C%22quicParams%22%3Anull%7D&pbk=2vftF-6DBvA_YW5FwiSTWamAvZWwNNFmNHCNoQGYxCE&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=pl03.stillgrid.net&sid=54e6b22bb76580ce#Telegram%20%40mtmvpn%20",
       "name": "proxy_mtm",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://ef340ab7-b1a5-a3de-cdcd-5e5d4f2cf9fd@onkwo.ojcenter.com:3468?security=reality&encryption=none&pbk=SvSapHrt3EpoN_JcW195G48r5nJVuioGP7LN…",
-      "name": "nofiltering2",
-      "source": "nofiltering2",
-      "date": "2026-12-06T11:03:49.852Z"
-    },
-    {
-      "url": "vless://c416332e-2bde-4806-ac02-8f021c6e8f68@cf.levikogjgfdd.ir:443?path=%2F&security=tls&encryption=none&insecure=0&host=bbc.zjxc.de5.net&type=ws&allowInsecure=0&sni=bbc.zjxc.de5.net#%40NOFiLTERING2%F0%9F%87%A9%F0%9F%87%AA",
       "name": "nofiltering2",
       "source": "nofiltering2",
       "date": "2026-12-06T11:03:49.852Z"
