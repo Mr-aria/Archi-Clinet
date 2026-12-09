@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-09T12:45:30.644Z",
+  "updated": "2026-12-09T13:00:36.120Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.224.151.43:22222?encryption=none&security=none&type=tcp#(S104",
+      "name": "PrivateVPNs",
+      "source": "PrivateVPNs",
+      "date": "2026-12-09T13:00:34.561Z"
+    },
     {
       "url": "vmess://eyJ2IjoiMiIsIm5ldCI6IndzIiwicHMiOiLwn4eo8J+HpkBOT0ZJTFRFUklORzIiLCJob3N0IjoiZ3VhbndhbmcuYXdzbm8uY29tIiwicGF0aCI6IlwvaGxzXC9jY3R2NXBoZC5tM3U4Iiwic2N5IjoiYXV0byIsInRscyI6InRscyIsInBvcnQiOiI0NDMiLCJhZGQiOiIxNzIuNjQuMTQ1LjkzIiwiaWQiOiI2YTg5YTIxNS0yMmJmLTRiZDctOTY0Mi1iOTViMmUwOTU4M2EiLCJzbmkiOiJndWFud2FuZy5hd3Nuby5jb20iLCJmcCI6ImNocm9tZSJ9",
       "name": "nofiltering2",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://9f0baff8-bdee-4de9-9515-bcc4932b41fa@fr1.levikogjgfdd.ir:40443?security=reality&encryption=none&pbk=MN6QjUHDUXyteMdR-cDna89fq4X3qgQhLnNqTtRUbBQ&host=telegram-Leviko-v2ray&headerType=none&fp=qq&spx=%2F&type=tcp&sni=deepl.com&sid=a8ae#%40NOFiLTERING2%F0%9F%87%A9%F0%9F%87%AA",
-      "name": "nofiltering2",
-      "source": "nofiltering2",
-      "date": "2026-12-06T11:03:49.852Z"
-    },
-    {
-      "url": "vmess://eyJhZGQiOiJkbi50b3JvbnRvbW92aWUuY29tIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6ImRjOTQxYzMxLWRmZjMtNGI3Zi04OGVkLTY0YjkxMzljYmFjMiIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiODA4MCIsInBzIjoiQE5PRmlMVEVSSU5HMvCfh6nwn4eqIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==",
       "name": "nofiltering2",
       "source": "nofiltering2",
       "date": "2026-12-06T11:03:49.852Z"
