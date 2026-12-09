@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-09T10:46:35.983Z",
+  "updated": "2026-12-09T11:00:37.628Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@52.47.100.157:22222?encryption=none&security=none&type=tcp#(S103",
+      "name": "PrivateVPNs",
+      "source": "PrivateVPNs",
+      "date": "2026-12-09T11:00:35.596Z"
+    },
     {
       "url": "vless://3b6238aa-cd74-4798-8166-c57795a80c12@196.240.125.26:8443?alpn=h2&encryption=none&flow=xtls-rprx-vision&fp=ios&security=tls&sni=api-v1-6b186820.sirius.com.de&type=tcp#%F0%9F%93%9F31@oneclickvpnkeys",
       "name": "oneclickvpnkeys",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://29ca503d-e6b8-4509-b666-48133f450857@one-for-all.levikogjgfdd.ir:443?path=%2Ffdp&security=tls&encryption=none&insecure=0&host=learn00.evany.de5.net&type=ws&allowInsecure=0&sni=learn00.evany.de5.net#%40NOFiLTERING2%F0%9F%87%A9%F0%9F%87%AA",
-      "name": "nofiltering2",
-      "source": "nofiltering2",
-      "date": "2026-12-06T11:03:49.852Z"
-    },
-    {
-      "url": "vless://eb78e1f0-d921-4ca9-a889-261fcc5a0547@78.159.250.214:443?security=reality&encryption=none&pbk=drY21DHNOr6ezJLA2B10mzTExeJ9-gVBfTBNLwVBtW…",
       "name": "nofiltering2",
       "source": "nofiltering2",
       "date": "2026-12-06T11:03:49.852Z"
