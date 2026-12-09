@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-09T11:01:54.919Z",
-  "count": 3203,
+  "updated": "2026-12-09T14:00:37.162Z",
+  "count": 3204,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=web.eldoradou.living&port=443&secret=10400103324995b07c030386e886e7f1",
+      "name": "MyPoroxy",
+      "source": "MyPoroxy",
+      "date": "2026-12-09T14:00:29.403Z"
+    },
     {
       "url": "https://t.me/proxy?server=tg5.vpncontrol.online&port=8443&secret=eea4df12544d6f295e7e29dfbe6383edb673332e616d617a6f6e6177732e636f6d",
       "name": "ProxyMTProto",
