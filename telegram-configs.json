@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-09T09:30:38.516Z",
+  "updated": "2026-12-09T10:00:36.290Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://02232470-5937-4c7c-afc9-b028fd4f5f2d@static.9.212.245.188.clients.your-server.de:443?security=tls&encryption=none&insecure=0&host=MTMVPN---mtmvpn&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=static.9.212.245.188.clients.your-server.de#",
+      "name": "proxy_mtm",
+      "source": "proxy_mtm",
+      "date": "2026-12-09T10:00:35.773Z"
+    },
+    {
+      "url": "vless://02232470-5937-4c7c-afc9-b028fd4f5f2d@159.69.101.224:443?security=reality&encryption=none&pbk=eCt1lJtFXHID16IAEA4nw3xFcMejrnauZqIE_Jf5qEw&host=MTMVPN&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=tgju.org&sid=b1c9c3d3cc3b662b#Telegram%20%40mtmvpn%20",
+      "name": "proxy_mtm",
+      "source": "proxy_mtm",
+      "date": "2026-12-09T10:00:35.773Z"
+    },
+    {
+      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@51.24.193.126:22222?encryption=none&security=none&type=tcp#(S102",
+      "name": "PrivateVPNs",
+      "source": "PrivateVPNs",
+      "date": "2026-12-09T10:00:34.358Z"
+    },
     {
       "url": "vless://3143c0f2-4474-44a5-b4d4-b7c85f1e91d0@ir.lnternet.top:8880?security=reality&encryption=none&pbk=lerODwIFM0FeqzdJFm4vkdk53URnpufR0FkvXC5lk2Q&host=MTMVPN&headerType=none&fp=chrome&type=tcp&sni=cdn.jsdelivr.net&sid=3fc755bdf870ee1f#Telegram%20%40mtmvpn%20",
       "name": "proxy_mtm",
@@ -29980,24 +29998,6 @@
     },
     {
       "url": "vless://5583f4ac-6a07-4ce4-9a13-5d8c0abbf792@mtn-iTV2RAY.ddns.net:2083?mode=gun&security=tls&encryption=none&type=grpc&serviceName=@iTV2RAY&sni=tm.iTV2RAY.fun#%40iTV2RAY+%2F+MTN",
-      "name": "iTV2RAY",
-      "source": "iTV2RAY",
-      "date": "2026-12-06T11:03:41.516Z"
-    },
-    {
-      "url": "vless://5583f4ac-6a07-4ce4-9a13-5d8c0abbf792@mtn-iTV2RAY.ddns.net:2083?m…",
-      "name": "iTV2RAY",
-      "source": "iTV2RAY",
-      "date": "2026-12-06T11:03:41.516Z"
-    },
-    {
-      "url": "vless://93fb79d5-b84f-44de-9588-ee4fd5e8bd1c@mci-iTV2RAY.ddns.net:2087?mode=gun&security=tls&encryption=none&type=grpc&serviceName=@iTV2RAY&sni=tm.iTV2RAY.fun#%40iTV2RAY+%2F+MCI",
-      "name": "iTV2RAY",
-      "source": "iTV2RAY",
-      "date": "2026-12-06T11:03:41.516Z"
-    },
-    {
-      "url": "vless://7ac34a93-0890-4eff-fc12-08b44d831e90@mtn-iTV2RAY.ddns.net:2083?mode=gun&security=tls&encryption=none&type=grpc&serviceName=@iTV2RAY&sni=tm.iTV2RAY.fun#%40iTV2RAY+%2F+MTN",
       "name": "iTV2RAY",
       "source": "iTV2RAY",
       "date": "2026-12-06T11:03:41.516Z"
