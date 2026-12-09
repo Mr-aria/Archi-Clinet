@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-09T01:45:36.122Z",
+  "updated": "2026-12-09T02:45:30.643Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://6bdb99f8-ff57-48de-bc83-f81339e95337@150.40.126.36:443?sni=static-7wpa.sagereef.org&alpn=h2&type=grpc&serviceName=mobile.api.Event&fp=firefox&security=tls#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-09T02:45:29.841Z"
+    },
+    {
+      "url": "vless://ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d@104.19.57.221:2083?&security=tls&fp=chrome&sni=1-5l3.pages.dev&type=ws&headerType=none&host=1-5l3.pages.dev&path=%2F#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-09T02:45:29.841Z"
+    },
+    {
+      "url": "vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGVlXHVkODNjXHVkZGY5IEpvaW4rVGVsZWdyYW06QEZhcmFoX1ZQTiBcdWQ4M2NcdWRkZWVcdWQ4M2NcdWRkZjkiLCJhZGQiOiJoYWEuZGFzaHVhaS5jeW91IiwicG9ydCI6IjQ1MDUwIiwidHlwZSI6Im5vbmUiLCJpZCI6IjQ1MDQ4YzVjLTlhYWEtNGU0My1hOTkwLWJiODg3NjcyNjA5YSIsImFpZCI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLyIsImhvc3QiOiJoYWEuZGFzaHVhaS5jeW91IiwidGxzIjoiIiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZX0=",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-09T02:45:29.841Z"
+    },
     {
       "url": "vless://ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d@104.19.168.19:2096?&security=tls&fp=chrome&sni=1-5l3.pages.dev&type=ws&headerType=none&host=1-5l3.pages.dev&path=%2F#",
       "name": "Farah_VPN",
@@ -29980,24 +29998,6 @@
     },
     {
       "url": "vless://5a3fb5d7-1e1d-4a2f-aeb4-e673090d11ee@95.179.246.122:2096?path=@itv2ray&security=tls&encryption=none&host=tel.itv2ray.shop&type=ws&sni=tel.itv2ray.shop#Tel%3A+%40ITv2ray-%40itv2ray-irancell",
-      "name": "iTV2RAY",
-      "source": "iTV2RAY",
-      "date": "2026-12-06T11:03:41.515Z"
-    },
-    {
-      "url": "vless://324ed8df-e15a-4e02-ce39-58146834aa25@mci.itv2ray.shop:2096?path=@itv2ray&security=tls&encryption=none&host=tel.itv2ray.shop&type=ws&sni=tel.itv2ray.shop#Tel%3A+%40ITv2ray-%40itv2ray-hamrah+avval",
-      "name": "iTV2RAY",
-      "source": "iTV2RAY",
-      "date": "2026-12-06T11:03:41.515Z"
-    },
-    {
-      "url": "vless://f32f92ec-d0f7-4e40-df57-91b7c1416a95@mci.itv2ray.shop:2083?mode=gun&security=tls&encryption=none&type=grpc&serviceName=@ITv2ray&sni=tel.itv2ray.shop#Tel%3A+%40ITv2ray-hamrah+500G",
-      "name": "iTV2RAY",
-      "source": "iTV2RAY",
-      "date": "2026-12-06T11:03:41.515Z"
-    },
-    {
-      "url": "vless://f32f92ec-d0f7-4e40-df57-91b7c1416a95@95.179.246.122:2083?mode=gun&security=tls&encryption=none&type=grpc&serviceName=@ITv2ray&sni=tel.itv2ray.shop#Tel%3A+%40ITv2ray-irancell+500G",
       "name": "iTV2RAY",
       "source": "iTV2RAY",
       "date": "2026-12-06T11:03:41.515Z"
