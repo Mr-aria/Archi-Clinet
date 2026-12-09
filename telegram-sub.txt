@@ -1,3 +1,6 @@
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@150.40.126.36:443?sni=static-7wpa.sagereef.org&alpn=h2&type=grpc&serviceName=mobile.api.Event&fp=firefox&security=tls#
+vless://ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d@104.19.57.221:2083?&security=tls&fp=chrome&sni=1-5l3.pages.dev&type=ws&headerType=none&host=1-5l3.pages.dev&path=%2F#
+vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGVlXHVkODNjXHVkZGY5IEpvaW4rVGVsZWdyYW06QEZhcmFoX1ZQTiBcdWQ4M2NcdWRkZWVcdWQ4M2NcdWRkZjkiLCJhZGQiOiJoYWEuZGFzaHVhaS5jeW91IiwicG9ydCI6IjQ1MDUwIiwidHlwZSI6Im5vbmUiLCJpZCI6IjQ1MDQ4YzVjLTlhYWEtNGU0My1hOTkwLWJiODg3NjcyNjA5YSIsImFpZCI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLyIsImhvc3QiOiJoYWEuZGFzaHVhaS5jeW91IiwidGxzIjoiIiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZX0=
 vless://ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d@104.19.168.19:2096?&security=tls&fp=chrome&sni=1-5l3.pages.dev&type=ws&headerType=none&host=1-5l3.pages.dev&path=%2F#
 vless://b789f9f2-4c24-49f5-8c8d-d023b8777f3f@104.17.190.232:443?&security=tls&fp=chrome&packet-encoding=xudp&sni=senflarelink-node-k0dvhn.pages.dev&type=ws&headerType=none&host=senflarelink-node-k0dvhn.pages.dev&path=%2F#
 vless://ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d@104.17.149.242:2053?&security=tls&fp=chrome&sni=1-5l3.pages.dev&type=ws&headerType=none&host=1-5l3.pages.dev&path=%2F#
@@ -4995,6 +4998,3 @@ vless://f32f92ec-d0f7-4e40-df57-91b7c1416a90@mtn.itv2ray.shop:2083?mode=gun&secu
 vless://f32f92ec-d0f7-4e40-df57-91b7c1416a96@mtn.itv2ray.shop:2083?mode=gun&security=tls&encryption=none&type=grpc&serviceName=@ITv2ray&sni=tel.itv2ray.shop#Tel%3A+%40ITv2ray-200G+MTN
 vless://bd18ae3f-2d45-4fa5-8f5f-b653983d787c@mci.itv2ray.shop:2083?mode=gun&security=tls&encryption=none&type=grpc&serviceName=@ITv2ray&sni=tel.itv2ray.shop#Tel%3A+%40ITv2ray-100G+MCI
 vless://5a3fb5d7-1e1d-4a2f-aeb4-e673090d11ee@95.179.246.122:2096?path=@itv2ray&security=tls&encryption=none&host=tel.itv2ray.shop&type=ws&sni=tel.itv2ray.shop#Tel%3A+%40ITv2ray-%40itv2ray-irancell
-vless://324ed8df-e15a-4e02-ce39-58146834aa25@mci.itv2ray.shop:2096?path=@itv2ray&security=tls&encryption=none&host=tel.itv2ray.shop&type=ws&sni=tel.itv2ray.shop#Tel%3A+%40ITv2ray-%40itv2ray-hamrah+avval
-vless://f32f92ec-d0f7-4e40-df57-91b7c1416a95@mci.itv2ray.shop:2083?mode=gun&security=tls&encryption=none&type=grpc&serviceName=@ITv2ray&sni=tel.itv2ray.shop#Tel%3A+%40ITv2ray-hamrah+500G
-vless://f32f92ec-d0f7-4e40-df57-91b7c1416a95@95.179.246.122:2083?mode=gun&security=tls&encryption=none&type=grpc&serviceName=@ITv2ray&sni=tel.itv2ray.shop#Tel%3A+%40ITv2ray-irancell+500G
