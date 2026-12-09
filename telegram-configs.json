@@ -1,7 +1,43 @@
 {
-  "updated": "2026-12-09T11:00:37.628Z",
+  "updated": "2026-12-09T11:30:35.245Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://5d6d933d-948e-40dc-896b-a56f63a6ec9d@bn.krypton.info.tr:1500?security=reality&alpn=h3%2Ch2%2Chttp%2F1.1&encryption=mlkem768x25519plus.native.0rtt.dJfiBjt1uhgUJkOXFTdvasYLBkSUS3AivBdEFPNbjBw&pbk=AmZpQrL6anpwch9Gr84yoLo4-87Ubpt9lH0lfUBZgD0&host=bn.krypton.info.tr&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=arxiv.org&sid=392c2513a04dfb37#Telegram%20%40mtmvpn%20",
+      "name": "proxy_mtm",
+      "source": "proxy_mtm",
+      "date": "2026-12-09T11:30:34.661Z"
+    },
+    {
+      "url": "vless://6b29ebf9-df6a-472d-bcd1-f4ee439e23c7@107.191.47.150:8443?security=tls&encryption=none&insecure=0&host=mf07wzul.zibayeman.com&fp=chrome&type=ws&allowInsecure=0&sni=mf07wzul.zibayeman.com#Telegram%20%40mtmvpn%20",
+      "name": "proxy_mtm",
+      "source": "proxy_mtm",
+      "date": "2026-12-09T11:30:34.661Z"
+    },
+    {
+      "url": "vless://5d6d933d-948e-40dc-896b-a56f63a6ec9d@no.krypton.info.tr:1111?mode=auto&security=none&encryption=mlkem768x25519plus.native.0rtt.6Sv4CZPHf__cSOcj5tOkpMKLPp2RtsOCNu7gyeNoxT4&host=no.krypton.info.tr&type=xhttp#Telegram%20%40mtmvpn%20",
+      "name": "proxy_mtm",
+      "source": "proxy_mtm",
+      "date": "2026-12-09T11:30:34.661Z"
+    },
+    {
+      "url": "vless://40af2e3c-2db0-45fe-9612-f05a76b1cafd@194.146.223.27:443?mode=auto&path=%2Fx7k2m9qa&security=reality&encryption=none&extra=%7B%22mode%22%3A%22auto%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&pbk=fB9Et0wHPMI61I3Y4UiS_0WmXoNYF7slrm9tLxKIRWs&fp=firefox&type=xhttp&sni=www.hornbach.de&sid=916f4eab#Telegram%20%40mtmvpn%20",
+      "name": "proxy_mtm",
+      "source": "proxy_mtm",
+      "date": "2026-12-09T11:30:34.661Z"
+    },
+    {
+      "url": "vless://02c32b58-41b9-4447-87ac-de89d4bffcae@209.250.246.161:8443?security=tls&encryption=none&insecure=0&host=6p4adv6x.easyiran.org&fp=chrome&type=ws&allowInsecure=0&sni=6p4adv6x.easyiran.org#Telegram%20%40mtmvpn%20",
+      "name": "proxy_mtm",
+      "source": "proxy_mtm",
+      "date": "2026-12-09T11:30:34.661Z"
+    },
+    {
+      "url": "vless://90fc1519-720d-6e2e-55aa-b7fbb669fc27@104.16.4.103:443?path=%2F1715be03c9b073d0&security=tls&encryption=none&insecure=0&host=black-night-248c.samire.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=black-night-248c.samire.workers.dev#Telegram%20%40mtmvpn%20",
+      "name": "proxy_mtm",
+      "source": "proxy_mtm",
+      "date": "2026-12-09T11:30:34.661Z"
+    },
     {
       "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@52.47.100.157:22222?encryption=none&security=none&type=tcp#(S103",
       "name": "PrivateVPNs",
@@ -29962,42 +29998,6 @@
     },
     {
       "url": "vless://29ca503d-e6b8-4509-b666-48133f450857@one-for-all.levikogjgfdd.ir:443?path=%2Ffdip&security=tls&encryption=none&insecure=0&host=learn00.…",
-      "name": "nofiltering2",
-      "source": "nofiltering2",
-      "date": "2026-12-06T11:03:49.852Z"
-    },
-    {
-      "url": "trojan://521314@millionaire.levikogjgfdd.ir:443?path=%2FLeviko_v2ray&security=tls&insecure=0&host=tjplay.lxdxo.kdns.fr&type=ws&allowInsecure=0&sni=tjplay.lxdxo.kdns.fr#%40NOFiLTERING2%F0%9F%87%A9%F0%9F%87%AA",
-      "name": "nofiltering2",
-      "source": "nofiltering2",
-      "date": "2026-12-06T11:03:49.852Z"
-    },
-    {
-      "url": "vless://14b48651-3738-4926-bc09-4c04e87ff80b@static.lotussec.com:443?mode=stream-one&path=%2FJoin-JavidnamanIran-on-Telegram&security=tls&alpn=h2&encryption=none&insecure=0&host=static.lotussec.com&fp=firefox&type=xhttp&allowInsecure=0&sni=static.lotussec.com#%40NOFiLTERING2%F0%9F%87%A9%F0%9F%87%AA",
-      "name": "nofiltering2",
-      "source": "nofiltering2",
-      "date": "2026-12-06T11:03:49.852Z"
-    },
-    {
-      "url": "vless://6f98a077-004e-4b86-8b78-8d09308d3868@196.240.57.35:443?mode=auto&security=reality&encryption=none&pbk=XBBVeMURFu7jmYJ9MZwjEWgfQlGTnRs0B5So5Fy7jWs&fp=firefox&type=xhttp&sni=stats.vk-portal.net&sid=992f3294e2336744#%40NOFiLTERING2%F0%9F%87%A9%F0%9F%87%AA",
-      "name": "nofiltering2",
-      "source": "nofiltering2",
-      "date": "2026-12-06T11:03:49.852Z"
-    },
-    {
-      "url": "vless://35c13bb9-9d22-4d89-bfd2-76fe7abf04ff@194.77.220.41:29?security=none&encryption=none&headerType=none&type=tcp#%40NOFiLTERING2%F0%9F%87%A9%F0%9F%87%AA",
-      "name": "nofiltering2",
-      "source": "nofiltering2",
-      "date": "2026-12-06T11:03:49.852Z"
-    },
-    {
-      "url": "vless://7202a610-5cf3-4501-a2af-0a4c31259ca9@tftvxdswa3wdtfkbbvvcbh.iramkemax.ir:2100?mode=stream-up&path=%2Fai-articles-463994-satya-nadella-frontier-diffusion-control-featured&security=reality&encryption=mlkem768x25519plus.native.0rtt.q1MB8IRU8ZqRN24j2MczJ9E2TOcwMLYT0wKO4VxiFQQ&extra=%7B%22xPaddingBytes%22%3A%22100-1000%22%2C%22xPaddingObfsMode%22%3Atrue%7D&pbk=CHCADoZE2wEMJS0tIzO3slFjRpe_pMAbmglYAiRkhCo&fp=chrome&spx=%2F&type=xhttp&sni=www.tp-link.com&sid=6fed18bbf8#%40NOFiLTERING2%F0%9F%87%A9%F0%9F%87%AA",
-      "name": "nofiltering2",
-      "source": "nofiltering2",
-      "date": "2026-12-06T11:03:49.852Z"
-    },
-    {
-      "url": "vless://29ca503d-e6b8-4509-b666-48133f450857@one-for-all.levikogjgfdd.ir:443?path=%2Ffdp&security=tls&encryption=none&insecure=0&host=learn00.evany.de5.net&type=ws&allowInsecure=0&sni=learn00.evany.de5.net#%40NOFiLTERING2%F0%9F%87%A9%F0%9F%87%AA",
       "name": "nofiltering2",
       "source": "nofiltering2",
       "date": "2026-12-06T11:03:49.852Z"
