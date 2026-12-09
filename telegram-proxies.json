@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-09T14:00:37.162Z",
-  "count": 3204,
+  "updated": "2026-12-09T14:30:35.146Z",
+  "count": 3205,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=hey.mamadkhatar.com&port=2058&secret=eefc799aa05d09d0fc7162bf0ddd880d5c6865792e6d616d61646b68617461722e636f6d",
+      "name": "iRoProxy",
+      "source": "iRoProxy",
+      "date": "2026-12-09T14:30:31.032Z"
+    },
     {
       "url": "https://t.me/proxy?server=web.eldoradou.living&port=443&secret=10400103324995b07c030386e886e7f1",
       "name": "MyPoroxy",
