@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-10T20:16:44.366Z",
-  "count": 3245,
+  "updated": "2026-12-10T21:30:33.580Z",
+  "count": 3246,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=37.27.144.158&port=8880&secret=TcdgNgKl…",
+      "name": "v2ryNG01",
+      "source": "v2ryNG01",
+      "date": "2026-12-10T21:30:30.411Z"
+    },
     {
       "url": "https://t.me/proxy?server=ir.planet35.com&port=443&secret=dd9abba50e5313be58e5e1c7a2858b0376",
       "name": "ProxyMTProto",
