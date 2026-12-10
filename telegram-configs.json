@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-10T09:00:31.910Z",
+  "updated": "2026-12-10T09:16:34.705Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://4a677799-92e2-41bf-88be-b84edfe2820a@196.240.125.236:8443?sni=api-v1-6b182f95.sirius.com.de&alpn=h2&flow=xtls-rprx-vision&fp=chrome&security=tls#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-10T09:16:31.392Z"
+    },
     {
       "url": "vless://400a9bd2-6399-46c6-9f53-8cb8ffb2ba81@31.58.182.10:443?encryption=none&fp=&pbk=m0IFq-dqKgxqezj9LVq_lgr3rhL_2BIZHM4C7Jybmwc&security=reality&serviceName=grpc&sid=011cbb7196964a86&sni=31-58-182-10.sslip.io&type=grpc#%F0%9F%92%A033@oneclickvpnkeys",
       "name": "oneclickvpnkeys",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://7dee06cc-4bc8-43ca-a6c2-59f81107f2e3@199.232.78.160:443?pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&type=ws&path=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&encryption=none&sni=firefox.com&insecure=0&security=tls&host=copy_az_channel_NUFiLTER_10i.global.ssl.fastly.net.&allowInsecure=0#%40nogiltering2",
-      "name": "nofiltering2",
-      "source": "nofiltering2",
-      "date": "2026-12-06T11:03:49.854Z"
-    },
-    {
-      "url": "vless://2582857a-632b-4c4e-9b67-96213cbaf58c@p2real4.greewebservices.ir:1340?encryption=none&pbk=xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8&security=reality&headerType=none&sid=9b60d3&type=tcp&sni=play.googleapis.com&fp=ios#%40nogiltering2",
       "name": "nofiltering2",
       "source": "nofiltering2",
       "date": "2026-12-06T11:03:49.854Z"
