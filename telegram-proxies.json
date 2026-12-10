@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-10T11:01:49.256Z",
-  "count": 3219,
+  "updated": "2026-12-10T11:15:33.650Z",
+  "count": 3220,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=204.168.186.69.nip.io&port=443&secret=dda7baebc03d052682327df716cc54ae6a",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-10T11:15:29.483Z"
+    },
     {
       "url": "https://t.me/proxy?server=roy.gamerha.co.uk&port=23&secret=eed0d6e111bada5511fcce9584deadbeef61636d2e6f7267",
       "name": "iRoProxy",
