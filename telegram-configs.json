@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-09T21:16:35.228Z",
+  "updated": "2026-12-10T00:16:32.667Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://13a35482-25e7-4939-831f-4fb3b70c493a@104.18.40.114:2096?&security=tls&fp=chrome&sni=iok990.pages.dev&type=ws&headerType=none&host=iok990.pages.dev&path=%2F#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-10T00:16:30.089Z"
+    },
     {
       "url": "vless://975fc322-6e38-434b-a53c-d39fed49b9a9@47.251.108.158:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=896f52ba2cfca903&pbk=SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs&encryption=none#",
       "name": "Farah_VPN",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://3536e1fa-0850-44d1-b123-925ce12476cf@dey.lnmarketplace.net:443?mode=stream-one&path=%2Fkavir&security=tls&alpn=h2&encryption=none&insecure=0&host=dey.lnmarketplace.net&fp=firefox&type=xhttp&allowInsecure=0&sni=dey.lnmarketplace.net#%E2%9C%A8%20%40NOFiLTERING2%20%7C%20%E2%9D%A4%EF%B8%8F%20%D9%88%D8%B5%D9%84%20%D8%B4%D8%AF%DB%8C%20%D8%AC%D9%88%DB%8C%D9%86%20%D8%B4%D9%88%20%7C%20%E2%9A%A1%20%7C%20%F0%9F%87%A9%F0%9F%87%AA",
-      "name": "nofiltering2",
-      "source": "nofiltering2",
-      "date": "2026-12-06T11:03:49.853Z"
-    },
-    {
-      "url": "vless://14b48651-3738-4926-bc09-4c04e87ff80b@5.175.249.149:443?mode=stream-one&path=%2FJoin-JavidnamanIran-on-Telegram&security=tls&alpn=h2&encryption=none&insecure=0&host=static.lotussec.com&fp=firefox&type=xhttp&allowInsecure=0&sni=static.lotussec.com#%E2%9C%A8%20%40NOFiLTERING2%20%7C%20%E2%9D%A4%EF%B8%8F%20%D9%88%D8%B5%D9%84%20%D8%B4%D8%AF%DB%8C%20%D8%AC%D9%88%DB%8C%D9%86%20%D8%B4%D9%88%20%7C%20%E2%9A%A1%20%7C%20%F0%9F%87%A9%F0%9F%87%AA",
       "name": "nofiltering2",
       "source": "nofiltering2",
       "date": "2026-12-06T11:03:49.853Z"
