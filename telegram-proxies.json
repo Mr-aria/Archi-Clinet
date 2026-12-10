@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-10T19:16:38.159Z",
-  "count": 3244,
+  "updated": "2026-12-10T20:16:44.366Z",
+  "count": 3245,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=ir.planet35.com&port=443&secret=dd9abba50e5313be58e5e1c7a2858b0376",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-10T20:16:30.225Z"
+    },
     {
       "url": "https://t.me/proxy?server=62.60.184.21&port=5443&secret=EERighJJvXrFGRMCIMJdCQ",
       "name": "YamYamProxy",
