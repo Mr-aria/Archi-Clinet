@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-10T06:46:38.016Z",
+  "updated": "2026-12-10T07:01:35.063Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@16.61.75.36:22222?encryption=none&security=none&type=tcp#(S101",
+      "name": "PrivateVPNs",
+      "source": "PrivateVPNs",
+      "date": "2026-12-10T07:01:32.862Z"
+    },
     {
       "url": "vless://0a6d793d-c0a7-4085-ab1e-7a8273c6516e@196.240.4.23:443?mode=auto&path=%2F&security=tls&alpn=h2&encryption=none&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=0a6d793d.ferrin.uk#%40V2ray_Alpha%D8%8C%20%F0%9F%A6%853",
       "name": "V2ray_Alpha",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "trojan://humanity@172.64.152.23:443?path=%2Fassignment&insecure=0&host=www.calmlunch.com&type=ws&allowInsecure=0&sni=www.calmlunch.com&security=tls#%40nofiltering2",
-      "name": "nofiltering2",
-      "source": "nofiltering2",
-      "date": "2026-12-06T11:03:49.854Z"
-    },
-    {
-      "url": "trojan://humanity@8.6.112.206:443?path=%2Fassignment&sni=www.trusteeforward.com&alpn=http%2F1.1&fp=chrome&insecure=0&allowInsecure=0&security=tls&type=ws&host=www.trusteeforward.com#%40nofiltering2",
       "name": "nofiltering2",
       "source": "nofiltering2",
       "date": "2026-12-06T11:03:49.854Z"
