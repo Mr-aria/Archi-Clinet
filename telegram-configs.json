@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-10T20:00:35.064Z",
+  "updated": "2026-12-10T20:15:33.929Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@18.168.229.173:22222?encryption=none&security=none&type=tcp#(S102",
+      "name": "PrivateVPNs",
+      "source": "PrivateVPNs",
+      "date": "2026-12-10T20:15:32.337Z"
+    },
     {
       "url": "vless://d10ea503-b527-4b00-8636-bdf5d44845af@2.31.216.133:8080?security=tls&encryption=none&insecure=0&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=direct.tkteam-shop.com#%40V2ray_Alpha%F0%9F%95%B6%EF%B8%8F%201",
       "name": "V2ray_Alpha",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "ss://YWVzLTEyOC1nY206NTY4MDZlMWY1MThiMTYxOTUwZGQxOWY1OTYwYWFmYmU@167.160.90.106:10689#%40Shh_Proxy-New%E2%81%B8",
-      "name": "shh_proxy",
-      "source": "shh_proxy",
-      "date": "2026-12-06T11:03:58.055Z"
-    },
-    {
-      "url": "vless://06278d74-9385-42e8-be1b-49c78ebc49ea@vip.matialz.ir:443?path=%2Fpgcfws-v3m&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=vip.matialz.ir&fp=chrome&type=ws&allowInsecure=0&sni=vip.matialz.ir#%40Shh_Proxy-New%E2%81%B9",
       "name": "shh_proxy",
       "source": "shh_proxy",
       "date": "2026-12-06T11:03:58.055Z"
