@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-10T14:31:35.263Z",
+  "updated": "2026-12-10T14:45:34.070Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.230:8443?security=tls&encryption=none&insecure=0&headerType=none&fp=firefox&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F%40FreakConfig",
+      "name": "freakconfig",
+      "source": "freakconfig",
+      "date": "2026-12-10T14:45:29.225Z"
+    },
+    {
+      "url": "vless://5744e593-1cc8-48fa-b8ca-57cd494fe35b@172.67.118.45:2052?path=%2Frain1226&security=none&encryption=none&host=eu02.123450908.xyz&type=ws&sni=104.21.63.142#%F0%9F%87%BA%F0%9F%87%B8%40FreakConfig",
+      "name": "freakconfig",
+      "source": "freakconfig",
+      "date": "2026-12-10T14:45:29.225Z"
+    },
     {
       "url": "vless://d44728ab-b37e-4e6f-b9c0-b3f0e9e5fb67@18.64.211.61:443?security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=d3hyb2kq2ef9jr.cloudfront.net&fp=chrome&type=ws&allowInsecure=0&sni=d3hyb2kq2ef9jr.cloudfront.net#Telegram%20%40mtmvpn%20",
       "name": "proxy_mtm",
@@ -29986,18 +29998,6 @@
     },
     {
       "url": "vless://14079f86-f06b-48a5-a83c-5a6a0f6f14bd@it.selqora.ir:22211?security=none&encryption=none&headerType=none&type=tcp#%40Shh_Proxy-New%E2%81%B7",
-      "name": "shh_proxy",
-      "source": "shh_proxy",
-      "date": "2026-12-06T11:03:58.054Z"
-    },
-    {
-      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.42.99.148:22222?security=none&encryption=none&headerType=none&type=tcp#%40Shh_Proxy-New%E2%81%B8",
-      "name": "shh_proxy",
-      "source": "shh_proxy",
-      "date": "2026-12-06T11:03:58.054Z"
-    },
-    {
-      "url": "vless://d53f098c-c146-4c16-b8fc-263743fdb6b3@203.23.179.147:8443?security=reality&encryption=none&pbk=ADsgS2NlS_Mi16n8h1beCVgWL4KvNj5tnRg9qYzFG14&headerType=none&type=tcp&sni=palworld.mega-play.app&sid=ae47480fa46b76b0#%40Shh_Proxy-New%E2%81%B9",
       "name": "shh_proxy",
       "source": "shh_proxy",
       "date": "2026-12-06T11:03:58.054Z"
