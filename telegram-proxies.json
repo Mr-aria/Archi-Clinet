@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-10T12:45:31.974Z",
-  "count": 3224,
+  "updated": "2026-12-10T13:45:35.743Z",
+  "count": 3225,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=aaa.pikov.online&port=443&secret=eef5e5f9cdd1221f3e3664ab39ee24a8186161612e70696b6f762e6f6e6c696e65",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-10T13:45:30.763Z"
+    },
     {
       "url": "https://t.me/proxy?server=ivorydelta.baysolar.click&port=443&secret=eeb9478930caeb94cf2d4cc1841cc587bf69766f727964656c74612e626179736f6c61722e636c69636b",
       "name": "ProxyMTProto",
