@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-11T21:31:33.794Z",
+  "updated": "2026-12-11T22:30:33.166Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://05488656-d4bf-4634-8b2e-e4ff5a56c7e2@82.118.22.161:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.cloudflare.com&fp=safari&flow=xtls-rprx-vision&sid=fa3ea655619a3e78&pbk=xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E&encryption=none#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-11T22:30:31.526Z"
+    },
     {
       "url": "vless://9c4e1a7b-3f2d-4b8e-9a1c-6d5e4f3a2b10@xray-vless.apps.opsily.com:443?encryption=none&host=xray-vless.apps.opsily.com&path=%2Fvless&security=tls&sni=xray-vless.apps.opsily.com&type=ws#%F0%9F%A7%8A62@oneclickvpnkrys",
       "name": "oneclickvpnkeys",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "trojan://MiTiVPN@199.232.78.160:443?security=tls&alpn=http%2F1.1&host=mitivpn---us--s---mitivpn-1.global.ssl.fastly.net&fp=firefox&type=ws&sni=ssl.fastly.com#",
-      "name": "V2ray_official",
-      "source": "V2ray_official",
-      "date": "2026-12-06T11:17:25.903Z"
-    },
-    {
-      "url": "trojan://MiTiVPN@151.101.56.9:443?security=tls&alpn=http%2F1.1&host=mitivpn---gb--s---mitivpn-1.global.ssl.fastly.net&fp=chrome&type=ws&sni=ssl.fastly.com#",
       "name": "V2ray_official",
       "source": "V2ray_official",
       "date": "2026-12-06T11:17:25.903Z"
