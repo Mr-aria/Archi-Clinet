@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-10T21:45:32.349Z",
+  "updated": "2026-12-11T00:30:32.396Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://69c4d58e-b232-4668-97d7-b43d96b739fb@77.83.198.35:443?security=reality&type=tcp&packetEncoding=xudp&sni=6a64d6t.pl5.hopnode.icu&fp=firefox&flow=xtls-rprx-vision&sid=ade1cf236f098397&pbk=zb7e7wBLOKv3Ow-N1KB15TKVTB886ZPsigbK-25h0TA&encryption=none#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-11T00:30:31.088Z"
+    },
     {
       "url": "trojan://A4sQa31D5CAaCPUwgRl81w@90.98.22.163:443?mode=auto&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=%2F&security=tls&insecure=0&host=109hzdgypyx2.global.ssl.fastly.net&type=xhttp&allowInsecure=0&sni=cdn.akamai.steamstatic.com#Telegram%20%40mtmvpn%20",
       "name": "proxy_mtm",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "ss://YWVzLTEyOC1nY206MWNiYjNlMzQ3ZWU4NmUxOTgwYTdjNzMxZTlkZDAwYTA@64.74.161.148:17201#%40Shh_Proxy-New%E2%81%B8",
-      "name": "shh_proxy",
-      "source": "shh_proxy",
-      "date": "2026-12-06T11:03:58.055Z"
-    },
-    {
-      "url": "vless://d0f0a880-0df1-48c9-bdf1-5669fb9483ce@213.178.141.33:443?security=reality&encryption=none&pbk=SB1uC0OEveYjSiS_Nuw9Ld-uVVXWqi794OGnldthY3I&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=germa12.ggisopi.su#%40Shh_Proxy-New%E2%81%B9",
       "name": "shh_proxy",
       "source": "shh_proxy",
       "date": "2026-12-06T11:03:58.055Z"
