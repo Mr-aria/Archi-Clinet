@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-11T16:45:34.156Z",
+  "updated": "2026-12-11T17:00:34.527Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://301d514e-4aa0-47b0-ba44-a0cb891cd52f@2.59.183.167:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.samsung.com&fp=chrome&sid=a1b2c3d4&pbk=OZVjfQBboTDTBw0baMFqzVPsVUI4FNQmspTEb0b0zW4#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-11T17:00:32.355Z"
+    },
     {
       "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@3.8.104.183:22222?encryption=none&security=none&type=tcp#(S102",
       "name": "PrivateVPNs",
@@ -29995,12 +30001,6 @@
       "name": "V2ray_official",
       "source": "V2ray_official",
       "date": "2026-12-06T11:17:25.903Z"
-    },
-    {
-      "url": "vless://f466f9a3-d16f-5897-4945-341db8aab296@api.turbocenter.shop:443?encryption=none&security=tls&type=ws&host=api.turbocenter.shop&path=/i/1750xxpj0bxndTahoGxATbC2/ws/f466f9a3-d16f-5897-4945-341db8aab296&sni=api.turbocenter.shop&fp=chrome&alpn=http/1.1#Lunel…",
-      "name": "imArasTey",
-      "source": "imArasTey",
-      "date": "2026-12-06T11:17:08.774Z"
     }
   ]
 }
