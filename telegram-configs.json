@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-11T14:01:44.924Z",
+  "updated": "2026-12-11T16:00:40.044Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://MiMiTDL@91.107.253.205:5613?mode=stream-one&path=%2Findex.php&security=reality&encryption=mlkem768x25519plus.native.0rtt.fQoLvwWOEgiP43aOgc1dbxmyWBuL7VYvGpe0a7PB-wk&extra=%7B%22mode%22%3A%22stream-one%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&pbk=ItjKKFEOVQpUVywdXs676tf0A7lHRr4TZrxOLDJZtWU&fp=safari&spx=%2Ff6ac618b193bbee&type=xhttp&flow=xtls-rprx-vision&sni=api.steampowered.com&sid=877d6952e4b8#%40V2ray_Alpha%F0%9F%94%AE%205",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2026-12-11T16:00:37.880Z"
+    },
+    {
+      "url": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@34.249.66.115:443#%40V2ray_Alpha%F0%9F%94%AE%204",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2026-12-11T16:00:37.880Z"
+    },
     {
       "url": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpUMTk5TUNub2daQktpMFFKZGNTZ1Vub0wzVTl3bDd0MQ@45.92.219.110:2089#@ICV2RAY",
       "name": "icv2ray",
@@ -29989,18 +30001,6 @@
       "name": "imArasTey",
       "source": "imArasTey",
       "date": "2026-12-06T11:17:08.774Z"
-    },
-    {
-      "url": "vless://64ce5faf-427b-4dd1-926c-6b7ced6b8c38@199.232.78.160:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&security=tls&encryption=none&insecure=0&host=copy_az_channel_NUFiLTER_10i.global.ssl.fastly.net.&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#%40Shh_Proxy-New%E2%81%B5",
-      "name": "shh_proxy",
-      "source": "shh_proxy",
-      "date": "2026-12-06T11:03:58.056Z"
-    },
-    {
-      "url": "vless://8a9c586c-4b2c-49e5-9e78-97408bf58500@85.193.85.231:443?security=reality&encryption=none&pbk=ZJlfiMh4ebjrTl2_kwAk_zXMAaCiwNS7yMd5XzlUgmI&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=yoy-api.bachidze.com#%40Shh_Proxy-New%E2%81%B7",
-      "name": "shh_proxy",
-      "source": "shh_proxy",
-      "date": "2026-12-06T11:03:58.056Z"
     }
   ]
 }
