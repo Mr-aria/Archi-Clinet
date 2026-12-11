@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-11T07:00:37.274Z",
-  "count": 3251,
+  "updated": "2026-12-11T07:16:38.071Z",
+  "count": 3253,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=85.133.219.25&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-11T07:16:32.776Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=85.133.219.35&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-11T07:16:32.776Z"
+    },
     {
       "url": "https://t.me/proxy?server=78.18.1.97&port=8443&secret=dd1603010200010001fc030386e24c3add",
       "name": "MTP_roto",
