@@ -1,7 +1,37 @@
 {
-  "updated": "2026-12-11T18:00:31.359Z",
+  "updated": "2026-12-11T18:01:35.595Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://20ca5934-3105-4861-a978-bce91b0561c8@185.147.159.84:443?security=reality&encryption=none&pbk=AAlIIQrhzU8TznI-o3ShM0SM6bXXAv4iFsxUdiXQH3I&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.microsoft.com&sid=cac78cc52714d871#@ICV2RAY",
+      "name": "icv2ray",
+      "source": "icv2ray",
+      "date": "2026-12-11T18:01:33.952Z"
+    },
+    {
+      "url": "vless://4c922a45-0f84-449e-8bc9-99d9e2b7cf06@196.240.4.22:443?path=%2F&security=tls&alpn=h2&encryption=none&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=4c922a45.ferrin.uk#@ICV2RAY",
+      "name": "icv2ray",
+      "source": "icv2ray",
+      "date": "2026-12-11T18:01:33.952Z"
+    },
+    {
+      "url": "vless://e0b41183-510d-48a2-adc6-80287f612bfa@hello.xorpel.ir:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&alpn=h2&fp=firefox&type=xhttp&sni=steamstatic.com&mode=auto&path=%2Fassets&security=tls&encryption=none&extra=%7B%22mode%22%3A%22auto%22%7D&insecure=0&host=oak-fair-early-63727.global.ssl.fastly.net&allowInsecure=0#%F0%9F%87%BA%F0%9F%87%B8242264%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNETvless://30371d35-af2a-4ed4-a7c7-d45a03a37a4d@72.57.78.170:443?mode=auto&path=%2F_next%2Fstatic%2Fchunks%2Ffca6e13b84a56e74-47a74c7d.js&security=reality&encryption=none&pbk=AzPKg6bNSyxN9wWNYPbYKtxbh6z4OxyryhNoa_U-u2Y&fp=firefox&spx=%2F&type=xhttp&sni=www.samsung.com&sid=fced7dc1d1f38b1e#@ICV2RAY",
+      "name": "icv2ray",
+      "source": "icv2ray",
+      "date": "2026-12-11T18:01:33.952Z"
+    },
+    {
+      "url": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@3.8.116.72:443#@ICV2RAY",
+      "name": "icv2ray",
+      "source": "icv2ray",
+      "date": "2026-12-11T18:01:33.952Z"
+    },
+    {
+      "url": "vless://f832bacd-0d34-44c3-b242-f732bf4f512f@j9g4sz8h48d4.dop999.com:8443?security=&encryption=mlkem768x25519plus.native.0rtt.Fp4nSqL3Uctooqk5Wi8Y5IgzPC7tjJPld0zeMq3jmDA&host=icloud.com&headerType=http&type=tcp&flow=xtls-rprx-vision#@ICV2RAY",
+      "name": "icv2ray",
+      "source": "icv2ray",
+      "date": "2026-12-11T18:01:33.952Z"
+    },
     {
       "url": "vless://3c100886-f0c3-49da-9b0d-626201511d35@sos.zompen.ir:2087?mode=auto&pcs=3e0818a513cbaca9222e4caab62116db19a88139c57fdb34d8d4e9559378efd4&path=%2FBetForward%2F%3F%40MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI%3Fed%3D2048&security=tls&encryption=none&extra=%7B%22mode%22%3A%22auto%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&insecure=0&host=sos.zompen.ir&fp=chrome&type=xhttp&allowInsecure=0&sni=sos.zompen.ir#Tel%40MARAMBASHI%20%F0%9F%87%B3%F0%9F%87%B1",
       "name": "MARAMBASHI",
@@ -29968,36 +29998,6 @@
     },
     {
       "url": "vless://5ff69dde-8a9e-453f-8b01-b8717a438019@146.75.56.143:443?mode=packet-up&path=%2F%3Fed%3D2096&security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&extra=%7B%22scMaxEachPostBytes%22%3A%221000000%22%2C%22scMinPostsIntervalMs%22%3A%2215%22%7D&host=alknsasa.global.ssl.fastly.net&fp=edge&type=xhttp&sni=global.fastly.com#",
-      "name": "V2ray_official",
-      "source": "V2ray_official",
-      "date": "2026-12-06T11:17:25.903Z"
-    },
-    {
-      "url": "vless://8453bdb7-dd58-419d-b002-9456dd2e73d7@199.232.78.159:443?path=%3Fed%23telegram--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI&security=tls&encryption=none&host=pan2e.global.ssl.fastly.net&type=ws&sni=ssl.fastly.com#",
-      "name": "V2ray_official",
-      "source": "V2ray_official",
-      "date": "2026-12-06T11:17:25.903Z"
-    },
-    {
-      "url": "vless://8453bdb7-dd58-419d-b002-9456dd2e73d7@199.232.78.159:443?path=%2F&security=tls&encryption=none&host=pan2e.global.ssl.fastly.net&type=ws&sni=ssl.fastly.com#",
-      "name": "V2ray_official",
-      "source": "V2ray_official",
-      "date": "2026-12-06T11:17:25.903Z"
-    },
-    {
-      "url": "ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206WG0zdjVCdUlpRkZYRTZ2amFjZjUydz09OkxuWFpqMjVwWlZ2c1JGMGtpSVhEN1E9PQ@direct.asan-ps.ir:9443#",
-      "name": "V2ray_official",
-      "source": "V2ray_official",
-      "date": "2026-12-06T11:17:25.903Z"
-    },
-    {
-      "url": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpDTkwzbXhkZlpLaVBLaXpM@20.223.236.165:443#",
-      "name": "V2ray_official",
-      "source": "V2ray_official",
-      "date": "2026-12-06T11:17:25.903Z"
-    },
-    {
-      "url": "vless://a2bbb4ba-6d21-4ae0-9682-dacfbea98ae9@217.19.122.214:8448?security=reality&encryption=none&pbk=jOBo4R259-p0H2EcHMPO_R1uPZ8hyM_Yj1K5Nejch2U&headerType=none&fp=qq&type=tcp&flow=xtls-rprx-vision&sni=cdp.x5.ru&sid=d681ac08#",
       "name": "V2ray_official",
       "source": "V2ray_official",
       "date": "2026-12-06T11:17:25.903Z"
