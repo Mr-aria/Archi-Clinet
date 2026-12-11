@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-11T09:00:32.814Z",
+  "updated": "2026-12-11T09:15:32.014Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@3.11.199.98:22222?encryption=none&security=none&type=tcp#(S102",
+      "name": "PrivateVPNs",
+      "source": "PrivateVPNs",
+      "date": "2026-12-11T09:15:30.753Z"
+    },
     {
       "url": "vless://fbe22815-0718-4eae-816f-e91c67d15b54@191.217.215.186:2053?security=tls&encryption=none&insecure=0&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=firefox&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=191.217.215.186#Tel%40MARAMBASHI%20%F0%9F%87%A9%F0%9F%87%AA",
       "name": "MARAMBASHI",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://b2593749-691c-428c-9481-14979cba3446@31.43.179.20:443?path=%2Fproxyip%3Dus.xiabibi.cf&security=tls&encryption=none&insecure=0&type=ws&allowInsecure=0&sni=xi.tbv.ccwu.cc#%40Shh_Proxy-New%C2%B3",
-      "name": "shh_proxy",
-      "source": "shh_proxy",
-      "date": "2026-12-06T11:03:58.055Z"
-    },
-    {
-      "url": "vless://b2593749-691c-428c-9481-14979cba3446@195.26.229.156:443?path=%2Fproxyip%3Dus.xiabibi.cf&security=tls&encryption=none&insecure=0&host=xi.tbv.ccwu.cc&type=ws&allowInsecure=0&sni=xi.tbv.ccwu.cc#%40Shh_Proxy-New%E2%81%B4",
       "name": "shh_proxy",
       "source": "shh_proxy",
       "date": "2026-12-06T11:03:58.055Z"
