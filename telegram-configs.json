@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-11T06:30:32.631Z",
+  "updated": "2026-12-11T06:45:31.607Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@18.135.60.183:22222?encryption=none&security=none&type=tcp#(S101",
+      "name": "PrivateVPNs",
+      "source": "PrivateVPNs",
+      "date": "2026-12-11T06:45:30.516Z"
+    },
     {
       "url": "vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGU4XHVkODNjXHVkZGU2IEpvaW4rVGVsZWdyYW06QEZhcmFoX1ZQTiBcdWQ4M2NcdWRkZThcdWQ4M2NcdWRkZTYiLCJhZGQiOiIyMy4xNjIuMjAwLjE5OCIsInBvcnQiOjE4MDAwLCJpZCI6ImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsImFpZCI6MCwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiIiLCJ0bHMiOiIiLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlfQ==",
       "name": "Farah_VPN",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://19ed2624-609a-4090-975a-1c4c416ee323@65.109.208.235:443?security=reality&encryption=none&pbk=f09CLVED0WnerTVrfS_nZ7UUuTHtT_TIiDeJ0z9WCHY&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.upwork.com&sid=a96e5dd96c4b902d#%40Shh_Proxy-New%C2%B3",
-      "name": "shh_proxy",
-      "source": "shh_proxy",
-      "date": "2026-12-06T11:03:58.055Z"
-    },
-    {
-      "url": "vless://523e85fa-82b2-4ca5-9ff5-a734a4510197@104.21.6.101:443?mode=packet-up&path=%2Fapi%2Fv1%2Fadc65c532dbea235495e0b849bb73b7e%2F&security=tls&encryption=none&insecure=0&host=assets-fi1.mirolit.ru&fp=safari&type=xhttp&allowInsecure=0&sni=assets-fi1.mirolit.ru#%40Shh_Proxy-New%E2%81%B5",
       "name": "shh_proxy",
       "source": "shh_proxy",
       "date": "2026-12-06T11:03:58.055Z"
