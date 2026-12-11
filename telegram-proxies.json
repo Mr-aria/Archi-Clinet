@@ -1,7 +1,31 @@
 {
-  "updated": "2026-12-11T14:15:32.178Z",
-  "count": 3282,
+  "updated": "2026-12-11T14:45:31.997Z",
+  "count": 3286,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=62.60.184.60&port=2083&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+      "name": "iRoProxy",
+      "source": "iRoProxy",
+      "date": "2026-12-11T14:45:29.572Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=62.60.184.65&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+      "name": "iRoProxy",
+      "source": "iRoProxy",
+      "date": "2026-12-11T14:45:29.572Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=62.60.184.70&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+      "name": "iRoProxy",
+      "source": "iRoProxy",
+      "date": "2026-12-11T14:45:29.572Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=62.60.184.200&port=2096&secret=79e344818749bd7ac519130220c25d09",
+      "name": "iRoProxy",
+      "source": "iRoProxy",
+      "date": "2026-12-11T14:45:29.572Z"
+    },
     {
       "url": "https://t.me/proxy?server=blog.net.rotinwest.com&port=44300&secret=10400103324995b07c030386e886e7f1",
       "name": "MyPoroxy",
