@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-11T21:15:35.044Z",
+  "updated": "2026-12-11T21:30:32.520Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://3950b45e-740d-4dca-ac95-505ec8534592@45.90.59.15:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.cloudflare.com&fp=firefox&flow=xtls-rprx-vision&sid=19253fae84102271&pbk=P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-11T21:30:31.194Z"
+    },
     {
       "url": "vless://b8eeb3e8-0049-5247-e2d1-cc1f3bb81928@45.145.40.35:443?security=reality&encryption=none&pbk=7cpxvlf8aR8zwd5mTky86J0oR135SJZ6u6FV59S_SSU&headerType=&fp=firefox&type=tcp&sni=deepl.com&sid=0b13a6123f41#MTMVPN-200",
       "name": "proxy_mtm",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "trojan://mitivpn@199.232.78.160:443?path=%40mehrosaboran&security=tls&alpn=http%2F1.1&host=mitivpn---us--s---mitivpn-11.global.ssl.fastly.net&fp=firefox&type=ws&sni=ssl.fastly.com#",
-      "name": "V2ray_official",
-      "source": "V2ray_official",
-      "date": "2026-12-06T11:17:25.903Z"
-    },
-    {
-      "url": "trojan://mitivpn@199.232.78.101:443?path=%40mehrosabiran&security=tls&alpn=http%2F1.1&host=mitivpn---de--s---mitivpn-11.global.ssl.fastly.net&fp=chrome&type=ws&sni=ssl.fastly.com#",
       "name": "V2ray_official",
       "source": "V2ray_official",
       "date": "2026-12-06T11:17:25.903Z"
