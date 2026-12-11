@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-11T13:30:39.684Z",
-  "count": 3280,
+  "updated": "2026-12-11T13:46:36.475Z",
+  "count": 3281,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=lastochka.cloud&port=443&secret=eedc90f69e2749ebd0d019a5c8e6dfec2b686f66662e7275",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-11T13:46:32.508Z"
+    },
     {
       "url": "https://t.me/proxy?server=167.233.112.125&port=8880&secret=TcdgNgKloiUytfrFmgMCIMJdjjRueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
       "name": "v2ryNG01",
