@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-12T12:46:34.039Z",
-  "count": 3323,
+  "updated": "2026-12-12T13:30:37.119Z",
+  "count": 3324,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=31.56.235.223&port=8443&secret=ee31ef08e41a84a6cfcb97f8e0e4a0b3bc7777772e636c6f7564666c6172652e636f6d",
+      "name": "v2ryNG01",
+      "source": "v2ryNG01",
+      "date": "2026-12-12T13:30:29.895Z"
+    },
     {
       "url": "https://t.me/proxy?server=baybEacon.kelpmoor.xyz&port=8443&secret=ee4b23f8b79c6cf5f0edd3030c5e9acca262726f777365722e79616e6465782e7275",
       "name": "ProxyMTProto",
