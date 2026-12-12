@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-12T19:31:38.421Z",
+  "updated": "2026-12-12T19:46:37.920Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.215:8080#%F0%9F%87%B3%F0%9F%87%B1%40FreakConfig",
+      "name": "freakconfig",
+      "source": "freakconfig",
+      "date": "2026-12-12T19:46:32.588Z"
+    },
     {
       "url": "vless://103699bb-a974-4f7e-acf3-2ab6203613d6@vle-ams6coff.airfolder.me:443?mode=packet-up&path=%2Fapi%2Fv1%2Fsync&security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&extra=%7B%22mode%22%3A%22packet-up%22%2C%22path%22%3A%22%2Fapi%2Fv1%2Fsync%22%2C%22xPaddingKey%22%3A%22_dc%22%2C%22uplinkDataKey%22%3A%22X-Data%22%2C%22xPaddingHeader%22%3A%22X-Cache%22%2C%22xPaddingMethod%22%3A%22tokenish%22%2C%22uplinkHTTPMethod%22%3A%22GET%22%2C%22xPaddingObfsMode%22%3Atrue%2C%22xPaddingPlacement%22%3A%22queryInHeader%22%2C%22scMaxEachPostBytes%22%3A%229000-12000%22%2C%22uplinkDataPlacement%22%3A%22header%22%2C%22scMaxConcurrentPosts%22%3A1%2C%22scMinPostsIntervalMs%22%3A10%7D&insecure=0&host=vle-ams6coff.airfolder.me&fp=firefox&type=xhttp&allowInsecure=0&sni=vle-ams6coff.airfolder.me#@ICV2RAY",
       "name": "icv2ray",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://05c8eabe-96af-4db2-bb2f-a24fa84344ba@app-ms-33.ecom-ai-search.com:443?security=reality&encryption=none&pbk=NHvzfpD0Jhc8h1TtYmdTRdd-zoMt6TwOfC5kgORzRFQ&headerType=none&fp=randomized&type=tcp&flow=xtls-rprx-vision&sni=assets-ms-33.ecom-ai-search.com&sid=2f67100d7034a510#",
-      "name": "V2ray_official",
-      "source": "V2ray_official",
-      "date": "2026-12-06T11:17:25.905Z"
-    },
-    {
-      "url": "vless://45a38b83-e4f8-4ee5-8915-6009b807f96f@[2a13:7c00:3:14:f816:3eff:febb:19b3",
       "name": "V2ray_official",
       "source": "V2ray_official",
       "date": "2026-12-06T11:17:25.905Z"
