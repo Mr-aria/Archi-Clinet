@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-12T17:46:38.058Z",
-  "count": 3334,
+  "updated": "2026-12-12T18:45:33.089Z",
+  "count": 3335,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=fofo.rafkado-co.cyou.&port=443&secret=AAAAAAAAAAAAAAAAAAAAAA==",
+      "name": "MyPoroxy",
+      "source": "MyPoroxy",
+      "date": "2026-12-12T18:45:30.564Z"
+    },
     {
       "url": "https://t.me/proxy?server=ykima.davay.click&port=443&secret=ee06dfdbdf271bab18c6b606484c237384796b696d612e64617661792e636c69636b",
       "name": "ProxyMTProto",
