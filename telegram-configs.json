@@ -1,7 +1,43 @@
 {
-  "updated": "2026-12-12T14:30:31.053Z",
+  "updated": "2026-12-12T14:31:36.935Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.184.104:19999#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A8%F0%9F%87%ADss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.184.104:19999#@ICV2RAY",
+      "name": "icv2ray",
+      "source": "icv2ray",
+      "date": "2026-12-12T14:31:35.217Z"
+    },
+    {
+      "url": "vless://63c5f8b3-3d3d-46a9-ae1f-58635cdaf891@185.121.179.122:443?security=reality&encryption=none&pbk=wpZDT_592emHu309qN-7-qceofbMJzoAdIx9m9RFJGg&host=%2F%3FTELEGRAM---ICV2RAY---ICV2RAY---ICV2RAY---ICV2RAY&headerType=none&fp=safari&type=tcp&flow=xtls-rprx-vision&sni=de.stream-node6.com&sid=98753667b2406829#@ICV2RAY",
+      "name": "icv2ray",
+      "source": "icv2ray",
+      "date": "2026-12-12T14:31:35.217Z"
+    },
+    {
+      "url": "vless://63c5f8b3-3d3d-46a9-ae1f-58635cdaf891@185.121.179.122:443?security=reality&encryption=none&pbk=wpZDT_592emHu309qN-7-qceofbMJzoAdIx9m9RFJGg&host=%2F%3FTELEGRAM---ICV2RAY---ICV2RAY---ICV2RAY---ICV2RAY&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=de.stream-node6.com&sid=98753667b2406829#@ICV2RAY",
+      "name": "icv2ray",
+      "source": "icv2ray",
+      "date": "2026-12-12T14:31:35.217Z"
+    },
+    {
+      "url": "vless://63c5f8b3-3d3d-46a9-ae1f-58635cdaf891@185.121.179.122:443?security=reality&encryption=none&pbk=wpZDT_592emHu309qN-7-qceofbMJzoAdIx9m9RFJGg&headerType=none&fp=safari&type=tcp&flow=xtls-rprx-vision&sni=de.stream-node6.com&sid=98753667b2406829#@ICV2RAY",
+      "name": "icv2ray",
+      "source": "icv2ray",
+      "date": "2026-12-12T14:31:35.217Z"
+    },
+    {
+      "url": "vless://743064d5-f1d6-4c04-bc2d-280eb047a750@144.31.171.20:443?mode=gun&security=tls&encryption=none&insecure=0&fp=chrome&type=grpc&allowInsecure=0&sni=pl2.omgcloud.ru#@ICV2RAY",
+      "name": "icv2ray",
+      "source": "icv2ray",
+      "date": "2026-12-12T14:31:35.217Z"
+    },
+    {
+      "url": "vless://63c5f8b3-3d3d-46a9-ae1f-58635cdaf891@185.121.179.122:443?security=reality&encryption=none&pbk=wpZDT_592emHu309qN-7-qceofbMJzoAdIx9m9RFJGg&host=%40MigMigVPNSHOPheaderType%3Dnone&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=de.stream-node6.com&sid=98753667b2406829#@ICV2RAY",
+      "name": "icv2ray",
+      "source": "icv2ray",
+      "date": "2026-12-12T14:31:35.217Z"
+    },
     {
       "url": "vmess://eyJhZGQiOiIxNTUuMTAzLjcwLjE5NSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI4MjY0OGI1Yi1iMDFmLTRiZWUtYjlkZC0yNjAxNDRmZTZiZTQiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjI2Nzc5IiwicHMiOiJAVjJyYXlfQWxwaGHwn6WqIDEiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9",
       "name": "V2ray_Alpha",
@@ -29962,42 +29998,6 @@
     },
     {
       "url": "vless://e937b92c-701f-420e-a621-3eb3b75de467@45.13.186.234:443?security=reality&encryption=none&pbk=cS56IG5_BBEWAaHtdgWR60KNp3JQI_ngA90zpL-ayGs&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=xazs.puffixhosting.com&sid=8a13fef0be67eb1e#",
-      "name": "V2ray_official",
-      "source": "V2ray_official",
-      "date": "2026-12-06T11:17:25.904Z"
-    },
-    {
-      "url": "vless://b6eeba72-2ce3-4576-b8c1-0ebae225c1d5@iran.panelsaz.com:2053?path=%2Ffree&security=&encryption=mlkem768x25519plus.native.0rtt.kXgCEIxbi8wPibhG8C1otYqF4Ef_PWkdKsYgDhU6Wyw&host=iran.panelsaz.com&type=ws#",
-      "name": "V2ray_official",
-      "source": "V2ray_official",
-      "date": "2026-12-06T11:17:25.904Z"
-    },
-    {
-      "url": "vless://e937b92c-701f-420e-a621-3eb3b75de467@185.102.115.7:443?security=reality&encryption=none&pbk=oiM4ujM8pxMF3X8kQhD8ioV8lcTAj7c31rIP9e6bOgA&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=baget.puffixhosting.com&sid=94d16ee71404c7a3#",
-      "name": "V2ray_official",
-      "source": "V2ray_official",
-      "date": "2026-12-06T11:17:25.904Z"
-    },
-    {
-      "url": "vless://ff766b85-d50f-47b7-9b63-6ca4ea128f3f@mail.loyalsmile.net:2052?path=%2Fwp-content4&security=&encryption=none&type=ws#",
-      "name": "V2ray_official",
-      "source": "V2ray_official",
-      "date": "2026-12-06T11:17:25.904Z"
-    },
-    {
-      "url": "vless://54abd374-612d-4bee-b469-f28ec3ba5632@88.198.108.26:29870?mode=auto&path=%2F&security=reality&encryption=none&pbk=6ylQnvHKj9JnxJc0u2RdzI2HekMGnBopPlQUXISbG3k&host=play.google.com&fp=chrome&spx=%2F&type=xhttp&sni=play.google.com&sid=7236f35848395394#",
-      "name": "V2ray_official",
-      "source": "V2ray_official",
-      "date": "2026-12-06T11:17:25.904Z"
-    },
-    {
-      "url": "vless://ece4f1a6-4d09-4678-82e4-b14ecb1645ed@iehrbdqwe.wingerdt.org:52233?mode=auto&path=%2F&security=reality&encryption=none&pbk=zsQSeUcOoUUn85pzjv9axmKqX9VPViFP3YC-IeXuZTE&fp=chrome&type=xhttp&sni=www.aparat.com&sid=7149e419ab422762#",
-      "name": "V2ray_official",
-      "source": "V2ray_official",
-      "date": "2026-12-06T11:17:25.904Z"
-    },
-    {
-      "url": "vless://ece4f1a6-4d09-4678-82e4-b14ecb1645ed@sieh.varqino.ir:43311?mode=auto&path=%2F&security=reality&encryption=none&pbk=zsQSeUcOoUUn85pzjv9axmKqX9VPViFP3YC-IeXuZTE&fp=chrome&type=xhttp&sni=www.aparat.com&sid=7149e419ab422762#",
       "name": "V2ray_official",
       "source": "V2ray_official",
       "date": "2026-12-06T11:17:25.904Z"
