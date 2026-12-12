@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-12T03:00:34.480Z",
-  "count": 3306,
+  "updated": "2026-12-12T06:45:37.227Z",
+  "count": 3307,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=google.com.net.rotinwest.com&port=44300&secret=10400103324995b07c030386e886e7f1",
+      "name": "MyPoroxy",
+      "source": "MyPoroxy",
+      "date": "2026-12-12T06:45:32.599Z"
+    },
     {
       "url": "https://t.me/proxy?server=5.222.90.124&port=8880&secret=TcdgNgKloiUytfrFmgMCIMJdjjRueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
       "name": "v2ryNG01",
