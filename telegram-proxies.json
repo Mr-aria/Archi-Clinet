@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-12T16:45:36.555Z",
-  "count": 3330,
+  "updated": "2026-12-12T17:30:32.905Z",
+  "count": 3332,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=1.mci.abrdns.com&port=8443&secret=dd104462821249bd7ac519130220c25d09",
+      "name": "MTP_roto",
+      "source": "MTP_roto",
+      "date": "2026-12-12T17:30:29.756Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=157.90.163.0&port=8880&secret=TcdgNgKloiUytfrFmgMCIMJdjjRueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "name": "v2ryNG01",
+      "source": "v2ryNG01",
+      "date": "2026-12-12T17:30:29.546Z"
+    },
     {
       "url": "https://t.me/proxy?server=coco.mrdatac.ir.&port=443&secret=AAAAAAAAAAAAAAAAAAAAAA==",
       "name": "MyPoroxy",
