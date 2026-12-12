@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-12T20:00:32.496Z",
+  "updated": "2026-12-12T20:01:36.040Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://842932c4-0abc-49b0-8110-9a0f5340f6dd@ntl.vmagnum.win:8443?security=tls&alpn=h2&encryption=none&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=api.adhara.gripe#",
+      "name": "V2ray_official",
+      "source": "V2ray_official",
+      "date": "2026-12-12T20:01:33.045Z"
+    },
+    {
+      "url": "vless://4bc774b9-d313-4db1-badf-8c11fca077ac@hozix.ge.takrah.xyz:22?security=&encryption=mlkem768x25519plus.native.0rtt.9zPrclhhr5_5JCWC6uT0eeqxxfBqRnjKxVQ-XDtW1UE&host=hubspot.com%3Fed%23Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=http&type=tcp#",
+      "name": "V2ray_official",
+      "source": "V2ray_official",
+      "date": "2026-12-12T20:01:33.045Z"
+    },
+    {
+      "url": "vmess://eyJhZGQiOiIxMzQuMTk1LjE5Ni4yMTEiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6Ii8/VGVsZWdyYW0tLS1QTEFOQl9ORVQtLS1QTEFOQl9ORVQtLS1QTEFOQl9ORVQtLS1QTEFOQl9ORVQiLCJpZCI6ImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTgwMDAiLCJwcyI6IuKaoUBWMnJheV9vZmZpY2lhbCIsInNjeSI6ImF1dG8iLCJzbmkiOiJ2MnJheW5wbHVzLXYycmF5bnBsdXMtdjJyYXlucGx1cyIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIifQ==",
+      "name": "V2ray_official",
+      "source": "V2ray_official",
+      "date": "2026-12-12T20:01:33.045Z"
+    },
     {
       "url": "vless://b8eeb3e8-0049-5247-e2d1-cc1f3bb81928@45.145.40.35:443?security=reality&encryption=none&pbk=7cpxvlf8aR8zwd5mTky86J0oR135SJZ6u6FV59S_SSU&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=firefox&type=tcp&sni=deepl.com&sid=0b13a6123f41#Tel%40MARAMBASHI%20%F0%9F%87%A7%F0%9F%87%B7",
       "name": "MARAMBASHI",
@@ -29980,24 +29998,6 @@
     },
     {
       "url": "vmess://eyJhZGQiOiJnZXJhbGwtMi5wb3ZyYWsuaXIiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiYjFhYzZhMTMtNjRjOC00NmY2LThkMTgtNTA2ODA0NjFhZDc3IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiI1MDQwNyIsInBzIjoi4pqhQFYycmF5X29mZmljaWFsIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIifQ==",
-      "name": "V2ray_official",
-      "source": "V2ray_official",
-      "date": "2026-12-06T11:17:25.905Z"
-    },
-    {
-      "url": "vmess://eyJhZGQiOiJmaW4tMi5wb3ZyYWsuaXIiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiYjFhYzZhMTMtNjRjOC00NmY2LThkMTgtNTA2ODA0NjFhZDc3IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiI1NjI2OCIsInBzIjoi4pqhQFYycmF5X29mZmljaWFsIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIifQ==",
-      "name": "V2ray_official",
-      "source": "V2ray_official",
-      "date": "2026-12-06T11:17:25.905Z"
-    },
-    {
-      "url": "vmess://eyJhZGQiOiJlY29ub21pYy5pcC1zdGF0aWMuY29tIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjhlYWRkNDNkLTM4OGMtNDQzNi1hOWQ3LWM2YTFjNWZkOWRkYiIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiNTAzMiIsInBzIjoi4pqhQFYycmF5X29mZmljaWFsIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIifQ==",
-      "name": "V2ray_official",
-      "source": "V2ray_official",
-      "date": "2026-12-06T11:17:25.905Z"
-    },
-    {
-      "url": "vmess://eyJhZGQiOiJlY29ub21pYy5pcC1zdGF0aWMuY29tIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjhlYWRkNDNkLTM4OGMtNDQzNi1hOWQ3LWM2YTFjNWZkOWRkYiIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiNTAzNSIsInBzIjoi4pqhQFYycmF5X29mZmljaWFsIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIifQ==",
       "name": "V2ray_official",
       "source": "V2ray_official",
       "date": "2026-12-06T11:17:25.905Z"
