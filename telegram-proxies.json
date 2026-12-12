@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-11T20:46:38.078Z",
-  "count": 3305,
+  "updated": "2026-12-12T03:00:34.480Z",
+  "count": 3306,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=5.222.90.124&port=8880&secret=TcdgNgKloiUytfrFmgMCIMJdjjRueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "name": "v2ryNG01",
+      "source": "v2ryNG01",
+      "date": "2026-12-12T03:00:30.090Z"
+    },
     {
       "url": "https://t.me/proxy?server=moonbasil.sorrelbay.xyz&port=443&secret=eeabbf933a938f8daa01aa18c13178fef9706574726f766963682e7275",
       "name": "ProxyMTProto",
