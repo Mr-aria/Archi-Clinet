@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-12T07:45:33.844Z",
+  "updated": "2026-12-12T08:00:34.476Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpTV0JKMmVPQ3JMSmtBQUE=@136.176.66.193:443#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-12T08:00:32.525Z"
+    },
+    {
+      "url": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.187:8080#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-12T08:00:32.525Z"
+    },
     {
       "url": "vless://df194ac5-ecd9-4847-a6bf-6bf29a5fcf1f@zibanabz.jonsonvip.ir:8080?encryption=mlkem768x25519plus.native.0rtt._fFH4skXICMnTh4JT8Z-opz_fEPLVLD1w2NW3PN7tgQ&security=none&type=tcp&headerType=none#%DA%A9%D8%A7%D9%86%D9%81%DB%8C%DA%AF%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%20%40zibanabz",
       "name": "ZibaNabz",
@@ -29986,18 +29998,6 @@
     },
     {
       "url": "vless://0be0a2bf-aa20-4e52-aa5a-3d59d56b1582@31.76.249.99:2083?security=reality&encryption=none&pbk=52ubfjA6UOtgDpRoap_ERN7qIFl0VgucprglobhPjnw&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=genexus.underground.company&sid=f9e41dee3defd503#",
-      "name": "V2ray_official",
-      "source": "V2ray_official",
-      "date": "2026-12-06T11:17:25.904Z"
-    },
-    {
-      "url": "vless://0be0a2bf-aa20-4e52-aa5a-3d59d56b1582@31.56.18.68:2083?security=reality&encryption=none&pbk=scciA01bQ-ytPPwzcRAo9RKoy2CouZieWg77k6WTe2g&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=sege.underground.company&sid=8ba8e547c140ea3f#",
-      "name": "V2ray_official",
-      "source": "V2ray_official",
-      "date": "2026-12-06T11:17:25.904Z"
-    },
-    {
-      "url": "vless://6c21cf57-a9a9-4075-ad9f-631152bd911e@mint.sparkvio.cfd:443?security=reality&encryption=none&pbk=APNUbhzINRQPRCrd6JBE0EfUF9jsP2B34x_GqrBcWH8&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=mint.sparkvio.cfd&sid=c70198222fd20079#",
       "name": "V2ray_official",
       "source": "V2ray_official",
       "date": "2026-12-06T11:17:25.904Z"
