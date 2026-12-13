@@ -1,7 +1,67 @@
 {
-  "updated": "2026-12-13T11:31:37.796Z",
+  "updated": "2026-12-13T12:00:31.277Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://5cb7f8c7-e52d-474e-b6d6-441ef92eba17@tr.parsclad.ir:34562?mode=auto&security=reality&encryption=none&extra=%7B%22mode%22%3A%22auto%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&pbk=XA38yaPccZcxcXuBha_PolFKj9vdbWtQKchyZQB2YFM&fp=chrome&spx=%2F7672bd9b9c875da&type=xhttp&sni=api.semiconductor.samsung.com&sid=d997896d2867#%40Shh_Proxy-New%C2%B9",
+      "name": "shh_proxy",
+      "source": "shh_proxy",
+      "date": "2026-12-13T12:00:30.750Z"
+    },
+    {
+      "url": "vless://00d598f7-7273-4f8a-8ebb-c2715d3996c0@nx.shadowcrow.ir:2093?security=reality&encryption=mlkem768x25519plus.native.0rtt.7fHjOZK828oIhL1LsX53GPGiDVV6aWkDsyBFLil6QhA&pbk=MReUy6En4SVITy59vCH7hi5YpnEptMVSCZrheBzeyCY&host=nx.shadowcrow.ir&headerType=none&fp=chrome&type=tcp&sni=speed.cloudflare.com&sid=cfc194e774eea858#%40Shh_Proxy-New%C2%B2",
+      "name": "shh_proxy",
+      "source": "shh_proxy",
+      "date": "2026-12-13T12:00:30.750Z"
+    },
+    {
+      "url": "vless://b8eeb3e8-0049-5247-e2d1-cc1f3bb81928@leviko-de7022.shopingggg.ir:443?security=reality&encryption=none&pbk=7cpxvlf8aR8zwd5mTky86J0oR135SJZ6u6FV59S_SSU&headerType=none&fp=firefox&type=tcp&sni=deepl.com&sid=0b13a6123f41#%40Shh_Proxy-New%E2%81%B4",
+      "name": "shh_proxy",
+      "source": "shh_proxy",
+      "date": "2026-12-13T12:00:30.750Z"
+    },
+    {
+      "url": "vless://b8eeb3e8-0049-5247-e2d1-cc1f3bb81928@asau-nl.happy-cozy.com:443?security=reality&encryption=none&pbk=g3fuagsKfzDx9Y6DE5MOJgGBUKHgw-2dKt4H6l1adSM&fp=firefox&type=grpc&serviceName=api&sni=ufw.org&sid=692e043e7788#%40Shh_Proxy-New%E2%81%B6",
+      "name": "shh_proxy",
+      "source": "shh_proxy",
+      "date": "2026-12-13T12:00:30.750Z"
+    },
+    {
+      "url": "vmess://eyJhZGQiOiJ3d3cuZ3B0Y2xvdWRhaS5jb20iLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiZTcwYTViNzAtZjYzYy00NDUwLWFmOGItOTQ5OTBjZGY4MGMwIiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiL3RydXRoIiwicGNzIjoiIiwicG9ydCI6IjQ0MyIsInBzIjoiQFNoaF9Qcm94eS1OZXfigbciLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9",
+      "name": "shh_proxy",
+      "source": "shh_proxy",
+      "date": "2026-12-13T12:00:30.750Z"
+    },
+    {
+      "url": "vless://ae63fc82-33cf-4e57-abf1-431067ee54ff@179.254.166.8:443?security=tls&encryption=none&insecure=0&fp=chrome&type=grpc&serviceName=%2Fgrpc.reflection.v1alpha.ServerReflection%2FServerReflectionInfo%2F&allowInsecure=0&sni=rankbackoff.cleanfoodshop.org#%40Shh_Proxy-New%E2%81%B8",
+      "name": "shh_proxy",
+      "source": "shh_proxy",
+      "date": "2026-12-13T12:00:30.750Z"
+    },
+    {
+      "url": "vless://4777d90d-265b-4927-a0d1-63f36ed1421c@94.241.172.107:443?mode=packet-up&pcs=67fa1e374feaeb232157317d6ace682475cb1a826e0cf8657151a254681aed62&path=%2Fassets%2Fnl02%2F&security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=94.241.172.107#%40Shh_Proxy-New%E2%81%B9",
+      "name": "shh_proxy",
+      "source": "shh_proxy",
+      "date": "2026-12-13T12:00:30.750Z"
+    },
+    {
+      "url": "vless://28491261-b8df-4cb1-91eb-9844a66a9811@201.58.189.223:9443?security=reality&encryption=none&pbk=V-cWjK_GZ0PTJ3wnUHgwey_dNWI6_QNXsC9CdmA0mVI&headerType=none&fp=edge&type=tcp&flow=xtls-rprx-vision&sni=po2.hys.braidx.tech&sid=408c85938839e89f#%40Shh_Proxy-New%C2%B9%E2%81%B0",
+      "name": "shh_proxy",
+      "source": "shh_proxy",
+      "date": "2026-12-13T12:00:30.750Z"
+    },
+    {
+      "url": "vless://a6730fb5-a88f-4e9d-992d-e11d19c370d9@48.102.143.203:2223?security=reality&encryption=none&pbk=nHfdUamQNwmHejyJvMyQvvqI2sBfkX_g4YfJfIOxGCU&type=grpc&sni=www.oxaeprivett.online&sid=a1b2c3d4e5f603#%40Shh_Proxy-New%C2%B9%C2%B9",
+      "name": "shh_proxy",
+      "source": "shh_proxy",
+      "date": "2026-12-13T12:00:30.750Z"
+    },
+    {
+      "url": "vless://5cb7f8c7-e52d-474e-b6d6-441ef92eba17@tr.parsclad.ir:34562?mode=auto&security=reality&encryption=none&extra=%7B%22mode%22%3A%22auto%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&pbk=XA38yaPccZcx…",
+      "name": "shh_proxy",
+      "source": "shh_proxy",
+      "date": "2026-12-13T12:00:30.750Z"
+    },
     {
       "url": "vless://0aee6f21-b9cc-47e4-a447-c83d0976d57c@foriran.captain-na.com:49448?encryption=none&fp=&headerType=http&host=technolife.com&pbk=NfFW9fJiDRgE8y9wzlkW1YiSu8zc-cG6h04o6UBdUkY&security=reality&sid=896ca4&sni=www.cloudflare.com&type=tcp#%F0%9F%93%B631@oneclickvpnkeys",
       "name": "oneclickvpnkeys",
@@ -29938,66 +29998,6 @@
     },
     {
       "url": "vless://8e51228b-0985-4755-a0e0-8ecb7493bac6@95.135.125.11:48293?security=reality&encryption=none&pbk=KFTbe_Hkcy4x5DbQTRoUpSjux-NU1YVwFHHFjVKXyGg&headerType=none&fp=firefox&type=tcp&sni=yahoo.com&sid=23e882de408ef82a#",
-      "name": "V2ray_official",
-      "source": "V2ray_official",
-      "date": "2026-12-06T11:17:25.906Z"
-    },
-    {
-      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@51.24.209.55:22223?security=&encryption=none&headerType=&type=tcp#",
-      "name": "V2ray_official",
-      "source": "V2ray_official",
-      "date": "2026-12-06T11:17:25.906Z"
-    },
-    {
-      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@51.24.209.55:22224?security=&encryption=none&headerType=&type=tcp#",
-      "name": "V2ray_official",
-      "source": "V2ray_official",
-      "date": "2026-12-06T11:17:25.906Z"
-    },
-    {
-      "url": "vless://57beeeb0-03fc-4fc9-94da-7604488a7134@funagfrdfs.alixxplay.com:54528?security=reality&encryption=none&pbk=7GvJVbR6BRhtrc8-rcZvB8qTFUF1LPeM_MmoZ04mBxo&host=www.apple.com&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=54cca3c1c1c7#",
-      "name": "V2ray_official",
-      "source": "V2ray_official",
-      "date": "2026-12-06T11:17:25.906Z"
-    },
-    {
-      "url": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp4SlVpdjZRMW1CUHVSdjF5UTgtZHFGRXNzMEhvNEZ0RQ@irnamh.g44mozgh.ir:1001#",
-      "name": "V2ray_official",
-      "source": "V2ray_official",
-      "date": "2026-12-06T11:17:25.906Z"
-    },
-    {
-      "url": "vless://7c4e57be-ff6f-4ef7-ba17-f839351d9af9@p2tun0.greewebservices.ir:28820?security=reality&encryption=none&pbk=xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8&headerType=none&fp=ios&type=tcp&sni=play.google.com&sid=e3085d4fc679ba12#",
-      "name": "V2ray_official",
-      "source": "V2ray_official",
-      "date": "2026-12-06T11:17:25.906Z"
-    },
-    {
-      "url": "vless://57beeeb0-03fc-4fc9-94da-7604488a7134@funagfrdfs.alixxplay.com:30892?security=reality&encryption=none&pbk=YinI5MijeZpRatg6QNDvP0qXEif-6VHC6gV5yoji4i4&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=us1p1.xn--ghq880n3na965a.com&sid=3d31326f95#",
-      "name": "V2ray_official",
-      "source": "V2ray_official",
-      "date": "2026-12-06T11:17:25.906Z"
-    },
-    {
-      "url": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp1dktOdWRWLU44QVVDcnlrUGl5em5B@location15.cpanel-host16.ir:56137#",
-      "name": "V2ray_official",
-      "source": "V2ray_official",
-      "date": "2026-12-06T11:17:25.906Z"
-    },
-    {
-      "url": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpVUUZNSXJqZnVDZ0VsZnBs@20.164.41.194:443#",
-      "name": "V2ray_official",
-      "source": "V2ray_official",
-      "date": "2026-12-06T11:17:25.906Z"
-    },
-    {
-      "url": "vless://2b821829-5b53-4421-949c-9147b65d1d51@178.105.118.108:2083?security=reality&pqv=T6ltGFY68jaUEyzlZDmiV4EZDNdjX6lIHFIOTPD7hTej3DFd5JkxYWhu5PonfTu8bJ43fbqQcdqg8RV-gCABB-peerUngTSN_7XvOagfnGWmaqTR2Xh7VIWt0InLBvSgrbifwctIXTGlY8J8iRQePqqJ4rv6LRA458RP1GRmoysrpsg5IBGvUSLvJPcwZNyklyqn60vaE3cLtZ7DWE1a0c_aSt2yc8eNumH__Tpfu8Nbod9aL-xSJ3uZeOm_OxkHyGn2tL1ZfDJHHmKLoxKF43OFmgX-O2II_P1GZ1w8CkDX79bvsg53icvDg3ZpCX-hATgMHKys3t-rPJhlT76Pl1jpdcqpAQB0frCCrlq_93PZBHgyoi36qCLeySE0jPODw_rLmFjcXHvS8eI82eSkPIexgeemoWAD9W17VF9meeC0fdVb0LsNTB4o9Nwsgcfn5dZFCDXLqmdHyCGiRWldKTpCkHYcPF64loNZiHBeqgbtx-7w-uwcTD293j-sYYEsZjvtWkmiRZXje2q8MhVXoR8QP56Mwe6wzKZa1LdauqW8iCwnZfP0GeZ1Hv1zlIsQosvZ7e1sW45uqnQG8m3Gj3z0jDG7tomTBLnq8P9PO0HkBFWOouLIPKV4iXiCaQM7TpIhDgDN6kamrpuDS62XE0uNu8gV3ovLlw8RBwChht51H-KLLHvI6fgck02WOlf0U6boS_wuQO8vYv08edaD4_1cSk1DJQnx8EWC3KTGoZv9FWeE22r9kgtJALU6Ayfb_wRTmWGbP45Ghd48r1WKoVwpPcuRe7JQZIgAFSUoS4gK8IoWfpTEV-Eu7zG5a7_KFiLD9c-uwsdA46xvQTOiX2cGuKIM8VLgYcZw1kRTHLZ-r5Yup_7RPr_fLa_kaXEUpus-dy1SFLRnbk85NBusPqSp5xwiHt6KwelUE1P6MvQJnYry5mjNZrWSuVnirLUDHXFQAEGLb8Klbqp43c4IeStewnY6KtMs2J_Jn34QiJUKhigleuQc9lfu0mC1FynUpi0o2aNALxnXZSEznXTJTlOEYxe9sudaHWsAA4jx-peIyO4GeH-QrqB1A2OPnkXrCFUexOGx9fVUVYGiHGOcTrlC84gPC7r0QEXeReD1D7thX4aLo7ajhx_m-pIfcgYeaBzgf6yqDKEVNedSctNwN5Rj1_Fp_LFM13KrqvRPPEJpIjSI7altgvlOWEvBU1WbZKFX1IjR9WoCe00M6vFa0J1juOe0QrXkITNI8M5UfG6MJ0nfIDBjxeHRrKfEYvXCQN_odq1ykUAyYxU9mqNeJHLeCdnEzOxz2TQPHIlwXPH88dJPPB9SLzdJuHphcPYjzo2hldPdUCnIvvFFIg8QBpR117MTIPDQcw7ySZ1IXUVHc4ixVe9VKLQh3fCazs2M4Kn7cgbJuvCU6Gj-S8fHe6htwE6ITkwHqHbvIa4U7TBABL2LdX4NIYju69AyP-bEBc5yEV8alv_R6lYbv9vD4EXvJ61zBdHR4EXpjkrw6dd91Tcd4jdse--z--9txdhj3LSYTSvY7Kp_5eF1tcBs_tR9Tz5s7U_lA6N21RLr4MBaE6NTRz1akfgJB0tsDP6_Md-l68VO3fQuls5ycSBFLWU-w04fxcGSs2hcmMLM3W0MYEnMOJOs_FS5x1EwU8MBcbwBRBe6xVG3X5T78kap_XDIFZqHRbtxUeUWdm5jBFRhFw5cB9iRYZ8C3KKMl-K3TVh-5tqgXJJqdtgHTcq1USr6hdTB68fKjfzZ2EaSabaqhwGPsl2qCoGMymVSpyOqysVWA1BdQvIPMTtq75_fZaeRC4hWZ35omFEBdXuR_ryRihglaWw2USoGz-1YEboIBPsQPdCjuz5GoaARjLHpgHdg2TkhuA-Mr6up09M1GRMYGqGPDnBcHbamN3oKDEv6Dbsr59FzJv_CefltjiB2qecC4D70i7qlfvViekqIrJ9FxPSso9I-yTp3-ZYZAQq-S_8Mj_uVvG3IwTHCKAH0RFKB9Q6bEV2A0XJkieogNNwHIJG_TrwCZ15qZlHA-fGdRP7OH0uuUEhnhjuB5ZcSDyrC1edA99XuemjCpYC13CKpyotrUVgXx012Vbln48mO-jN2LSfnjvgVlIxryVZgceCDam9shrilwQTZjNL47VDEvdpRQKt4KTzazrcQv4_q9H6fOK7gtK9Zi3oMQtfb6JUIUpoZvMwtMgfeBTCp0OzG7nQxLGg5FdOHAORUrQHlQYLZOrljKQmkFXop4_Aytk54_HwZ2CRcVnxZ3Hu2e9t6wviQefu0jJZSkqDhFDtf4ZQfep94GMi5DylDJBR1cYXnPIEsntxQEGopl866HOBgCwJAQjTgEcsT7r6H9wzDtExifFpy7CMUDDIMDgljFy2uviKreUOp0XjfpiMK2alhUOmANZIEzJVGY3UB8iK4su2AzCI3sYW5PBv4URtUJxWyRw7Kky64JACUMQzZAKORVWTQkRjfTgfKSoOljFbmP1mkCXZf4eJJBcyZ96XZsjkwf_QKOt9c2auXxi4ULdcRbivOiMu_ihsqx8tgXP_A6KBEaeqFXpbRQZfmWlnpNRekWTjNLxybhT9HnnG-XI4&encryption=mlkem768x25519plus.native.0rtt.bsTS-GAZcH7zZAnY4SyOV5Fhvr9tIAhpQ0hWwhzEljw&pbk=qu9yjh7bIhWf-clw9fNLM7NqenR-xTJPQKIz6E-96z0&headerType=none&fp=chrome&type=tcp&sni=apps.apple.com&sid=6c07cc96c42506ed#",
-      "name": "V2ray_official",
-      "source": "V2ray_official",
-      "date": "2026-12-06T11:17:25.906Z"
-    },
-    {
-      "url": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpiMzltMVpZSTBIa2s4aWVi@20.164.212.103:443#",
       "name": "V2ray_official",
       "source": "V2ray_official",
       "date": "2026-12-06T11:17:25.906Z"
