@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-13T12:16:44.745Z",
+  "updated": "2026-12-13T12:30:33.988Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.99:19999#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-13T12:30:32.461Z"
+    },
     {
       "url": "vless://b8eeb3e8-0049-5247-e2d1-cc1f3bb81928@asau-nl.happy-cozy.com:443?mode=gun&security=reality&encryption=none&authority=Telegram---mehrosaboran&pbk=g3fuagsKfzDx9Y6DE5MOJgGBUKHgw-2dKt4H6l1adSM&fp=firefox&type=grpc&serviceName=api&sni=ufw.org&sid=692e043e7788#%40mehrosaboran",
       "name": "mehrosaboran",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://57beeeb0-03fc-4fc9-94da-7604488a7134@funagfrdfs.alixxplay.com:54528?security=reality&encryption=none&pbk=7GvJVbR6BRhtrc8-rcZvB8qTFUF1LPeM_MmoZ04mBxo&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=54cca3c1c1c7#",
-      "name": "V2ray_official",
-      "source": "V2ray_official",
-      "date": "2026-12-06T11:17:25.906Z"
-    },
-    {
-      "url": "vless://8815925b-c7b8-4f94-9c24-9dc864f63a29@77.90.61.135:443?security=reality&encryption=none&pbk=XlEzAhUOUC-hZA2Uk2sctG5WR9lPeAUAHGNQVu9oAVg&headerType=none&fp=random&type=tcp&sni=www.cloudflare.com&sid=ce1dc482#",
       "name": "V2ray_official",
       "source": "V2ray_official",
       "date": "2026-12-06T11:17:25.906Z"
