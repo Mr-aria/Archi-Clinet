@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-13T00:30:34.530Z",
+  "updated": "2026-12-13T03:00:37.858Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://1d16c6e0-1bbe-435b-b661-90043fee999c@185.193.29.123:443?encryption=none&security=tls&sni=notls.lukongtou.eu.org&insecure=0&allowInsecure=0&type=ws&host=notls.lukongtou.eu.org&path=Telegram-WangCai2%F0%9F%87%A8%F0%9F%87%B3#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-13T03:00:35.309Z"
+    },
     {
       "url": "vless://13a35482-25e7-4939-831f-4fb3b70c493a@162.159.158.225:2083?sni=jghj-4yv.pages.dev&type=ws&host=jghj-4yv.pages.dev&path=/season/game/proxyip=ProxyIP.US.CMLiussss.netfp=chrome&security=tls#",
       "name": "Farah_VPN",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpJZEJzcEJjaHFwSW5PWkZL@20.164.209.198:443#",
-      "name": "V2ray_official",
-      "source": "V2ray_official",
-      "date": "2026-12-06T11:17:25.905Z"
-    },
-    {
-      "url": "vless://64c05afc-ce81-4ba0-b697-afa04da1427e@198.23.169.170:443?security=reality&encryption=none&pbk=FOl1qibUWpTggolWp30DD7VQ9_xKHZPEPVQs0sQs3gI&host=download-porter.hoyoverse.com&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=download-porter.hoyoverse.com&sid=2128e27b#",
       "name": "V2ray_official",
       "source": "V2ray_official",
       "date": "2026-12-06T11:17:25.905Z"
