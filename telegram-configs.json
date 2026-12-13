@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-13T12:01:36.140Z",
+  "updated": "2026-12-13T12:16:44.745Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://b8eeb3e8-0049-5247-e2d1-cc1f3bb81928@asau-nl.happy-cozy.com:443?mode=gun&security=reality&encryption=none&authority=Telegram---mehrosaboran&pbk=g3fuagsKfzDx9Y6DE5MOJgGBUKHgw-2dKt4H6l1adSM&fp=firefox&type=grpc&serviceName=api&sni=ufw.org&sid=692e043e7788#%40mehrosaboran",
+      "name": "mehrosaboran",
+      "source": "mehrosaboran",
+      "date": "2026-12-13T12:16:41.852Z"
+    },
+    {
+      "url": "vless://b8eeb3e8-0049-5247-e2d1-cc1f3bb81928@fngpya-se.happy-cozy.com:443?security=reality&encryption=none&pbk=PDEDIOsSeIfbkcl_EE3wxkPIFWjMVZ3x3FZFNn7VKkU&host=%2F%3FTelegram---mehrosaboran&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=deepl.com&sid=f1953d9ab1b909#%40mehrosaboran",
+      "name": "mehrosaboran",
+      "source": "mehrosaboran",
+      "date": "2026-12-13T12:16:41.852Z"
+    },
     {
       "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@leviko-ch2300.shopingggg.ir:19999#@ICV2RAY",
       "name": "icv2ray",
@@ -29986,18 +29998,6 @@
     },
     {
       "url": "vless://8815925b-c7b8-4f94-9c24-9dc864f63a29@77.90.61.135:443?security=reality&encryption=none&pbk=XlEzAhUOUC-hZA2Uk2sctG5WR9lPeAUAHGNQVu9oAVg&headerType=none&fp=random&type=tcp&sni=www.cloudflare.com&sid=ce1dc482#",
-      "name": "V2ray_official",
-      "source": "V2ray_official",
-      "date": "2026-12-06T11:17:25.906Z"
-    },
-    {
-      "url": "vless://TelegramSoonTeam@v2.x0netbot.com:26240?security=reality&encryption=none&pbk=8JAwBHA2qkWEsUq0KZTXV7otTkunRNhrHDw3n-cNYVY&headerType=&fp=chrome&spx=%2F4e7681b09aab65f&type=tcp&sni=bg-call-donation-alpha.goog&sid=aa37a051c2bec9#",
-      "name": "V2ray_official",
-      "source": "V2ray_official",
-      "date": "2026-12-06T11:17:25.906Z"
-    },
-    {
-      "url": "vless://TelegramSoonTeam@v2.x0netbot.com:14383?security=reality&encryption=none&pbk=8JAwBHA2qkWEsUq0KZTXV7otTkunRNhrHDw3n-cNYVY&headerType=&fp=chrome&spx=%2F4e7681b09aab65f&type=tcp&sni=bg-call-donation-dev.goog&sid=4d#",
       "name": "V2ray_official",
       "source": "V2ray_official",
       "date": "2026-12-06T11:17:25.906Z"
