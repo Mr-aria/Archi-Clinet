@@ -1,7 +1,37 @@
 {
-  "updated": "2026-12-13T17:46:34.926Z",
-  "count": 3367,
+  "updated": "2026-12-13T18:00:39.939Z",
+  "count": 3372,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=3.mci.abrdns.com&port=8443&secret=dd104462821249bd7ac519130220c25d09",
+      "name": "MTP_roto",
+      "source": "MTP_roto",
+      "date": "2026-12-13T18:00:30.449Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=115.masi.ir.he6fhd.ru&port=8443&secret=dd104462821249bd7ac519130220c25d09",
+      "name": "MTP_roto",
+      "source": "MTP_roto",
+      "date": "2026-12-13T18:00:30.449Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=571.ir.ir.ir.meli-n12.info&port=8443&secret=dd104462821249bd7ac519130220c25d09",
+      "name": "MTP_roto",
+      "source": "MTP_roto",
+      "date": "2026-12-13T18:00:30.449Z"
+    },
+    {
+      "url": "tg://proxy?server=0867.ir.meli-n13.info&port=8443&secret=104462821249bd7ac519130220c25d09",
+      "name": "MTP_roto",
+      "source": "MTP_roto",
+      "date": "2026-12-13T18:00:30.449Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=mmd.mci.abrdns.com&port=8443&secret=dd104462821249bd7ac519130220c25d09",
+      "name": "MTP_roto",
+      "source": "MTP_roto",
+      "date": "2026-12-13T18:00:30.449Z"
+    },
     {
       "url": "https://t.me/proxy?server=ottergLow.sorrelbay.xyz&port=8443&secret=ee5af56d14a5e30c77bcf240e6bb6975b6786170692e6f7a6f6e2e7275",
       "name": "ProxyMTProto",
