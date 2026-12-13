@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-13T15:46:36.547Z",
-  "count": 3364,
+  "updated": "2026-12-13T16:15:44.067Z",
+  "count": 3365,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=1.1.1.1.forwarding-co.site&port=443&secret=AAAAAAAAAAAAAAAAAAAAAA==",
+      "name": "MyPoroxy",
+      "source": "MyPoroxy",
+      "date": "2026-12-13T16:15:34.188Z"
+    },
     {
       "url": "https://t.me/proxy?server=Meadowsnow.sorrelbay.xyz&port=443&secret=ee2a72fc96a918d760d68fa48783cb17fe62726f777365722e79616e6465782e7275",
       "name": "ProxyMTProto",
