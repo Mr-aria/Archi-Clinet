@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-13T17:30:36.318Z",
+  "updated": "2026-12-13T18:00:33.711Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGVmXHVkODNjXHVkZGY1IEpvaW4rVGVsZWdyYW06QEZhcmFoX1ZQTiBcdWQ4M2NcdWRkZWZcdWQ4M2NcdWRkZjUiLCJhZGQiOiJzYWFzLnNpbi5mYW4iLCJwb3J0IjoiODAiLCJ0eXBlIjoibm9uZSIsImlkIjoiMDhkOGEwMmYtMTE1Yi00ODRiLTgwNTUtMTQ5ODNlNGFkZDEzIiwiYWlkIjoiMCIsIm5ldCI6IndzIiwicGF0aCI6IjA4ZDhhMDJmLTExNWItNDg0Yi04MDU1LTE0OTgzZTRhZGQxMy12bSIsImhvc3QiOiJjZjUuNjM0MTkzLnh5eiIsInRscyI6IiIsInNraXAtY2VydC12ZXJpZnkiOnRydWV9",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-13T18:00:32.165Z"
+    },
     {
       "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@167.17.64.22:19999#%40V2ray_Alpha%F0%9F%8F%9C%EF%B8%8F%204",
       "name": "V2ray_Alpha",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://2614a96d-e39f-4cca-a9c7-467a178c2c0a@191.217.245.227:443?security=reality&encryption=none&pbk=OFmJtVi6OB9E6KIc5QV5YmoouimRFc-Se9hICjtV8hQ&host=%2F&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=pl.lenvex.cc#",
-      "name": "V2ray_official",
-      "source": "V2ray_official",
-      "date": "2026-12-06T11:17:25.907Z"
-    },
-    {
-      "url": "vless://2614a96d-e39f-4cca-a9c7-467a178c2c0a@147.90.235.177:443?security=reality&encryption=none&pbk=OFmJtVi6OB9E6KIc5QV5YmoouimRFc-Se9hICjtV8hQ&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=usa.lenvex.cc#",
       "name": "V2ray_official",
       "source": "V2ray_official",
       "date": "2026-12-06T11:17:25.907Z"
