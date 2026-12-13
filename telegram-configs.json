@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-13T05:46:47.117Z",
+  "updated": "2026-12-13T06:00:35.424Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@bdc5a0t.lt4.h1clayd.click:443?encryption=none&security=reality&sni=bdc5a0t.lt4.h1clayd.click&fp=firefox&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&sid=0b7a02ad3ef5b4e3&type=tcp&headerType=none#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-13T06:00:33.242Z"
+    },
+    {
+      "url": "vless://55bd4521-3f45-4749-9855-6f37d0140984@c624e4g.de22.hopnode.icu:443?type=grpc&security=reality&fp=firefox&pbk=qZIL43kCkh-WichXervj5xEtf9lvA6b3h_QnEajANAg&sid=c65dcdc7948e0259&sni=c624e4g.de22.hopnode.icu&mode=gun&serviceName=475640fa45ba#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-13T06:00:33.242Z"
+    },
     {
       "url": "vless://05c1e0ae-20b2-497e-b3fb-4ec61d80c005@london1.herfeishoo20.com:443?path=%2F&security=&encryption=none&type=ws#%F0%9F%87%A9%F0%9F%87%AA%40FreakConfig",
       "name": "freakconfig",
@@ -29986,18 +29998,6 @@
     },
     {
       "url": "vless://090da6a8-69f7-4b49-8af9-a8f8bfb07f17@app-mi-28.spbstudentlife.com:443?security=reality&encryption=none&pbk=VpHiR2qy9ielGf500Cp5S_e9eDR_of2dthqe7bNflRk&headerType=none&fp=randomized&type=tcp&flow=xtls-rprx-vision&sni=assets-mi-28.spbstudentlife.com&sid=1fcb15860699f6b1#",
-      "name": "V2ray_official",
-      "source": "V2ray_official",
-      "date": "2026-12-06T11:17:25.905Z"
-    },
-    {
-      "url": "vless://9bbf927b-f950-4c67-ac8a-c6ff779ce8a2@play.paner-145.online:443?security=reality&encryption=none&pbk=SB1uC0OEveYjSiS_Nuw9Ld-uVVXWqi794OGnldthY3I&headerType=none&fp=edge&type=tcp&flow=xtls-rprx-vision&sni=play.paner-145.online#",
-      "name": "V2ray_official",
-      "source": "V2ray_official",
-      "date": "2026-12-06T11:17:25.905Z"
-    },
-    {
-      "url": "vless://3a654d0b-a3ec-438b-9e14-942d15a6e27a@dns5.m3hrzd.ir:8055?security=reality&encryption=none&pbk=4ExW95eL_lG7-vBq744NvIrYYm9tQyl33xf5mqNvEho&headerType=none&fp=edge&type=tcp&flow=xtls-rprx-vision&sni=race.egistration.ir&sid=967a1145531e3868#",
       "name": "V2ray_official",
       "source": "V2ray_official",
       "date": "2026-12-06T11:17:25.905Z"
