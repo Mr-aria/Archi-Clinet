@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-13T07:46:39.054Z",
-  "count": 3351,
+  "updated": "2026-12-13T08:16:42.186Z",
+  "count": 3352,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=45.94.31.240&port=443&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-13T08:16:37.254Z"
+    },
     {
       "url": "https://t.me/proxy?server=coRal.velvetwindow.cc&port=8443&secret=ee33533a05e7be2f20824c163f61985faa636f72616c2e76656c76657477696e646f772e6363",
       "name": "ProxyMTProto",
