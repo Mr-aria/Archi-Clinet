@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-14T01:30:34.607Z",
+  "updated": "2026-12-14T03:30:31.683Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://fa9e2f53-e59c-44c6-8799-c33bb59aa42f@cdn.664667.xyz:443?&security=tls&fp=chrome&sni=baoke.664667.xyz&type=ws&headerType=none&host=baoke.664667.xyz&path=%2Fu%2Fspecial%2Fvideo%2FHUNNHEIDFwkPFkZNEw8YFhZFSEpZWFRIQQkRFBJbG01DRFMVFRZWF1ZEDxFbFVsbTw9cWxBCQ1laXBsXQUVDDFUMAFZYAApQU09WFVcIUkQDC1BNQQEWRAxEWRoNCAAcWk4%3D#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-14T03:30:30.282Z"
+    },
     {
       "url": "vless://55bd4521-3f45-4749-9855-6f37d0140984@199.19.77.70:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=da1c91t.es2.hopnode.icu&fp=firefox&pbk=DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ&sid=495b02e4ce9bacd3&type=tcp&headerType=none&host=da1c91t.es2.hopnode.icu&path=%2F#",
       "name": "Farah_VPN",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://1b4b11d5-4c2d-4533-9a55-636757cdee94@195.211.98.43:443?security=reality&encryption=none&pbk=xPnpkXu5qfwIArlHKvJsqKJnGdGbJK1tT2GzWMyLohA&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=9c56fddf237e8eaf#",
-      "name": "V2ray_official",
-      "source": "V2ray_official",
-      "date": "2026-12-06T11:17:25.907Z"
-    },
-    {
-      "url": "vless://efd11a89-7506-44ce-95b6-6654859f155b@172.237.88.103:443?security=reality&encryption=none&pbk=EeLAX-BAjzSdRes-zpUFzVOYsBedmP8lUOHhXXJFXyI&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=zoom.us&sid=5a42dbd7e26a0415#",
       "name": "V2ray_official",
       "source": "V2ray_official",
       "date": "2026-12-06T11:17:25.907Z"
