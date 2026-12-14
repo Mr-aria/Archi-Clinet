@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-14T10:45:38.530Z",
-  "count": 3391,
+  "updated": "2026-12-14T10:46:55.806Z",
+  "count": 3393,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=oasispalm.dornavolt.com&port=8443&secret=eeb32a4da1a52cd42d3de28cae63312e456f6173697370616c6d2e646f726e61766f6c742e636f6d",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-14T10:46:37.203Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=light.dornavolt.com&port=8443&secret=eeb32a4da1a52cd42d3de28cae63312e456c696768742e646f726e61766f6c742e636f6d",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-14T10:46:37.203Z"
+    },
     {
       "url": "https://t.me/proxy?server=Jackal.keremlino.lifestyle&port=443&secret=AAAAAAAAAAAAAAAAAAAAAA==",
       "name": "MyPoroxy",
