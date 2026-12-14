@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-14T10:16:39.817Z",
-  "count": 3390,
+  "updated": "2026-12-14T10:45:38.530Z",
+  "count": 3391,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=Jackal.keremlino.lifestyle&port=443&secret=AAAAAAAAAAAAAAAAAAAAAA==",
+      "name": "MyPoroxy",
+      "source": "MyPoroxy",
+      "date": "2026-12-14T10:45:30.347Z"
+    },
     {
       "url": "https://t.me/proxy?server=yar-pasandid-mara.ir.ayolavqisvajk-jj.info.&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
       "name": "ProxyMTProto",
