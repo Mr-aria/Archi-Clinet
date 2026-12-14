@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-14T14:30:56.336Z",
-  "count": 3399,
+  "updated": "2026-12-14T15:45:38.168Z",
+  "count": 3402,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=62.60.184.137&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+      "name": "iRoProxy",
+      "source": "iRoProxy",
+      "date": "2026-12-14T15:45:31.710Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=62.60.184.230&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+      "name": "iRoProxy",
+      "source": "iRoProxy",
+      "date": "2026-12-14T15:45:31.710Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=62.60.184.220&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+      "name": "iRoProxy",
+      "source": "iRoProxy",
+      "date": "2026-12-14T15:45:31.710Z"
+    },
     {
       "url": "https://t.me/proxy?server=160.202.132.228&port=8443&secret=ee09f52b41997b79ccbeada07d0d7936a37777772e636c6f7564666c6172652e636f6d",
       "name": "v2ryNG01",
