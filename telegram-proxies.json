@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-14T08:46:33.648Z",
-  "count": 3389,
+  "updated": "2026-12-14T10:16:39.817Z",
+  "count": 3390,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=yar-pasandid-mara.ir.ayolavqisvajk-jj.info.&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-14T10:16:32.102Z"
+    },
     {
       "url": "https://t.me/proxy?server=solarthunder.valencaroast.com&port=8443&secret=ee16c9da495be8fdc1a3b862cca8acd887736f6c61727468756e6465722e76616c656e6361726f6173742e636f6d",
       "name": "ProxyMTProto",
