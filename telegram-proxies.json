@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-14T17:45:35.083Z",
-  "count": 3407,
+  "updated": "2026-12-14T18:46:41.461Z",
+  "count": 3408,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=top.fastprx.top&port=443&secret=ee2eaa3efe26957df17447871a78aa19b0786170692e6f7a6f6e2e7275",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-14T18:46:29.203Z"
+    },
     {
       "url": "https://t.me/proxy?server=cover.hono.mrdatac.ir.&port=443&secret=FpABAiIBhwH8AwOG42xL3Q==",
       "name": "MyPoroxy",
