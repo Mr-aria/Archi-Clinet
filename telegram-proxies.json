@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-14T03:00:36.183Z",
-  "count": 3381,
+  "updated": "2026-12-14T06:01:31.662Z",
+  "count": 3382,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=www.lominak8.ir&port=4435&secret=dd79e7010200010007f0030386e24c3add",
+      "name": "MineProxy",
+      "source": "MineProxy",
+      "date": "2026-12-14T06:01:28.008Z"
+    },
     {
       "url": "https://t.me/proxy?server=111.235.151.215&port=8880&secret=eecBAgABAAfwAwOG4kw63QRueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAA",
       "name": "v2ryNG01",
