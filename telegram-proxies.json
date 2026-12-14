@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-14T15:45:38.168Z",
-  "count": 3402,
+  "updated": "2026-12-14T15:46:37.616Z",
+  "count": 3404,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=PetAl.sorrelbay.xyz&port=8443&secret=ee16c9da495be8fdc1a3b862cca8acd887706574726f766963682e7275",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-14T15:46:27.864Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=reed.valencaroast.com&port=8443&secret=ee16c9da495be8fdc1a3b862cca8acd887726565642e76616c656e6361726f6173742e636f6d",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-14T15:46:27.864Z"
+    },
     {
       "url": "https://t.me/proxy?server=62.60.184.137&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ",
       "name": "iRoProxy",
