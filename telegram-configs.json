@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-15T15:45:40.777Z",
+  "updated": "2026-12-15T16:30:52.022Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@16.60.104.255:22222?encryption=none&security=none&type=tcp#(S101",
+      "name": "PrivateVPNs",
+      "source": "PrivateVPNs",
+      "date": "2026-12-15T16:30:47.370Z"
+    },
     {
       "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.22.83.129:19999#",
       "name": "Farah_VPN",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://95f85937-7b95-45c4-8d69-95da6a978569@80.47.13.182:443?mode=gun&security=tls&encryption=none&insecure=0&fp=firefox&type=grpc&serviceName=stats.v2.StreamService&allowInsecure=0&sni=dl.megadrishto.com#%40IRAN_V2RAY1%F0%9F%8E%96%EF%B8%8F",
-      "name": "IRAN_V2RAY1",
-      "source": "IRAN_V2RAY1",
-      "date": "2026-12-06T11:17:34.608Z"
-    },
-    {
-      "url": "vless://46f8712b-5289-45d1-858d-1f01f97b8ffe@xui-oh.sahebkarami.ir:9443?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=xui-oh.sahebkarami.ir#%40IRAN_V2RAY1%F0%9F%8E%96%EF%B8%8F",
       "name": "IRAN_V2RAY1",
       "source": "IRAN_V2RAY1",
       "date": "2026-12-06T11:17:34.608Z"
