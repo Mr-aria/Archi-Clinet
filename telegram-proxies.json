@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-14T23:30:32.501Z",
-  "count": 3413,
+  "updated": "2026-12-15T06:46:38.735Z",
+  "count": 3415,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=orbit.brenktech.com&port=8443&secret=eeadd68ea1c8f82c30e2bedad311c4271c6f726269742e6272656e6b746563682e636f6d",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-15T06:46:31.257Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=ocean.brenktech.com&port=8443&secret=eeadd68ea1c8f82c30e2bedad311c4271c6f6365616e2e6272656e6b746563682e636f6d",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-15T06:46:31.257Z"
+    },
     {
       "url": "https://t.me/proxy?server=65.108.218.196&port=8080&secret=YyEEgYdJXfrFmgMCIMJdjjRueWVrdGFuZXQA",
       "name": "v2ryNG01",
