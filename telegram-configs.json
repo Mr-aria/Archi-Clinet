@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-15T18:31:59.612Z",
+  "updated": "2026-12-15T18:45:40.019Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGZhXHVkODNjXHVkZGY4IEpvaW4rVGVsZWdyYW06QEZhcmFoX1ZQTiBcdWQ4M2NcdWRkZmFcdWQ4M2NcdWRkZjgiLCJhZGQiOiIyMy4xNTcuNDAuODUiLCJwb3J0IjoxMjcwLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsInRscyI6InRscyIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1Iiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZX0=",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-15T18:45:34.599Z"
+    },
     {
       "url": "vless://10b7b103-bb2f-47ce-a7f4-665172253743@gn.tekcloud.bond:443?security=reality&encryption=none&pbk=E5hpT3rlTIuWVGcgA6_UDrv3q6G4BGHtI8xe-oXPV0A&headerType=none&fp=firefox&spx=%2Fapi%2Fstream&type=tcp&flow=xtls-rprx-vision&sni=tgju.org&sid=e254ee3a57dfab7d#%F0%9F%87%A9%F0%9F%87%AA%40FreakConfig",
       "name": "freakconfig",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vmess://eyJhZGQiOiAiMi4xODkuNTkuMiIsICJhaWQiOiAiMCIsICJhbHBuIjogImh0dHAvMS4xIiwgImZwIjogInJhbmRvbSIsICJob3N0IjogImdlcm1hbnktbGlua3dzLnBhZ2VzLmRldiIsICJpZCI6ICI2MmFhNWY4MC0wMzI4LTQwMDQtYTM3NS03ZjVhNTlkZjQwMjIiLCAibmV0IjogIndzIiwgInBhdGgiOiAiL1RlbGVncmFtL1hWMnJheSIsICJwb3J0IjogIjQ0MyIsICJzY3kiOiAiYXV0byIsICJzbmkiOiAicGFnZXMuZGV2IiwgInRscyI6ICJ0bHMiLCAidHlwZSI6ICIiLCAidiI6ICIyIiwgInBzIjogIkBIb3BlX05ldC1qb2luLXVzLW9uLVRlbGVncmFtIn0=",
-      "name": "Hope_Net",
-      "source": "Hope_Net",
-      "date": "2026-12-06T11:17:42.957Z"
-    },
-    {
-      "url": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpDWG1TY1d5SGZyejh2ZndBdmQ3ZEo3@52.169.37.198:5351#@Hope_Net",
       "name": "Hope_Net",
       "source": "Hope_Net",
       "date": "2026-12-06T11:17:42.957Z"
