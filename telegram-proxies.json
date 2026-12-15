@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-15T10:46:47.798Z",
-  "count": 3431,
+  "updated": "2026-12-15T12:45:40.187Z",
+  "count": 3432,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=rako.master.bookmarksman.ir.&port=44300&secret=iORid5lJ237IiBMGYMQMdw==",
+      "name": "MyPoroxy",
+      "source": "MyPoroxy",
+      "date": "2026-12-15T12:45:30.684Z"
+    },
     {
       "url": "https://t.me/proxy?server=lagoon.dornavolt.com&port=8443&secret=ee4b0c7ce22fbf78a95e1beee3435aed6a6c61676f6f6e2e646f726e61766f6c742e636f6d",
       "name": "ProxyMTProto",
