@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-15T13:45:39.032Z",
+  "updated": "2026-12-15T14:15:47.298Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://43bcae0a-10a6-4003-8615-bd510f4215ba@fr-free.fastestrelay.com:443?path=%2F700gvl-us-free&security=tls&encryption=none&insecure=0&host=fr-free.fastestrelay.com&fp=chrome&type=ws&allowInsecure=0&sni=fr-free.fastestrelay.com#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-15T14:15:42.336Z"
+    },
     {
       "url": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.206:8080#%40V2rayng_Fast%20",
       "name": "V2rayng_Fast",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@172.67.156.147:443?path=%2Ftyxyws&security=tls&encryption=none&insecure=0&host=jp3.yohototo.top&type=ws&allowInsecure=0&sni=jp3.yohototo.top#%40IRAN_V2RAY1%20%F0%9F%94%90",
-      "name": "IRAN_V2RAY1",
-      "source": "IRAN_V2RAY1",
-      "date": "2026-12-06T11:17:34.606Z"
-    },
-    {
-      "url": "vless://fbda2834-b1e7-4148-afb9-deda31036a30@w.geogame.ir:2053?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&headerType=none&fp=chrome&ech=AF%2F%2BDQBbAAAgACCtCCV2%2BT2TCcNWgmmXvltmj5tzoKlieBzbAPbBAF0eIQAkAAEAAQABAAIAAQADAAIAAQACAAIAAgADAAMAAQADAAIAAwADAAx3Lmdlb2dhbWUuaXIAAA%3D%3D&type=tcp&allowInsecure=0&sni=w.geogame.ir#%40IRAN_V2RAY1%20%F0%9F%94%90",
       "name": "IRAN_V2RAY1",
       "source": "IRAN_V2RAY1",
       "date": "2026-12-06T11:17:34.606Z"
