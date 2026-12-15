@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-15T12:46:41.474Z",
-  "count": 3434,
+  "updated": "2026-12-15T13:00:45.604Z",
+  "count": 3435,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=89.167.41.128&port=8080&secret=YyEEgYdJXfrFmgMCIMJdjjRueWVrdGFuZXQA",
+      "name": "v2ryNG01",
+      "source": "v2ryNG01",
+      "date": "2026-12-15T13:00:31.919Z"
+    },
     {
       "url": "https://t.me/proxy?server=fable.brenktech.com&port=8443&secret=eeadd68ea1c8f82c30e2bedad311c4271c6661626c652e6272656e6b746563682e636f6d",
       "name": "ProxyMTProto",
