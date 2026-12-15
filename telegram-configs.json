@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-15T04:30:35.333Z",
+  "updated": "2026-12-15T05:00:40.118Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://a4a951b9-901d-4db8-8a7d-6df82c4b5c23@172.67.79.160:2087?security=tls&type=ws&path=%2F&host=cvhpyn.pages.dev&packetEncoding=xudp&sni=cvhpyn.pages.dev&fp=chrome&encryption=none#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-15T05:00:37.178Z"
+    },
     {
       "url": "vless://67228734-b4a5-4cf2-993a-d8f4b2d2fff4@b3.j-7.de5.net:443?&security=tls&fp=android&alpn=http%2F1.1&sni=b3.j-7.de5.net&type=xhttp#",
       "name": "Farah_VPN",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.20:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn&sid=01#",
-      "name": "V2ray_official",
-      "source": "V2ray_official",
-      "date": "2026-12-06T11:17:25.910Z"
-    },
-    {
-      "url": "vless://a30903dc-1bf0-4be5-8b1b-603a3a56211c@84.32.83.197:443?security=reality&encryption=none&pbk=drl7nndYdfzZY1aQ0eUAWmNV0nsHig2uDnu9siy9biQ&headerType=&type=tcp&sni=api-dns-gw.galioncc.com&sid=a7d309e4c16b825f#",
       "name": "V2ray_official",
       "source": "V2ray_official",
       "date": "2026-12-06T11:17:25.910Z"
