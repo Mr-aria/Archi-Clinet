@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-15T03:30:32.542Z",
+  "updated": "2026-12-15T04:30:35.333Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://67228734-b4a5-4cf2-993a-d8f4b2d2fff4@b3.j-7.de5.net:443?&security=tls&fp=android&alpn=http%2F1.1&sni=b3.j-7.de5.net&type=xhttp#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-15T04:30:33.088Z"
+    },
     {
       "url": "ss://YWVzLTI1Ni1nY206WEtGS2wyclVMaklwNzQ=@103.106.228.175:8009#",
       "name": "Farah_VPN",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://a30903dc-1bf0-4be5-8b1b-603a3a56211c@84.32.83.197:443?security=reality&encryption=none&pbk=drl7nndYdfzZY1aQ0eUAWmNV0nsHig2uDnu9siy9biQ&headerType=&type=tcp&sni=api-dns-gw.galioncc.com&sid=a7d309e4c16b825f#",
-      "name": "V2ray_official",
-      "source": "V2ray_official",
-      "date": "2026-12-06T11:17:25.910Z"
-    },
-    {
-      "url": "vless://8561e790-a0d8-4394-b02b-ac20d3cd6b3a@zibanabz.jonsonvip.ir:3939?security=reality&encryption=none&pbk=dnnN66V_xqEbGoG5P8E_Zqk3TaZt2lM4SI9N7Ana7FA&headerType=none&fp=chrome&spx=%2F16504cba99195d6&type=tcp&flow=xtls-rprx-vision&sni=ai.android&sid=d9a2600fdecd7be2#",
       "name": "V2ray_official",
       "source": "V2ray_official",
       "date": "2026-12-06T11:17:25.910Z"
