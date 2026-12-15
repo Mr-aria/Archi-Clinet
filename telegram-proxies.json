@@ -1,7 +1,61 @@
 {
-  "updated": "2026-12-15T08:46:36.124Z",
-  "count": 3420,
+  "updated": "2026-12-15T10:00:41.409Z",
+  "count": 3429,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=212.108.98.208&port=443&secret=FgMBAgABAAH8AwOG4kw63Q",
+      "name": "free_netplus",
+      "source": "free_netplus",
+      "date": "2026-12-15T10:00:33.861Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=212.108.98.207&port=443&secret=FgMBAgABAAH8AwOG4kw63Q",
+      "name": "free_netplus",
+      "source": "free_netplus",
+      "date": "2026-12-15T10:00:33.861Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=212.108.98.206&port=443&secret=FgMBAgABAAH8AwOG4kw63Q",
+      "name": "free_netplus",
+      "source": "free_netplus",
+      "date": "2026-12-15T10:00:33.861Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=212.108.98.205&port=443&secret=FgMBAgABAAH8AwOG4kw63Q",
+      "name": "free_netplus",
+      "source": "free_netplus",
+      "date": "2026-12-15T10:00:33.861Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=212.108.98.204&port=443&secret=FgMBAgABAAH8AwOG4kw63Q",
+      "name": "free_netplus",
+      "source": "free_netplus",
+      "date": "2026-12-15T10:00:33.861Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=212.108.98.203&port=443&secret=FgMBAgABAAH8AwOG4kw63Q",
+      "name": "free_netplus",
+      "source": "free_netplus",
+      "date": "2026-12-15T10:00:33.861Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=212.108.98.202&port=443&secret=FgMBAgABAAH8AwOG4kw63Q",
+      "name": "free_netplus",
+      "source": "free_netplus",
+      "date": "2026-12-15T10:00:33.861Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=212.108.98.201&port=443&secret=FgMBAgABAAH8AwOG4kw63Q",
+      "name": "free_netplus",
+      "source": "free_netplus",
+      "date": "2026-12-15T10:00:33.861Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=212.108.98.200&port=443&secret=FgMBAgABAAH8AwOG4kw63Q",
+      "name": "free_netplus",
+      "source": "free_netplus",
+      "date": "2026-12-15T10:00:33.861Z"
+    },
     {
       "url": "https://t.me/proxy?server=sunprism.valencaroast.com&port=8443&secret=ee388a089dcaef06f7985e090437486c4f73756e707269736d2e76616c656e6361726f6173742e636f6d",
       "name": "ProxyMTProto",
