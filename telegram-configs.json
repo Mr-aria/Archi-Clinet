@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-15T03:00:37.241Z",
+  "updated": "2026-12-15T03:30:32.542Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "ss://YWVzLTI1Ni1nY206WEtGS2wyclVMaklwNzQ=@103.106.228.175:8009#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-15T03:30:31.255Z"
+    },
     {
       "url": "vless://07366ea6-4e9c-4ed9-a897-e0854ad69151@144.31.174.7:2083?&security=tls&fp=firefox&alpn=http%2F1.1&sni=onecloudstream.com&type=ws&headerType=none&path=%2Fvless-ws#",
       "name": "Farah_VPN",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://8561e790-a0d8-4394-b02b-ac20d3cd6b3a@zibanabz.jonsonvip.ir:3939?security=reality&encryption=none&pbk=dnnN66V_xqEbGoG5P8E_Zqk3TaZt2lM4SI9N7Ana7FA&headerType=none&fp=chrome&spx=%2F16504cba99195d6&type=tcp&flow=xtls-rprx-vision&sni=ai.android&sid=d9a2600fdecd7be2#",
-      "name": "V2ray_official",
-      "source": "V2ray_official",
-      "date": "2026-12-06T11:17:25.910Z"
-    },
-    {
-      "url": "vless://a30903dc-1bf0-4be5-8b1b-603a3a56211c@195.3.223.125:443?security=reality&encryption=none&pbk=drl7nndYdfzZY1aQ0eUAWmNV0nsHig2uDnu9siy9biQ&headerType=none&type=tcp&sni=api-net-ctl.galioncc.com&sid=a7c92e4b10d6f835#",
       "name": "V2ray_official",
       "source": "V2ray_official",
       "date": "2026-12-06T11:17:25.910Z"
