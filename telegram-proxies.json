@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-16T19:45:39.046Z",
-  "count": 3491,
+  "updated": "2026-12-16T19:48:35.779Z",
+  "count": 3493,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=najva.caddyhub.net&port=443&secret=00000000000000000000000000000000",
+      "name": "MTP_roto",
+      "source": "MTP_roto",
+      "date": "2026-12-16T19:48:23.201Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=hide.true.caddyhub.net&port=443&secret=00000000000000000000000000000000",
+      "name": "MTP_roto",
+      "source": "MTP_roto",
+      "date": "2026-12-16T19:48:23.201Z"
+    },
     {
       "url": "https://t.me/proxy?server=anchorpolar.brenktech.com&port=8443&secret=ee4221a81a2d7e2b542772a118adcd18e9616e63686f72706f6c61722e6272656e6b746563682e636f6d",
       "name": "ProxyMTProto",
