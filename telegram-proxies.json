@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-16T19:48:35.779Z",
-  "count": 3493,
+  "updated": "2026-12-16T20:15:40.528Z",
+  "count": 3494,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=85.133.219.49&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-16T20:15:29.555Z"
+    },
     {
       "url": "https://t.me/proxy?server=najva.caddyhub.net&port=443&secret=00000000000000000000000000000000",
       "name": "MTP_roto",
