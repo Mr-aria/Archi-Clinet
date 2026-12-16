@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-16T03:46:38.731Z",
+  "updated": "2026-12-16T05:45:33.361Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://d396d3a3-9e66-4b51-bd33-a6c891abaf15@ci.cloudof1.ir:2053?security=&encryption=none&headerType=none&type=tcp#%F0%9F%87%A9%F0%9F%87%AA%40FreakConfig",
+      "name": "freakconfig",
+      "source": "freakconfig",
+      "date": "2026-12-16T05:45:29.070Z"
+    },
     {
       "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@176.116.32.18:19999#",
       "name": "Farah_VPN",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://e8410a35-9b9c-4312-8f67-240b160855dc@103.35.189.42:8443?security=reality&sni=172.67.173.11&type=tcp&host=us1.x2fast.net&path=/http&headerType=http&fp=chrome&pbk=t_XMV-WyVYbcDCIgiSSCi3bSPDdW1rqKFa9ZoI8b4RA&sid=dbdf78b1df376900#@Hope_Net-join-us-on-Telegram",
-      "name": "Hope_Net",
-      "source": "Hope_Net",
-      "date": "2026-12-06T11:17:42.957Z"
-    },
-    {
-      "url": "vmess://eyJ2IjogIjIiLCAicHMiOiAiQEhvcGVfTmV0LWpvaW4tdXMtb24tVGVsZWdyYW0iLCAiYWRkIjogInZwbnUubG91bmdlcnMuY2MiLCAicG9ydCI6ICI1NjgzMCIsICJ0eXBlIjogIm5vbmUiLCAiaWQiOiAiZDJlOTJhMTktZjUwYy00MjZlLWNkMTUtMDNlY2U3ZjRmM2IxIiwgImFpZCI6ICIzMiIsICJuZXQiOiAid3MiLCAicGF0aCI6ICIvd3MveC11aSIsICJob3N0IjogInZwbnUubG91bmdlcnMuY2MiLCAidGxzIjogInRscyJ9",
       "name": "Hope_Net",
       "source": "Hope_Net",
       "date": "2026-12-06T11:17:42.957Z"
