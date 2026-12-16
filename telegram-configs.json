@@ -1,7 +1,85 @@
 {
-  "updated": "2026-12-16T10:45:38.142Z",
+  "updated": "2026-12-16T10:46:37.595Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@durov.sky-vault.top:8443?security=reality&encryption=none&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx…",
+      "name": "shh_proxy",
+      "source": "shh_proxy",
+      "date": "2026-12-16T10:46:35.859Z"
+    },
+    {
+      "url": "vless://3a308c69-233d-4f01-95cb-e9a3e394ee5f@45.144.53.235:443?security=reality&encryption=none&pbk=myZ1bQgoznajR6Mb_CDb6X4S3vCAfNPLSt9VRr2Q6SE&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=gmb.khinikadze.com#%40Shh_Proxy-New%E2%81%B5",
+      "name": "shh_proxy",
+      "source": "shh_proxy",
+      "date": "2026-12-16T10:46:35.858Z"
+    },
+    {
+      "url": "vless://b12d579f-2334-46ed-9145-c8087c61069f@bmnuotdrq5.sivnaro.ir:220?path=%2F&security=tls&encryption=none&insecure=0&host=Tunde5.pasarguardspeed.ir&fp=chrome&type=ws&allowInsecure=0&sni=Tunde5.pasarguardspeed.ir#%40Shh_Proxy-New%E2%81%B7",
+      "name": "shh_proxy",
+      "source": "shh_proxy",
+      "date": "2026-12-16T10:46:35.858Z"
+    },
+    {
+      "url": "vless://782455ac-da44-498b-b36c-1281d00ef343@fj0pb6480s.carthor.ir:200?path=%2F&security=tls&encryption=none&insecure=0&host=Tunde5.pasarguardspeed.ir&fp=chrome&type=ws&allowInsecure=0&sni=Tunde5.pasarguardspeed.ir#%40Shh_Proxy-New%E2%81%B8",
+      "name": "shh_proxy",
+      "source": "shh_proxy",
+      "date": "2026-12-16T10:46:35.858Z"
+    },
+    {
+      "url": "vless://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.224:8010?mode=auto&path=%2Fxh&security=tls&encryption=none&insecure=0&host=fi1.detectivegame.world&fp=chrome&type=xhttp&allowInsecure=0&sni=fi1.detectivegame.world#%40Shh_Proxy-New%E2%81%B9",
+      "name": "shh_proxy",
+      "source": "shh_proxy",
+      "date": "2026-12-16T10:46:35.858Z"
+    },
+    {
+      "url": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@92.113.194.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=cloudflare.com%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#Tel%40MARAMBASHI%20%F0%9F%87%AB%F0%9F%87%B7",
+      "name": "MARAMBASHI",
+      "source": "MARAMBASHI",
+      "date": "2026-12-16T10:46:33.759Z"
+    },
+    {
+      "url": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@185.215.133.16:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=cloudflare.com%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#Tel%40MARAMBASHI%20%F0%9F%87%AB%F0%9F%87%B7",
+      "name": "MARAMBASHI",
+      "source": "MARAMBASHI",
+      "date": "2026-12-16T10:46:33.759Z"
+    },
+    {
+      "url": "vless://f448f3c8-65c9-47eb-acbb-b4ab47efd5f3@38.80.191.149:8443?security=reality&encryption=none&pbk=tpkG9f00gC7PB6wsxkFobYtbEN3bUpR5PQSxEUiTsgE&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&sni=www.tesla.com&sid=304a7877c2a41265#Tel%40MARAMBASHI%20%F0%9F%87%AB%F0%9F%87%B7",
+      "name": "MARAMBASHI",
+      "source": "MARAMBASHI",
+      "date": "2026-12-16T10:46:33.759Z"
+    },
+    {
+      "url": "vless://6cf6d70c-c444-4f49-894e-9f33429238b6@141.0.187.4:11443?security=reality&encryption=none&pbk=GPz7dacpjZ5iHT5pbZfYap1vpyt85mNKV7BVW3R92hE&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=141.0.187.4&sid=26ca0f0ba115925d#Tel%40MARAMBASHI%20%F0%9F%87%AB%F0%9F%87%B7",
+      "name": "MARAMBASHI",
+      "source": "MARAMBASHI",
+      "date": "2026-12-16T10:46:33.759Z"
+    },
+    {
+      "url": "vless://035751c7-260e-5884-aba8-9f50273e0830@93.152.211.149:443?security=reality&encryption=none&pbk=kgngbzTtv6RbWXRn8xlSZNkx6HUw-u1wbSXl8VF0ZyA&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=www.uni-goettingen.de&sid=665d61a5#Tel%40MARAMBASHI%20%F0%9F%87%AB%F0%9F%87%B7",
+      "name": "MARAMBASHI",
+      "source": "MARAMBASHI",
+      "date": "2026-12-16T10:46:33.759Z"
+    },
+    {
+      "url": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@158.173.196.71:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#Tel%40MARAMBASHI%20%F0%9F%87%AB%F0%9F%87%B7",
+      "name": "MARAMBASHI",
+      "source": "MARAMBASHI",
+      "date": "2026-12-16T10:46:33.758Z"
+    },
+    {
+      "url": "vless://8625c9ef-c3a2-4721-84a1-196a96304e39@45.132.180.94:443?security=reality&encryption=none&pbk=A9mhYJj8zv39o_9q57D8wd1nVYJhLjFhVCkSqE_U-1E&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=portal21.hotservice.icu&sid=736f2394#Tel%40MARAMBASHI%20%F0%9F%87%AB%F0%9F%87%B7",
+      "name": "MARAMBASHI",
+      "source": "MARAMBASHI",
+      "date": "2026-12-16T10:46:33.758Z"
+    },
+    {
+      "url": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@92.113.194.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#Tel%40MARAMBASHI%20%F0%9F%87%AB%F0%9F%87%B7",
+      "name": "MARAMBASHI",
+      "source": "MARAMBASHI",
+      "date": "2026-12-16T10:46:33.758Z"
+    },
     {
       "url": "vmess://eyJhZGQiOiIyMy4xNjIuMjAwLjE5OCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicGNzIjoiIiwicG9ydCI6IjE4MDAwIiwicHMiOiLwn4eo8J+HpkBGcmVha0NvbmZpZyIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=",
       "name": "freakconfig",
@@ -29920,84 +29998,6 @@
     },
     {
       "url": "vless://b8b1cad2-af20-4e44-9347-49af03908474@uk-full.privateip.net:443?type=ws&encryption=none&security=tls&path=%2fVLESS#@Hope_Net-join-us-on-Telegram",
-      "name": "Hope_Net",
-      "source": "Hope_Net",
-      "date": "2026-12-06T11:17:42.958Z"
-    },
-    {
-      "url": "vmess://eyJhZGQiOiAiYXUtZnVsbC5wcml2YXRlaXAubmV0IiwgImFpZCI6ICIwIiwgImhvc3QiOiAiIiwgImlkIjogIjQwZDc0OGFjLWMxMzAtNDJmMC1hZDNiLTRlZWIyNmMzOWU0MiIsICJuZXQiOiAid3MiLCAicGF0aCI6ICIvUkFDRVZQTiIsICJwb3J0IjogIjQ0MyIsICJwcyI6ICJASG9wZV9OZXQtam9pbi11cy1vbi1UZWxlZ3JhbSIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiAibm9uZSIsICJ2IjogIjIifQ==",
-      "name": "Hope_Net",
-      "source": "Hope_Net",
-      "date": "2026-12-06T11:17:42.958Z"
-    },
-    {
-      "url": "vless://1806567a-fdd6-47dd-d0fd-b1459853a240@156.238.18.221:8880?security=none&type=ws&host=inaslnyekosshernist.borogomsho12pa34.kiling-spoooky---dude.spikevpn.cfd.&path=%2Ftelegram-%40spikevpn%2Ctelegram-spikevpn%2Ctelegram-spikevpn%2Ctelegram-spikevpn%2Ctelegram-spikevpn%2Ctelegram-spikevpn%2Ctelegram-spikevpn%2Ctelegram-spikevpn%2Ctelegram-spikevpn%2Ctelegram-spikevpn%2Cspikev2rayng-V2raynspike-telegram-spike-vpn%3Fed%3D2056#@Hope_Net-join-us-on-Telegram",
-      "name": "Hope_Net",
-      "source": "Hope_Net",
-      "date": "2026-12-06T11:17:42.958Z"
-    },
-    {
-      "url": "vless://a34a5f3e-e9fa-40a6-f3af-2984adbd701b@178.104.118.247:2087?security=none&type=tcp&encryption=none#%F0%9F%87%A9%F0%9F%87%AA01%20%7C%20%E2%9A%A1Telegram%20%3D%20t.me%2Fex_proxies",
-      "name": "Hope_Net",
-      "source": "Hope_Net",
-      "date": "2026-12-06T11:17:42.958Z"
-    },
-    {
-      "url": "vmess://eyJhZGQiOiI4NC4xNy40MS4yIiwiYWlkIjowLCJob3N0IjoiYmoxYWEyenlqeHlhbXl1ay52LjNkbnMudmlwIiwiaWQiOiJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiL3dzLXZtZXNzIiwicG9ydCI6IjE4MDAwIiwicHMiOiLwn4e68J+HuDAzIHwg4pqhVGVsZWdyYW0gPSB0Lm1lL2V4X3Byb3hpZXMiLCJzbmkiOiJiajFhYTJ6eWp4eWFteXVrLnYuM2Rucy52aXAiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=",
-      "name": "Hope_Net",
-      "source": "Hope_Net",
-      "date": "2026-12-06T11:17:42.958Z"
-    },
-    {
-      "url": "ss://Y2hhY2hhMjAtaWV0Zjphc2QxMjM0NTY=@103.149.182.79:8388#%F0%9F%87%AE%F0%9F%87%B705%20%7C%20%E2%9A%A1Telegram%20%3D%20t.me%2Fex_proxies",
-      "name": "Hope_Net",
-      "source": "Hope_Net",
-      "date": "2026-12-06T11:17:42.958Z"
-    },
-    {
-      "url": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.174:8080#%F0%9F%87%AC%F0%9F%87%A701%20%7C%20%E2%9A%A1Telegram%20%3D%20t.me%2Fex_proxies",
-      "name": "Hope_Net",
-      "source": "Hope_Net",
-      "date": "2026-12-06T11:17:42.958Z"
-    },
-    {
-      "url": "ss://Y2hhY2hhMjAtaWV0Zjphc2QxMjM0NTY@103.36.91.32:8388#%F0%9F%87%B8%F0%9F%87%AC06%20%7C%20%E2%9A%A1Telegram%20%3D%20t.me%2Fex_proxies",
-      "name": "Hope_Net",
-      "source": "Hope_Net",
-      "date": "2026-12-06T11:17:42.958Z"
-    },
-    {
-      "url": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp2MWMtaTVTU0ZYUDhuNGcxV2JjMEw5Z1g4Mng1TzJRYQ==@dns24.m3hrzd.ir:8044",
-      "name": "Hope_Net",
-      "source": "Hope_Net",
-      "date": "2026-12-06T11:17:42.958Z"
-    },
-    {
-      "url": "vmess://eyJhZGQiOiI2Ny4yMjAuODUuNDYiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IjY3LjIyMC44NS40NiIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxODAwMCIsInBzIjoiIiwic2N5IjoiYXV0byIsInNuaSI6IjY3LjIyMC44NS40NiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==",
-      "name": "Hope_Net",
-      "source": "Hope_Net",
-      "date": "2026-12-06T11:17:42.958Z"
-    },
-    {
-      "url": "vmess://eyJhZGQiOiI2Ny4yMjAuOTUuMyIsImFpZCI6MCwiaG9zdCI6IiIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOjE4MDAwLCJwcyI6IiIsInNjeSI6ImF1dG8iLCJzbmkiOiJsZWFybi5oZWFsdGhjYXJlam9ic2h1YmVuaGFuY2VtZWRpY2FscHJvZmVzc2lvbmFsc2tpbGxzdG9kYXkuY29tIiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9",
-      "name": "Hope_Net",
-      "source": "Hope_Net",
-      "date": "2026-12-06T11:17:42.958Z"
-    },
-    {
-      "url": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@156.146.38.168:443",
-      "name": "Hope_Net",
-      "source": "Hope_Net",
-      "date": "2026-12-06T11:17:42.958Z"
-    },
-    {
-      "url": "vmess://eyJhZGQiOiIzOC4xMTAuMS4yNDYiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxODAwMCIsInBzIjoiIiwic2N5IjoiYXV0byIsInNuaSI6IjM4LjExMC4xLjI0NiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==",
-      "name": "Hope_Net",
-      "source": "Hope_Net",
-      "date": "2026-12-06T11:17:42.958Z"
-    },
-    {
-      "url": "vmess://eyJhZGQiOiI4NC4xNy40MS4yIiwiYWlkIjowLCJob3N0IjoiYmoxYWEyenlqeHlhbXl1ay52LjNkbnMudmlwIiwiaWQiOiJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCJuYW1lIjoiVVMiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiL3dzLXZtZXNzIiwicG9ydCI6MTgwMDAsInBzIjoiIiwic2N5IjoiYXV0byIsInNuaSI6ImJqMWFhMnp5anh5YW15dWsudiUzZG5zLnZpcCIsInRscyI6Im5vbmUiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=",
       "name": "Hope_Net",
       "source": "Hope_Net",
       "date": "2026-12-06T11:17:42.958Z"
