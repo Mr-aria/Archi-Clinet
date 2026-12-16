@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-16T00:46:43.008Z",
-  "count": 3464,
+  "updated": "2026-12-16T06:45:40.492Z",
+  "count": 3466,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=olive.brenktech.com&port=8443&secret=ee4221a81a2d7e2b542772a118adcd18e96f6c6976652e6272656e6b746563682e636f6d",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-16T06:45:31.701Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=horizonbirch.brenktech.com&port=8443&secret=ee4221a81a2d7e2b542772a118adcd18e9686f72697a6f6e62697263682e6272656e6b746563682e636f6d",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-16T06:45:31.701Z"
+    },
     {
       "url": "https://t.me/proxy?server=OVH.goalir.co.uk&port=443&secret=iORid5lJ237IiBMGYMQMdw==",
       "name": "v2ryNG01",
