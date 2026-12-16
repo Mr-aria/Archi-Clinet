@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-16T16:16:54.281Z",
+  "updated": "2026-12-16T16:31:48.957Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.135.85.11:22222?encryption=none&security=none&type=tcp#(S101",
+      "name": "PrivateVPNs",
+      "source": "PrivateVPNs",
+      "date": "2026-12-16T16:31:44.663Z"
+    },
     {
       "url": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.83.209.106:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%40V2ray_Alpha%F0%9F%8F%93%207",
       "name": "V2ray_Alpha",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "ss://OTk0YzkxZGQtYjI4Mi00YzI1LWEwYzUtYWY3NmI0ODBjMDgwOg==@66.235.200.1:443#@Hope_Net",
-      "name": "Hope_Net",
-      "source": "Hope_Net",
-      "date": "2026-12-06T11:17:42.958Z"
-    },
-    {
-      "url": "vless://b5fdfbbf-9739-4802-98f8-46e6d8be5fc8@185.146.173.95:2095?path=/&security=none&encryption=none&host=V2ray-_-_-_-_-_-ShhProxy.TelegramChannelJoinBede.com.&type=ws#@Hope_Net-join-us-on-Telegram",
       "name": "Hope_Net",
       "source": "Hope_Net",
       "date": "2026-12-06T11:17:42.958Z"
