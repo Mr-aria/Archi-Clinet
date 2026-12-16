@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-16T16:45:39.928Z",
-  "count": 3480,
+  "updated": "2026-12-16T17:01:50.768Z",
+  "count": 3481,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=62.60.184.63&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+      "name": "iRoProxy",
+      "source": "iRoProxy",
+      "date": "2026-12-16T17:01:28.797Z"
+    },
     {
       "url": "https://t.me/proxy?server=amber.dornavolt.com&port=8443&secret=ee3594e6131ded81a08d2db4656f796555616d6265722e646f726e61766f6c742e636f6d",
       "name": "ProxyMTProto",
