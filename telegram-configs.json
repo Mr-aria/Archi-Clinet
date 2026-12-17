@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-17T11:00:42.074Z",
+  "updated": "2026-12-17T11:01:43.241Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.37.177.182:22222?encryption=none&security=none&type=tcp#(S103",
+      "name": "PrivateVPNs",
+      "source": "PrivateVPNs",
+      "date": "2026-12-17T11:01:40.181Z"
+    },
     {
       "url": "vmess://5c040f1d-45db-43bd-8d46-e4950e433735@158.173.197.15:11371?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp#%F0%9F%94%BA31@oneclickvpnkeys",
       "name": "oneclickvpnkeys",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://36644091-0cec-47fe-9955-97c3f424baf7@all191.allenshop66245.ir:443?security=reality&encryption=none&pbk=YRKpNLfduSsOl3l-CCUkhZDEjvcKytnuELqnWjLZI1M&headerType=none&fp=firefox&type=tcp&sni=play.google.com&sid=98fa0b00d09419f7#%FREE_VPN02%20%F0%9F%9B%B8",
-      "name": "free_vpn02",
-      "source": "free_vpn02",
-      "date": "2026-12-06T11:31:33.689Z"
-    },
-    {
-      "url": "vless://c50b50c9-6868-4231-859a-691da85a2e60@TakeHost-Ger.ShaKhle.ir:22000?security=reality&encryption=none&pbk=xLCgdUiKeBpYK3YsT96d81yuhFuVgUeANbVeiQACRWw&headerType=none&fp=firefox&type=tcp&sni=www.yahoo.com#%FREE_VPN02%20%E2%98%82%EF%B8%8F",
       "name": "free_vpn02",
       "source": "free_vpn02",
       "date": "2026-12-06T11:31:33.689Z"
