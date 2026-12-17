@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-17T02:16:39.467Z",
+  "updated": "2026-12-17T03:46:34.879Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@207.210.125.36:19999#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-17T03:46:32.144Z"
+    },
     {
       "url": "trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?fp=chrome&security=tls&sni=hk.catxstar.com&type=tcp#",
       "name": "Farah_VPN",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://f656c4b9-54dc-44cc-a142-e242ce687e56@78.159.250.83:443?security=tls&encryption=none&insecure=0&headerType=none&fp=firefox&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=dualarrow.net#@ICV2RAY",
-      "name": "icv2ray",
-      "source": "icv2ray",
-      "date": "2026-12-06T11:17:59.362Z"
-    },
-    {
-      "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@193.108.117.111:19999#@ICV2RAY",
       "name": "icv2ray",
       "source": "icv2ray",
       "date": "2026-12-06T11:17:59.362Z"
