@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-17T16:30:57.067Z",
-  "count": 3527,
+  "updated": "2026-12-17T16:45:42.011Z",
+  "count": 3529,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=amber.dornavolt.com&port=8443&secret=eeacef3237ee0e341cde2b41542daced31616d6265722e646f726e61766f6c742e636f6d",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-17T16:45:31.008Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=autumn.dornavolt.com&port=8443&secret=eeacef3237ee0e341cde2b41542daced31617574756d6e2e646f726e61766f6c742e636f6d",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-17T16:45:31.008Z"
+    },
     {
       "url": "https://t.me/proxy?server=107.181.112.81&port=32000&secret=DDEEAAA0E0E0EAEDDE0EDDCAAAAAAAAA",
       "name": "oneclickvpnkeys",
