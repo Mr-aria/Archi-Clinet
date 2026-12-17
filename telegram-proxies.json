@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-17T18:47:17.859Z",
-  "count": 3533,
+  "updated": "2026-12-17T19:45:40.497Z",
+  "count": 3535,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=anchorpolar.brenktech.com&port=8443&secret=ee801b67c6a7ac77c031e32ba25b838100616e63686f72706f6c61722e6272656e6b746563682e636f6d",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-17T19:45:31.478Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=apple.brenktech.com&port=8443&secret=ee801b67c6a7ac77c031e32ba25b8381006170706c652e6272656e6b746563682e636f6d",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-17T19:45:31.478Z"
+    },
     {
       "url": "https://t.me/proxy?server=176.97.209.197&port=8880&secret=eefed350789f1f1ae577f208f3cfb566cf736e6170702e6972",
       "name": "v2ryNG01",
