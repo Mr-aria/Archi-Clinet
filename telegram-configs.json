@@ -1,7 +1,61 @@
 {
-  "updated": "2026-12-17T09:15:41.700Z",
+  "updated": "2026-12-17T09:46:44.175Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vmess://eyJhZGQiOiIxNTguMTczLjE5OC44IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoiQFYycmF5X0FscGhh8J+Hp/Cfh7wgMSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2026-12-17T09:46:40.867Z"
+    },
+    {
+      "url": "vmess://eyJhZGQiOiI4Ny44Ni4yMTAuMTUiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMTM3MSIsInBzIjoiQFYycmF5X0FscGhh8J+Hp/Cfh7wgMyIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2026-12-17T09:46:40.867Z"
+    },
+    {
+      "url": "vmess://eyJhZGQiOiIyMTcuMjE2LjI0My44IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoiQFYycmF5X0FscGhh8J+Hp/Cfh7wgNSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2026-12-17T09:46:40.867Z"
+    },
+    {
+      "url": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@158.173.199.16:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%40V2ray_Alpha%F0%9F%87%A7%F0%9F%87%BC%206",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2026-12-17T09:46:40.867Z"
+    },
+    {
+      "url": "vmess://eyJhZGQiOiIyMTcuMjE2LjI0Mi42IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTEzNzEiLCJwcyI6IkBWMnJheV9BbHBoYfCfh6fwn4e8IDciLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2026-12-17T09:46:40.867Z"
+    },
+    {
+      "url": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.242.31.115:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%40V2ray_Alpha%F0%9F%87%A7%F0%9F%87%BC%208",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2026-12-17T09:46:40.867Z"
+    },
+    {
+      "url": "vmess://eyJhZGQiOiIxNTguMTczLjE5OS4xNSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjExMzcxIiwicHMiOiJAVjJyYXlfQWxwaGHwn4en8J+HvCA5Iiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2026-12-17T09:46:40.867Z"
+    },
+    {
+      "url": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@158.173.199.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%40V2ray_Alpha%F0%9F%87%A7%F0%9F%87%BC%2011",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2026-12-17T09:46:40.867Z"
+    },
+    {
+      "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.95.224.9:19999#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-17T09:46:39.065Z"
+    },
     {
       "url": "vmess://eyJhZGQiOiIzOC45MS4xMDcuNDkiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6Ii8/VGVsZWdyYW0tLS1QTEFOQl9ORVQtLS1QTEFOQl9ORVQtLS1QTEFOQl9ORVQtLS1QTEFOQl9ORVQiLCJpZCI6ImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTgwMDAiLCJwcyI6IvCfh7rwn4e4QEZyZWFrQ29uZmlnIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==",
       "name": "freakconfig",
@@ -29947,60 +30001,6 @@
       "name": "oneclickvpnkeys",
       "source": "oneclickvpnkeys",
       "date": "2026-12-06T11:18:07.793Z"
-    },
-    {
-      "url": "vless://62713f49-9138-410b-b249-7a53c843c5d2@baza221.wba-pn.ru:443?encryption=none&fp=ios&path=%2F&security=tls&sni=baza221.wba-pn.ru&type=ws#%F0%9F%9B%9C69@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-12-06T11:18:07.793Z"
-    },
-    {
-      "url": "vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@3146e2t.es15.h1clayd.shop:443?encryption=none&fp=&pbk=tx_8il-BpG2V95ihFGQfIZPO3rAd3sq51O-hSIgEa04&security=reality&sid=3989d4c92a195470&sni=3146e2t.es15.h1clayd.shop&type=tcp#%F0%9F%9B%9C70@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-12-06T11:18:07.793Z"
-    },
-    {
-      "url": "vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@148.135.208.244:24470?encryption=none&fp=&mode=auto&path=%2F64158ab9af49&pbk=CvKoVpvx4NDm2gA2IyDMLZDCOosFw37kaA-uuux_niw&security=reality&sid=6fceec6035ada499&sni=00253ex.pl11.h1clayd.shop&type=xhttp#%F0%9F%9B%9C71@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-12-06T11:18:07.793Z"
-    },
-    {
-      "url": "vless://7f2f9402-2d4d-485f-872a-381a6ef28d57@subgift3.gcorecdn.com:443?encryption=mlkem768x25519plus.native.0rtt.qPh_KWjm9t90dKrWCj9WMQkZFpVdL7vGFcetJZwNAg4&flow=xtls-rprx-vision&host=subgift3.gcorecdn.com&path=%2Ft.me-SubGift&security=tls&sni=subgift3.gcorecdn.com&type=ws#%F0%9F%9B%9C72@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-12-06T11:18:07.793Z"
-    },
-    {
-      "url": "vless://00000000-0000-0001-0000-000000000000@176.114.83.136:443?alpn=h2%2Chttp%2F1.1&encryption=none&fp=firefox&security=tls&sni=qmhqtjkrnwqriwdqek.fcloudservices.site&type=tcp#%F0%9F%9B%9C74@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-12-06T11:18:07.793Z"
-    },
-    {
-      "url": "vless://855c7aaa-e7d6-463e-971e-d36032744428@159.195.207.238:49313?encryption=none&security=none&type=tcp#%F0%9F%9F%A34@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-12-06T11:18:07.793Z"
-    },
-    {
-      "url": "vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@48.102.202.183:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=Dtr_Vep-C3_LsBDGgwZ9sfBfpWcUp_SwMB_fnya5IDo&security=reality&sid=5167e6149ceb3334&sni=lesson178.schoolpizorbz.xyz&type=tcp#%F0%9F%9A%A63@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-12-06T11:18:07.792Z"
-    },
-    {
-      "url": "vless://8a8f65ab-e50c-4003-a05a-f4767166e334@194.122.84.19:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=N7-8gTvGWReIhj4nqtXxgHQ_PvfGVKpKcfnTSP1mtD0&security=reality&sid=ef66e2273a19a678&sni=frfr.nursatkurylys.kz&type=tcp#%F0%9F%9A%A64@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-12-06T11:18:07.792Z"
-    },
-    {
-      "url": "vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@31.77.9.90:443?encryption=none&fp=&mode=auto&path=%2F01bd7d73e1&pbk=jsP0g9RSeZmiSu7u9uIJ2D8RLi0yAzz8AlZNte9SOkk&security=reality&sid=d115b28714b7f1c6&sni=lesson134.schoolpizorbz.xyz&type=xhttp#%F0%9F%9A%A65@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-12-06T11:18:07.792Z"
     }
   ]
 }
