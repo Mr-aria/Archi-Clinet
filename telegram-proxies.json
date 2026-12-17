@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-17T08:45:40.452Z",
-  "count": 3507,
+  "updated": "2026-12-17T10:01:42.961Z",
+  "count": 3508,
   "proxies": [
+    {
+      "url": "tg://proxy?server=www.gaallery.garden&port=44300&secret=iORid5lJ237IiBMGYMQMdw==",
+      "name": "MyPoroxy",
+      "source": "MyPoroxy",
+      "date": "2026-12-17T10:01:32.288Z"
+    },
     {
       "url": "https://t.me/proxy?server=galaxy.valencaroast.com&port=8443&secret=ee18d6f7408c9eaba7ad56afaa88c4de0c67616c6178792e76616c656e6361726f6173742e636f6d",
       "name": "ProxyMTProto",
