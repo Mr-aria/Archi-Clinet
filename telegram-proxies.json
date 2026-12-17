@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-17T18:45:52.148Z",
-  "count": 3532,
+  "updated": "2026-12-17T18:47:17.859Z",
+  "count": 3533,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=176.97.209.197&port=8880&secret=eefed350789f1f1ae577f208f3cfb566cf736e6170702e6972",
+      "name": "v2ryNG01",
+      "source": "v2ryNG01",
+      "date": "2026-12-17T18:46:57.785Z"
+    },
     {
       "url": "https://t.me/proxy?server=azure.valencaroast.com&port=8443&secret=ee18d6f7408c9eaba7ad56afaa88c4de0c617a7572652e76616c656e6361726f6173742e636f6d",
       "name": "ProxyMTProto",
