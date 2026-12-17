@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-17T16:45:42.011Z",
-  "count": 3529,
+  "updated": "2026-12-17T16:47:04.465Z",
+  "count": 3530,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=T.goalir.co.uk&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "v2ryNG01",
+      "source": "v2ryNG01",
+      "date": "2026-12-17T16:46:42.182Z"
+    },
     {
       "url": "https://t.me/proxy?server=amber.dornavolt.com&port=8443&secret=eeacef3237ee0e341cde2b41542daced31616d6265722e646f726e61766f6c742e636f6d",
       "name": "ProxyMTProto",
