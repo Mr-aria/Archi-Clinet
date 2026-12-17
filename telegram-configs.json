@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-17T19:47:11.375Z",
+  "updated": "2026-12-17T20:02:04.803Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.37.156.214:22222?encryption=none&security=none&type=tcp#(S104",
+      "name": "PrivateVPNs",
+      "source": "PrivateVPNs",
+      "date": "2026-12-17T20:02:02.483Z"
+    },
     {
       "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@82.22.99.9:19999#",
       "name": "Farah_VPN",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@3.70.132.223:443#Telegram%20%40mtmvpn%20",
-      "name": "proxy_mtm",
-      "source": "proxy_mtm",
-      "date": "2026-12-06T11:33:03.597Z"
-    },
-    {
-      "url": "vless://9df9ee1a-0671-4c6c-93c7-65598fb946f7@157.22.193.80:443?security=reality&encryption=none&pbk=sp8yaJOw3cG4j0m7rZ_63o8yROUN50HuT7n2J_JIYws&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=rusamicro7c.richhoodfoc.com&sid=3ec4bb9795099140#Telegram%20%40mtmvpn%20",
       "name": "proxy_mtm",
       "source": "proxy_mtm",
       "date": "2026-12-06T11:33:03.597Z"
