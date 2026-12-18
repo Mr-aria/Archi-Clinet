@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-17T20:45:33.175Z",
-  "count": 3539,
+  "updated": "2026-12-18T06:16:39.734Z",
+  "count": 3540,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=85.133.219.43&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-18T06:16:31.280Z"
+    },
     {
       "url": "https://t.me/proxy?server=62.60.223.20&port=8080&secret=EERighJJvXrFGRMCIMJdCQ",
       "name": "ProxyMTProto",
