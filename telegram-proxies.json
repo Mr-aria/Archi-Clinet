@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-18T19:30:55.168Z",
-  "count": 3590,
+  "updated": "2026-12-18T19:45:42.895Z",
+  "count": 3591,
   "proxies": [
+    {
+      "url": "tg://proxy?server=ir-www.webmastering.info&port=5500&secret=iORid5lJ237IiBMGYMQMdw==",
+      "name": "MyPoroxy",
+      "source": "MyPoroxy",
+      "date": "2026-12-18T19:45:36.298Z"
+    },
     {
       "url": "https://t.me/proxy?server=ditst.goalir.co.uk&port=8080&secret=010010111001011101001w",
       "name": "v2ryNG01",
