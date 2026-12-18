@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-18T08:00:40.446Z",
-  "count": 3553,
+  "updated": "2026-12-18T08:16:49.765Z",
+  "count": 3554,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=85.133.219.44&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-18T08:16:41.953Z"
+    },
     {
       "url": "https://t.me/proxy?server=85.133.199.194&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
       "name": "free_netplus",
