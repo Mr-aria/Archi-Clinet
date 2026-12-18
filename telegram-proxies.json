@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-18T18:31:04.156Z",
-  "count": 3589,
+  "updated": "2026-12-18T19:30:55.168Z",
+  "count": 3590,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=ditst.goalir.co.uk&port=8080&secret=010010111001011101001w",
+      "name": "v2ryNG01",
+      "source": "v2ryNG01",
+      "date": "2026-12-18T19:30:33.340Z"
+    },
     {
       "url": "https://t.me/proxy?server=85.133.199.130&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
       "name": "free_netplus",
