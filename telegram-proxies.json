@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-18T14:00:44.134Z",
-  "count": 3571,
+  "updated": "2026-12-18T16:16:50.850Z",
+  "count": 3574,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=62.60.223.30&port=8080&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-18T16:16:32.424Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=62.60.223.35&port=8080&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-18T16:16:32.424Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=85.133.196.65&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-18T16:16:32.424Z"
+    },
     {
       "url": "https://t.me/proxy?server=id.goalir.co.uk&port=443&secret=010010111001011101001w",
       "name": "v2ryNG01",
