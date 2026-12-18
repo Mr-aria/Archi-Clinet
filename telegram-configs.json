@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-18T19:16:48.495Z",
+  "updated": "2026-12-18T19:30:50.113Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.54:2999#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-18T19:30:40.683Z"
+    },
     {
       "url": "vless://1faf34a0-4182-73c4-9db7-545d5ed49723@xjg4zfya30.nextcloud.slowcozy.app:443?security=reality&encryption=none&pbk=gCKnSh8NVHxZ9G1H6yJk2V8c1PgsKe69JM1kT9l0GlQ&host=%2F%3FTelegram---mehrosaboran&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=usw.org&sid=3c49#%40mehrosaboran",
       "name": "mehrosaboran",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://33039dbe-8889-42f1-9aeb-ecfbfa2a1640@104.18.32.69:2086?path=%2F%3Fed%3D2560&security=none&encryption=none&host=21tg.459tj345.workers.dev&type=ws#%40V2rayNG3",
-      "name": "V2rayNG3",
-      "source": "V2rayNG3",
-      "date": "2026-12-06T11:47:47.936Z"
-    },
-    {
-      "url": "vless://33039dbe-8889-42f1-9aeb-ecfbfa2a1640@104.18.32.69:2095?path=%2F%3Fed%3D2560&security=none&encryption=none&host=21tg.459tj345.workers.dev&type=ws#%40V2rayNG3",
       "name": "V2rayNG3",
       "source": "V2rayNG3",
       "date": "2026-12-06T11:47:47.936Z"
