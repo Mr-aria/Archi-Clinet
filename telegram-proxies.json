@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-18T18:01:58.905Z",
-  "count": 3584,
+  "updated": "2026-12-18T18:16:55.082Z",
+  "count": 3586,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=85.133.196.80&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-18T18:16:32.626Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=85.133.196.75&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-18T18:16:32.625Z"
+    },
     {
       "url": "https://t.me/proxy?server=148.230.71.12&port=18443&secret=0c9459c796a3fad2b435b83bbeff7422",
       "name": "oneclickvpnkeys",
