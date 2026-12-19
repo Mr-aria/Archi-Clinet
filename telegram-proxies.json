@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-19T15:31:58.900Z",
-  "count": 3608,
+  "updated": "2026-12-19T16:16:45.408Z",
+  "count": 3609,
   "proxies": [
+    {
+      "url": "tg://proxy?server=5.222.111.234&port=44300&secret=iORid5lJ237IiBMGYMQMdw==",
+      "name": "MyPoroxy",
+      "source": "MyPoroxy",
+      "date": "2026-12-19T16:16:31.526Z"
+    },
     {
       "url": "https://t.me/proxy?server=T.goalir.co.uk&port=8080&secret=104462821249bd7ac519130220c25d09",
       "name": "v2ryNG01",
