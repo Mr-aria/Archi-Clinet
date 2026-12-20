@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-20T20:01:54.399Z",
-  "count": 3659,
+  "updated": "2026-12-20T20:30:36.120Z",
+  "count": 3661,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=62.60.223.55&port=8080&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-20T20:30:28.781Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=62.60.223.60&port=8080&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-20T20:30:28.781Z"
+    },
     {
       "url": "https://t.me/proxy?server=37.27.150.218&port=8443&secret=NICETOMEETYOUAAAAAAAAA==",
       "name": "v2ryNG01",
