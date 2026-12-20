@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-20T08:00:34.371Z",
-  "count": 3624,
+  "updated": "2026-12-20T08:30:33.621Z",
+  "count": 3627,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=45.94.31.200&port=443&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-20T08:30:29.249Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=river.ostrelcraft.com&port=443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a172697665722e6f737472656c63726166742e636f6d",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-20T08:30:29.249Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=pinelake.paperteapot.com&port=8443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a170696e656c616b652e7061706572746561706f742e636f6d",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-20T08:30:29.249Z"
+    },
     {
       "url": "https://t.me/proxy?server=gingerpetal.brenktech.com&port=8443&secret=ee01cb705ac16af09f9f3589641fa0560467696e676572706574616c2e6272656e6b746563682e636f6d",
       "name": "ProxyMTProto",
