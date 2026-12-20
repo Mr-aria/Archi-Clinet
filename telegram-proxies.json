@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-20T08:30:33.621Z",
-  "count": 3627,
+  "updated": "2026-12-20T10:00:38.009Z",
+  "count": 3629,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=cherrystone.valencaroast.com&port=8443&secret=ee28ad95997c54e65abe7daf6b0fc9698863686572727973746f6e652e76616c656e6361726f6173742e636f6d",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-20T10:00:30.217Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=gingerfern.valencaroast.com&port=8443&secret=ee28ad95997c54e65abe7daf6b0fc9698867696e6765726665726e2e76616c656e6361726f6173742e636f6d",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-20T10:00:30.217Z"
+    },
     {
       "url": "https://t.me/proxy?server=45.94.31.200&port=443&secret=EERighJJvXrFGRMCIMJdCQ",
       "name": "ProxyMTProto",
