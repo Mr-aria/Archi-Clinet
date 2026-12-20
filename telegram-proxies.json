@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-20T13:31:56.330Z",
-  "count": 3633,
+  "updated": "2026-12-20T14:00:42.557Z",
+  "count": 3635,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=www.tgda.best&port=443&secret=ee03744a1a378ea98bbaa8d388b30332727777772e746764612e62657374",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-20T14:00:29.847Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=www.zone51.website&port=443&secret=ee3c3e7fd2980e2b3c5d8ffaf8bf4caffa7777772e7a6f6e6535312e77656273697465",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-20T14:00:29.847Z"
+    },
     {
       "url": "https://t.me/proxy?server=2.31.245.59&port=8880&secret=NICETOMEETYOUAAAAAAAAA==",
       "name": "v2ryNG01",
