@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-21T14:00:44.226Z",
-  "count": 3701,
+  "updated": "2026-12-21T15:16:43.929Z",
+  "count": 3702,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=myweb.mangom-kangom.info.&port=443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+      "name": "MyPoroxy",
+      "source": "MyPoroxy",
+      "date": "2026-12-21T15:16:33.350Z"
+    },
     {
       "url": "https://t.me/proxy?server=birch.valencaroast.com&port=8443&secret=eea8652a7b4f9ab0f8cc63e41736465f0f62697263682e76616c656e6361726f6173742e636f6d",
       "name": "ProxyMTProto",
