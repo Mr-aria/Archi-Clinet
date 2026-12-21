@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-21T10:00:35.701Z",
-  "count": 3691,
+  "updated": "2026-12-21T11:00:37.402Z",
+  "count": 3693,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=river.dornavolt.com&port=8443&secret=eef068e3028ec88e7423fef36af345dd5772697665722e646f726e61766f6c742e636f6d",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-21T11:00:29.778Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=lotusrose.dornavolt.com&port=8443&secret=eef068e3028ec88e7423fef36af345dd576c6f747573726f73652e646f726e61766f6c742e636f6d",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-21T11:00:29.778Z"
+    },
     {
       "url": "https://t.me/proxy?server=www.afusbansdkfi.info.&port=8081&secret=EERighJJvXrFGRMCIMJdCQ",
       "name": "ProxyMTProto",
