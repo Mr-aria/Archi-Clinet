@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-22T16:00:40.539Z",
+  "updated": "2026-12-22T16:15:38.296Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.134.85.193:22222?encryption=none&security=none&type=tcp#(S101",
+      "name": "PrivateVPNs",
+      "source": "PrivateVPNs",
+      "date": "2026-12-22T16:15:35.498Z"
+    },
     {
       "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.63:19999#",
       "name": "Farah_VPN",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://37c7d34e-5a84-42e5-bd1f-88c5452c21af@48.103.203.13:20443?security=reality&encryption=none&pbk=lXrqRfJ5ZvhpST2GUvhLLAGTaAkIQqV-4qLYuO9620E&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=plh.rawivpn.com&sid=b3acdce4e71e4082#%40V2ray_Alpha%F0%9F%8F%96%EF%B8%8F%203",
-      "name": "V2ray_Alpha",
-      "source": "V2ray_Alpha",
-      "date": "2026-12-06T13:30:34.129Z"
-    },
-    {
-      "url": "vless://1b7ee703-fa08-4305-8469-ae3e30e61e44@176.108.245.73:443?security=reality&encryption=none&pbk=_qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ&headerType=none&fp=qq&type=tcp&flow=xtls-rprx-vision&sni=pawuk.belka.tv&sid=a9dc98a7dc87a7dc#%40V2ray_Alpha%F0%9F%8F%96%EF%B8%8F%204",
       "name": "V2ray_Alpha",
       "source": "V2ray_Alpha",
       "date": "2026-12-06T13:30:34.129Z"
