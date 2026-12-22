@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-22T14:45:35.647Z",
-  "count": 3718,
+  "updated": "2026-12-22T15:46:49.323Z",
+  "count": 3719,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=tg.veter-vpn.click&port=443&secret=83e8079788d28caf7f76b88e295ba451",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-22T15:46:31.842Z"
+    },
     {
       "url": "https://t.me/proxy?server=cdn.donttouchmeon.com&port=2053&secret=ee73e27ec7015b3362e0912f9fdf25db4463646e2e646f6e74746f7563686d656f6e2e636f6d",
       "name": "ProxyMTProto",
