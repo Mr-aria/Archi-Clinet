@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-22T04:45:35.673Z",
-  "count": 3707,
+  "updated": "2026-12-22T06:15:35.373Z",
+  "count": 3708,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=pr.6ml.ir&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-22T06:15:29.082Z"
+    },
     {
       "url": "https://t.me/proxy?server=aurora.brenktech.com&port=8443&secret=eeef8977bfcab84465b324fadc0fd99bd86175726f72612e6272656e6b746563682e636f6d",
       "name": "ProxyMTProto",
