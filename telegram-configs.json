@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-22T16:15:38.296Z",
+  "updated": "2026-12-22T16:30:40.890Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.197.18:19999#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-22T16:30:37.083Z"
+    },
+    {
+      "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.198:19999#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-22T16:30:37.083Z"
+    },
     {
       "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.134.85.193:22222?encryption=none&security=none&type=tcp#(S101",
       "name": "PrivateVPNs",
@@ -29986,18 +29998,6 @@
     },
     {
       "url": "vless://8bc569d4-ecad-4e0a-adda-4aabf731e1b0@147.45.210.139:443?security=reality&encryption=none&pbk=wfp4jyEksrozyS739zqIsNXySoqeEVtaQlVmeNeLp28&headerType=none&type=tcp&sni=dl-cdn.alpinelinux.org#%40V2ray_Alpha%F0%9F%8F%96%EF%B8%8F%201",
-      "name": "V2ray_Alpha",
-      "source": "V2ray_Alpha",
-      "date": "2026-12-06T13:30:34.129Z"
-    },
-    {
-      "url": "trojan://86b37665aed94eb0e1673363e9ea4b6b@77.216.141.104:2083?security=tls&alpn=h2%2Chttp%2F1.1&insecure=0&headerType=none&fp=firefox&type=tcp&allowInsecure=0&sni=v2.bitfabric.cam#%40V2ray_Alpha%F0%9F%8F%96%EF%B8%8F%202",
-      "name": "V2ray_Alpha",
-      "source": "V2ray_Alpha",
-      "date": "2026-12-06T13:30:34.129Z"
-    },
-    {
-      "url": "vless://37c7d34e-5a84-42e5-bd1f-88c5452c21af@48.103.203.13:20443?security=reality&encryption=none&pbk=lXrqRfJ5ZvhpST2GUvhLLAGTaAkIQqV-4qLYuO9620E&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=plh.rawivpn.com&sid=b3acdce4e71e4082#%40V2ray_Alpha%F0%9F%8F%96%EF%B8%8F%203",
       "name": "V2ray_Alpha",
       "source": "V2ray_Alpha",
       "date": "2026-12-06T13:30:34.129Z"
