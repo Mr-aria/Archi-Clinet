@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-22T18:31:58.083Z",
+  "updated": "2026-12-22T18:45:42.731Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@35.181.219.149:22222?encryption=none&security=none&type=tcp#(S103",
+      "name": "PrivateVPNs",
+      "source": "PrivateVPNs",
+      "date": "2026-12-22T18:45:40.153Z"
+    },
     {
       "url": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@40.27.216.61:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%8D%8991@oneclickvpnkeys",
       "name": "oneclickvpnkeys",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "ss://YWVzLTI1Ni1nY206a0RXdlhZWm9UQmNHa0M0@15.204.246.108:8881#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-06T17:01:39.025Z"
-    },
-    {
-      "url": "vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@89.40.0.183:443?&security=reality&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&sid=0b7a02ad3ef5b4e3&fp=firefox&sni=bdc5a0t.lt3.h1clayd.click&type=tcp&headerType=none&host=bdc5a0t.lt3.h1clayd.click&path=%2F#",
       "name": "Farah_VPN",
       "source": "Farah_VPN",
       "date": "2026-12-06T17:01:39.025Z"
