@@ -1,7 +1,115 @@
 {
-  "updated": "2026-12-23T09:50:56.591Z",
+  "updated": "2026-12-23T10:45:35.237Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@62.41.37.7:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%94%B631@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-23T10:45:34.835Z"
+    },
+    {
+      "url": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@138.199.55.233:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%94%B633@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-23T10:45:34.835Z"
+    },
+    {
+      "url": "vmess://5c040f1d-45db-43bd-8d46-e4950e433735@62.93.166.174:1270?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp#%F0%9F%94%B634@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-23T10:45:34.835Z"
+    },
+    {
+      "url": "vless://3950b45e-740d-4dca-ac95-505ec8534592@45.90.59.15:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY&security=reality&sid=19253fae84102271&sni=www.cloudflare.com&type=tcp#%F0%9F%94%B637@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-23T10:45:34.835Z"
+    },
+    {
+      "url": "hysteria2://f6808c61-2b23-4285-aec6-9bb2f74dc6dd@92.42.102.225:443/?insecure=1&sni=fn.acekai.ru#%F0%9F%94%B638@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-23T10:45:34.835Z"
+    },
+    {
+      "url": "vless://2fdf0aa3-2133-471b-a20e-c1abcf3fee74@3635cct.nl20.h1clayd.shop:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=3NaCOBUb50z09hFJyI2X3RyW-FNEiC2PDxP8BssY-2c&security=reality&sid=ba451acdec853fb8&sni=3635cct.nl20.h1clayd.shop&type=tcp#%F0%9F%94%B639@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-23T10:45:34.835Z"
+    },
+    {
+      "url": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@172.99.189.151:8443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=adfstat.yandex.ru&type=tcp#%F0%9F%94%B640@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-23T10:45:34.835Z"
+    },
+    {
+      "url": "vless://3716f057-f2d3-4924-8998-7a5729af7304@81.90.17.116:777?encryption=none&fp=&pbk=gZOtLZfYWKRYVhsOy4Ks9-mxZRxRyQ3BTpSUOsKafyU&security=reality&sid=8a0cce76&sni=it.nvidia.com&type=grpc#%F0%9F%94%B641@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-23T10:45:34.835Z"
+    },
+    {
+      "url": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@172.99.189.98:8443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=adfstat.yandex.ru&type=tcp#%F0%9F%94%B642@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-23T10:45:34.835Z"
+    },
+    {
+      "url": "vless://43875cea-4940-4e9c-8362-b3858171968f@185.103.164.69:8010?alpn=h2&encryption=none&fp=chrome&host=ch3.skskks.top&mode=auto&path=%2Fxh&security=tls&sni=ch3.skskks.top&type=xhttp#%F0%9F%94%B644@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-23T10:45:34.835Z"
+    },
+    {
+      "url": "vless://f3fc37d0-262c-4545-bfb6-89905405ed14@13.143.241.13:4443?encryption=none&fp=&mode=auto&path=%2F&pbk=dY1BlEfqsT3LNPjCkXoPL81jXjR3Pw7x0d6V4J-_bzk&security=reality&sid=8c2a1950542261ea&sni=www.wikipedia.org&type=xhttp#%F0%9F%94%B645@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-23T10:45:34.835Z"
+    },
+    {
+      "url": "vless://5ccdd217-64b3-4db0-a469-670d591b5318@91.107.158.146:35619?security=reality&encryption=none&pbk=RmJBzxmE3hK4FHfXFVAs78hICID8axKhC8o0nN1nUng&headerType=none&fp=chrome&type=tcp&sni=play.google.com&sid=1b#%40V2rayng_Fast",
+      "name": "V2rayng_Fast",
+      "source": "V2rayng_Fast",
+      "date": "2026-12-23T10:45:33.664Z"
+    },
+    {
+      "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0%3D@142.202.49.109:19999#%40V2rayng_Fast",
+      "name": "V2rayng_Fast",
+      "source": "V2rayng_Fast",
+      "date": "2026-12-23T10:45:33.664Z"
+    },
+    {
+      "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0%3D@103.14.27.239:19999#%40V2rayng_Fast",
+      "name": "V2rayng_Fast",
+      "source": "V2rayng_Fast",
+      "date": "2026-12-23T10:45:33.664Z"
+    },
+    {
+      "url": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6S05scjhDZUFxTzFrTmlmeUlRMjVTazJabFFMWTRpb1pjZXBHMFBWNlc2Zz0%3D@54.217.35.119:443#%40V2rayng_Fast",
+      "name": "V2rayng_Fast",
+      "source": "V2rayng_Fast",
+      "date": "2026-12-23T10:45:33.664Z"
+    },
+    {
+      "url": "trojan://SvCfTrojanbcdd0a945ddc@[2606:4700:4408::ac40:9bd1",
+      "name": "V2rayng_Fast",
+      "source": "V2rayng_Fast",
+      "date": "2026-12-23T10:45:33.664Z"
+    },
+    {
+      "url": "trojan://SvCfTrojanbcdd0a945ddc@[2a06:98c1:3120::7",
+      "name": "V2rayng_Fast",
+      "source": "V2rayng_Fast",
+      "date": "2026-12-23T10:45:33.664Z"
+    },
+    {
+      "url": "vless://5ccdd217-64b3-4db0-a469-670d591b5318@91.107.158.146:35619?security=reality&encryption=none&pbk=RmJBzxmE3hK4FHfXFVAs78hICID8axKhC8o0nN1nUng&host=join%2Ftelegram%2F%40Filterboro&headerType=none&fp=chrome&spx=%2F5ad49032d6d765b&type=tcp&sni=play.google.com&sid=1b#%40V2rayng_Fast",
+      "name": "V2rayng_Fast",
+      "source": "V2rayng_Fast",
+      "date": "2026-12-23T10:45:33.664Z"
+    },
     {
       "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@51.200.92.76:22222?encryption=none&security=none&type=tcp#(S102",
       "name": "PrivateVPNs",
@@ -29893,114 +30001,6 @@
       "name": "Farah_VPN",
       "source": "Farah_VPN",
       "date": "2026-12-06T21:15:32.253Z"
-    },
-    {
-      "url": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTppam9Vd2Zkbmt6N21YNHBXZGtTcG1FaXhUWkN0MlRSbTFKRHI0QlNhQkFXa0x4WUdvWEJIWGFkRktZNUQ1WmZvVlR3cXN4NDZqQ21FVURuUVVpekpEWXJNN0I1YW5obnU=@23.230.52.119:42878#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-06T21:15:32.253Z"
-    },
-    {
-      "url": "trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=1&sni=hk.catxstar.com#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-06T21:15:32.253Z"
-    },
-    {
-      "url": "trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@43651efe.cf.877774.xyz:443?allowInsecure=1&sni=hkk-2-8hhh.ccc3cosmo.top&type=ws&host=hkk-2-8hhh.ccc3cosmo.top&path=/images#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-06T21:15:32.253Z"
-    },
-    {
-      "url": "trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@85.237.207.141:443?allowInsecure=1&sni=44-ml-2.ccc4vortex.top&type=ws&host=44-ml-2.ccc4vortex.top&path=/images#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-06T21:15:32.253Z"
-    },
-    {
-      "url": "trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@zhilegelian444.bpca2026.top:443?allowInsecure=1&sni=zhilegelian444.bpca2026.top&type=ws&host=zhilegelian444.bpca2026.top&path=/images#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-06T21:15:32.253Z"
-    },
-    {
-      "url": "trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@t2w2t2w2.bpca2026.top:443?allowInsecure=1&sni=t2w2t2w2.bpca2026.top&type=ws&host=t2w2t2w2.bpca2026.top&path=/images#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-06T21:15:32.253Z"
-    },
-    {
-      "url": "vless://cb42c4e1-bf58-4236-b2ca-80683b1f2562@47.77.239.41:443?sni=47.77.239.41&flow=xtls-rprx-vision&fp=chrome&security=tls#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-06T21:15:32.253Z"
-    },
-    {
-      "url": "vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@data.plumstatic.com:443?path=%2Fws%3Fed%23Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&encryption=none&type=ws&sni=data.plumstatic.com#",
-      "name": "V2ray_official",
-      "source": "V2ray_official",
-      "date": "2026-12-06T20:46:28.786Z"
-    },
-    {
-      "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.54:19999#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-06T20:45:33.471Z"
-    },
-    {
-      "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.99:19999#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-06T20:45:33.471Z"
-    },
-    {
-      "url": "vless://6cc745e3-4eb9-46c8-a4a1-85dee7b87edc@138.124.70.41:14430?sni=138.124.70.41&type=ws&host=138.124.70.41&path=/vless#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-06T20:45:33.471Z"
-    },
-    {
-      "url": "vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@8.6.112.86:8080?type=ws&host=free.nadun.store&path=/#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-06T20:45:33.471Z"
-    },
-    {
-      "url": "vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGZhXHVkODNjXHVkZGY4IEpvaW4rVGVsZWdyYW06QEZhcmFoX1ZQTiBcdWQ4M2NcdWRkZmFcdWQ4M2NcdWRkZjgiLCJhZGQiOiIxMjkuMTQ2Ljc3LjI0OCIsInBvcnQiOjM5NDk1LCJpZCI6ImY4MzZjNzM2LTg3ZmMtNGZkZS1hYWJjLTAwODU3ZWNkZmYzZSIsImFpZCI6MCwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwidHlwZSI6IiIsInRscyI6IiIsInBhdGgiOiIvY2N0djEzLm0zdTgiLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlfQ==",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-06T20:45:33.471Z"
-    },
-    {
-      "url": "ss://YWVzLTI1Ni1nY206MTIzNDU2@47.245.40.193:5555#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-06T20:45:33.471Z"
-    },
-    {
-      "url": "vless://59b0d30e-9b29-4fda-a35c-b2901ec32db7@45.144.234.157:14430?type=ws&host=45.144.234.157&path=/vless#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-06T20:45:33.471Z"
-    },
-    {
-      "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.81:19999#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-06T20:45:33.471Z"
-    },
-    {
-      "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.27:19999#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-06T20:45:33.471Z"
-    },
-    {
-      "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.36:19999#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-06T20:45:33.471Z"
     }
   ]
 }
