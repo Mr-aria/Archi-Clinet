@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-23T18:01:49.804Z",
+  "updated": "2026-12-23T18:16:52.409Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@3.10.41.235:22222?encryption=none&security=none&type=tcp#(S101",
+      "name": "PrivateVPNs",
+      "source": "PrivateVPNs",
+      "date": "2026-12-23T18:16:49.137Z"
+    },
     {
       "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.110.60.9:19999#",
       "name": "Farah_VPN",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "hysteria2://fdffdc6d-5e23-4e7f-9158-45f7a691a1ca@31.59.157.71:443/?sni=backup.medic-ml.ru#%F0%9F%95%B9%EF%B8%8F12@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-12-07T07:46:31.962Z"
-    },
-    {
-      "url": "vless://d6e9109b-582b-49f4-8e58-535520698b27@177.202.66.231:443?encryption=none&extra=%7B%22mode%22%3A%22auto%22%2C%22xmux%22%3A%7B%22maxConcurrency%22%3A%2216-32%22%2C%22hKeepAlivePeriod%22%3A30%2C%22hMaxRequestTimes%22%3A%22400-600%22%2C%22hMaxReusableSecs%22%3A%22600-900%22%7D%7D&fp=&host=dortmund.gosgenarchive.com&mode=auto&path=%2F&pbk=4ltYIatUJFFjrW8ZBDGLJaun0BnYIgxn-jmpmTEDGyc&security=reality&sni=dortmund.gosgenarchive.com&type=xhttp#%F0%9F%95%B9%EF%B8%8F13@oneclickvpnkeys",
       "name": "oneclickvpnkeys",
       "source": "oneclickvpnkeys",
       "date": "2026-12-07T07:46:31.962Z"
