@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-23T18:32:18.794Z",
+  "updated": "2026-12-23T18:46:51.953Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.37.47.220:22222?encryption=none&security=none&type=tcp#(S103",
+      "name": "PrivateVPNs",
+      "source": "PrivateVPNs",
+      "date": "2026-12-23T18:46:46.205Z"
+    },
     {
       "url": "vless://d3ef4b75-1bd6-4e0f-9c85-f30acd846006@194.77.69.247:443?security=tls&encryption=none&insecure=0&headerType=none&fp=firefox&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=de11.hagrid-connected.com#YFZ%20881%20%40Outline_Vpn",
       "name": "outline_vpn",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://a6730fb5-a88f-4e9d-992d-e11d19c370d9@150.251.143.236:8446?encryption=none&flow=xtls-rprx-vision&fp=&pbk=8UHlz5Ih6x8v2_3-d63cHDxI2HwoAbJIwOzNqunY9Uc&security=reality&sid=fbcbe39a1765a63d&sni=oxaeprivett.ru&type=tcp#%F0%9F%95%B9%EF%B8%8F9@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-12-07T07:46:31.962Z"
-    },
-    {
-      "url": "vless://d6e9109b-582b-49f4-8e58-535520698b27@perm.gosgenarchive.com:443?encryption=none&extra=%7B%22mode%22%3A%22auto%22%2C%22xmux%22%3A%7B%22maxConcurrency%22%3A%2216-32%22%2C%22hKeepAlivePeriod%22%3A30%2C%22hMaxRequestTimes%22%3A%22400-600%22%2C%22hMaxReusableSecs%22%3A%22600-900%22%7D%7D&fp=&host=perm.gosgenarchive.com&mode=auto&path=%2F&pbk=4ltYIatUJFFjrW8ZBDGLJaun0BnYIgxn-jmpmTEDGyc&security=reality&sni=perm.gosgenarchive.com&type=xhttp#%F0%9F%95%B9%EF%B8%8F10@oneclickvpnkeys",
       "name": "oneclickvpnkeys",
       "source": "oneclickvpnkeys",
       "date": "2026-12-07T07:46:31.962Z"
