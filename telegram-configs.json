@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-23T17:31:56.727Z",
+  "updated": "2026-12-23T18:01:49.804Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.110.60.9:19999#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-23T18:01:40.728Z"
+    },
+    {
+      "url": "vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@138.124.86.230:48115?sni=138-124-86-230.sslip.io&type=grpc&serviceName=138-124-86-230-sslip-io&fp=firefox&security=tls#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-23T18:01:40.728Z"
+    },
+    {
+      "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@167.17.64.22:19999#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-23T18:01:40.728Z"
+    },
     {
       "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@167.17.64.27:19999#",
       "name": "Farah_VPN",
@@ -29983,24 +30001,6 @@
       "name": "oneclickvpnkeys",
       "source": "oneclickvpnkeys",
       "date": "2026-12-07T07:46:31.962Z"
-    },
-    {
-      "url": "vless://9015f0bc-2053-4ca1-9b9b-a018b97b32d2@144.31.125.60:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=SVgtyuD9khylgHuB0treGekxVSHPOS-wPZTNHUf6zj8&security=reality&sid=85c86a9863&sni=www.intel.com&type=tcp#%F0%9F%95%B9%EF%B8%8F14@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-12-07T07:46:31.962Z"
-    },
-    {
-      "url": "vless://a6730fb5-a88f-4e9d-992d-e11d19c370d9@150.251.143.236:4443?encryption=none&fp=&host=150.251.143.236&mode=auto&path=%2F&pbk=LD5mISTIXO3Nk7nLqkjkP7L7P65mppXoMoewiWNwE3g&security=reality&sid=63&sni=oxaeprivett.ru&type=xhttp#%F0%9F%95%B9%EF%B8%8F15@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-12-07T07:46:31.962Z"
-    },
-    {
-      "url": "vless://fda89998-7e9a-4494-857a-cd0d00661b58@194.147.173.117:443?&security=tls&fp=chrome&sni=uk1.connectsuite.org&type=ws&headerType=none&host=uk1.connectsuite.org&path=%2Fcdn-cgi%2Fws#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-07T07:15:33.365Z"
     }
   ]
 }
