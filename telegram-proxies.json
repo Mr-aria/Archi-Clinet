@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-23T05:00:43.563Z",
-  "count": 3742,
+  "updated": "2026-12-23T05:30:36.649Z",
+  "count": 3743,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=85.133.219.21&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "YamYamProxy",
+      "source": "YamYamProxy",
+      "date": "2026-12-23T05:30:31.947Z"
+    },
     {
       "url": "https://t.me/proxy?server=kite.brenktech.com&port=8443&secret=ee69aa841f73ba7e3785a2a37d26b65c3a6b6974652e6272656e6b746563682e636f6d",
       "name": "ProxyMTProto",
