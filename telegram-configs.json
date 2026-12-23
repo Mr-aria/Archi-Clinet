@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-23T12:15:39.577Z",
+  "updated": "2026-12-23T12:46:37.189Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.236.237.9:22222?encryption=none&security=none&type=tcp#(S104",
+      "name": "PrivateVPNs",
+      "source": "PrivateVPNs",
+      "date": "2026-12-23T12:46:34.395Z"
+    },
     {
       "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@23.166.88.74:19999#@ICV2RAY",
       "name": "icv2ray",
@@ -29995,12 +30001,6 @@
       "name": "Farah_VPN",
       "source": "Farah_VPN",
       "date": "2026-12-06T22:15:32.027Z"
-    },
-    {
-      "url": "vless://c4f4cf94-a50a-4bd7-8ca1-ef7597dd46e9@fdn9.code-academy.ir:8080?security=reality&encryption=none&pbk=tIQQp41fRrliguh9hOjPdKHkR5P_tFHqfhpHU_SKazc&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=tgju.org&sid=eb11f7630faaaf60#",
-      "name": "proxy_mtm",
-      "source": "proxy_mtm",
-      "date": "2026-12-06T22:00:30.070Z"
     }
   ]
 }
