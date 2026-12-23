@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-23T06:30:33.160Z",
-  "count": 3745,
+  "updated": "2026-12-23T10:15:38.728Z",
+  "count": 3747,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=www.fardcard1.ir&port=443&secret=ee79e7010200010007f0030386e24c3add63646e2e79656b74616e65742e636f6d",
+      "name": "MineProxy",
+      "source": "MineProxy",
+      "date": "2026-12-23T10:15:34.447Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=www.fardcard1.ir&port=4435&secret=dd79e7010200010007f0030386e24c3add",
+      "name": "MineProxy",
+      "source": "MineProxy",
+      "date": "2026-12-23T10:15:34.447Z"
+    },
     {
       "url": "https://t.me/proxy?server=bayhaven.valencaroast.com&port=8443&secret=ee4ceaa9419c02ddc0299ce83598280d72626179686176656e2e76616c656e6361726f6173742e636f6d",
       "name": "ProxyMTProto",
