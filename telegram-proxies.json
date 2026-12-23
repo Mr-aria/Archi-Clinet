@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-23T05:30:36.649Z",
-  "count": 3743,
+  "updated": "2026-12-23T06:30:33.160Z",
+  "count": 3745,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=bayhaven.valencaroast.com&port=8443&secret=ee4ceaa9419c02ddc0299ce83598280d72626179686176656e2e76616c656e6361726f6173742e636f6d",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-23T06:30:29.105Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=mistridge.valencaroast.com&port=8443&secret=ee4ceaa9419c02ddc0299ce83598280d726d69737472696467652e76616c656e6361726f6173742e636f6d",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-23T06:30:29.105Z"
+    },
     {
       "url": "https://t.me/proxy?server=85.133.219.21&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
       "name": "YamYamProxy",
