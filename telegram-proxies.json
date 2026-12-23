@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-23T15:30:41.651Z",
-  "count": 3767,
+  "updated": "2026-12-23T15:46:43.940Z",
+  "count": 3769,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=point.mamadkhatar.com&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+      "name": "iRoProxy",
+      "source": "iRoProxy",
+      "date": "2026-12-23T15:46:31.572Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=host.mamadkhatar.com&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+      "name": "iRoProxy",
+      "source": "iRoProxy",
+      "date": "2026-12-23T15:46:31.572Z"
+    },
     {
       "url": "https://t.me/proxy?server=85.133.219.46&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
       "name": "mehrosaboran",
