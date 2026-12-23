@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-23T16:00:36.180Z",
-  "count": 3770,
+  "updated": "2026-12-23T17:46:45.786Z",
+  "count": 3773,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=plus.maheno.my&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+      "name": "iRoProxy",
+      "source": "iRoProxy",
+      "date": "2026-12-23T17:46:35.787Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=digiai.maheno.my&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+      "name": "iRoProxy",
+      "source": "iRoProxy",
+      "date": "2026-12-23T17:46:35.787Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=62.60.184.167&port=2083&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+      "name": "iRoProxy",
+      "source": "iRoProxy",
+      "date": "2026-12-23T17:46:35.787Z"
+    },
     {
       "url": "https://t.me/proxy?server=62.60.184.209&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
       "name": "YamYamProxy",
