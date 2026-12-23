@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-23T14:00:38.514Z",
-  "count": 3750,
+  "updated": "2026-12-23T14:30:40.672Z",
+  "count": 3751,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=62.60.184.212&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "YamYamProxy",
+      "source": "YamYamProxy",
+      "date": "2026-12-23T14:30:33.207Z"
+    },
     {
       "url": "https://t.me/proxy?server=bogatyr.kemerovo.online&port=443&secret=ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65",
       "name": "ProxyMTProto",
