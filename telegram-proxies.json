@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-23T13:31:40.241Z",
-  "count": 3749,
+  "updated": "2026-12-23T14:00:38.514Z",
+  "count": 3750,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=bogatyr.kemerovo.online&port=443&secret=ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-23T14:00:29.282Z"
+    },
     {
       "url": "https://t.me/proxy?server=ctstpok.goalir.co.uk&port=80&secret=NICETOMEETYOUAAAAAAAAA==",
       "name": "v2ryNG01",
