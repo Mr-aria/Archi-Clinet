@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-23T10:45:35.237Z",
+  "updated": "2026-12-23T10:46:38.147Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.37.175.36:22222?encryption=none&security=none&type=tcp#(S103",
+      "name": "PrivateVPNs",
+      "source": "PrivateVPNs",
+      "date": "2026-12-23T10:46:35.566Z"
+    },
     {
       "url": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@62.41.37.7:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%94%B631@oneclickvpnkeys",
       "name": "oneclickvpnkeys",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@196.242.10.64:443?&security=reality&flow=xtls-rprx-vision&pbk=_PmAltJdmbTFK8AH3rdXjDki7uCLFhfQ3ZNdTY3lUjQ&sid=f29a40c384d08fe7&fp=firefox&sni=805c0et.il1.safetunn.shop&type=tcp&headerType=none&host=805c0et.il1.safetunn.shop&path=%2F#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-06T21:15:32.253Z"
-    },
-    {
-      "url": "trojan://5931134d1cde66bf83a54acdfebe7ab2@47.250.84.25:443?#",
       "name": "Farah_VPN",
       "source": "Farah_VPN",
       "date": "2026-12-06T21:15:32.253Z"
