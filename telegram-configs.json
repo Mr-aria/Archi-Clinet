@@ -1,7 +1,31 @@
 {
-  "updated": "2026-12-24T17:30:36.596Z",
+  "updated": "2026-12-24T18:46:45.977Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp4bmNWN3U3STlkNFJIMjJ0R3ZfY2lzaml0WGV6ODAwMw@13.140.198.99:7341#%40V2ray_Alpha%F0%9F%8E%A8%206",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2026-12-24T18:46:43.100Z"
+    },
+    {
+      "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@216.106.178.242:19999#%40V2ray_Alpha%F0%9F%8E%A8%205",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2026-12-24T18:46:43.100Z"
+    },
+    {
+      "url": "vless://507138da-7e9c-45e5-b72c-2afacab290a5@150.40.126.64:443?security=reality&encryption=none&pbk=vmfBYuIZJyp4UALCypVQObv91pn1NfkpYnOePp4JyDI&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=rs01.importmsk.org#%40V2ray_Alpha%F0%9F%8E%A8%204",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2026-12-24T18:46:43.100Z"
+    },
+    {
+      "url": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpVS3JBZHVhV29qZndkOHJU@20.166.62.71:443#%40V2ray_Alpha%F0%9F%8E%A8%202",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2026-12-24T18:46:43.100Z"
+    },
     {
       "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.99.190.225:19999#@ICV2RAY",
       "name": "icv2ray",
@@ -29977,30 +30001,6 @@
       "name": "Farah_VPN",
       "source": "Farah_VPN",
       "date": "2026-12-08T01:45:32.769Z"
-    },
-    {
-      "url": "vless://d300b913-0df9-47f9-a3eb-fec6bb879872@57.129.131.200:4443?#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-08T01:45:32.769Z"
-    },
-    {
-      "url": "vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@db66aft.ch1.h1clayd.click:443?encryption=none&security=reality&sni=db66aft.ch1.h1clayd.click&fp=firefox&pbk=a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY&sid=8e80a263986b5eac&type=tcp&headerType=none&host=db66aft.ch1.h1clayd.click#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-08T01:15:33.829Z"
-    },
-    {
-      "url": "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@196.196.148.85:443?encryption=none&security=reality&sni=5d0319t.nl7.h1clayd.click&fp=chrome&pbk=l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs&sid=361d0dd59c70516f&type=tcp&headerType=none#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-08T01:15:33.829Z"
-    },
-    {
-      "url": "vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@196.196.148.227:443?encryption=none&security=reality&sni=6d0d3ct.se5.h1clayd.shop&fp=firefox&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&sid=5d790b096b251cd7&type=tcp&headerType=none&host=6d0d3ct.se5.h1clayd.shop#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-08T01:15:33.829Z"
     }
   ]
 }
