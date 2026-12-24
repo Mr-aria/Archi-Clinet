@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-24T08:15:36.397Z",
+  "updated": "2026-12-24T08:48:25.099Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@16.60.253.89:22222?encryption=none&security=none&type=tcp#(S102",
+      "name": "PrivateVPNs",
+      "source": "PrivateVPNs",
+      "date": "2026-12-24T08:48:22.502Z"
+    },
     {
       "url": "vmess://5c040f1d-45db-43bd-8d46-e4950e433735@185.176.204.8:1270?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp#%F0%9F%8E%841@oneclickvpnkeys",
       "name": "oneclickvpnkeys",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://4c922a45-0f84-449e-8bc9-99d9e2b7cf06@196.240.4.22:443?mode=auto&path=%2F&security=tls&alpn=h2&encryption=none&insecure=0&fp=firefox&type=xhttp&allowInsecure=0&sni=4c922a45.ferrin.uk#%40V2ray_Alpha%F0%9F%99%82%203",
-      "name": "V2ray_Alpha",
-      "source": "V2ray_Alpha",
-      "date": "2026-12-07T13:15:33.408Z"
-    },
-    {
-      "url": "vless://4e9c44d1-2bb1-4086-97fd-d9fe83d0ad86@2.26.187.183:8444?mode=auto&path=%2Fapi%2Fv2%2Fsync&security=reality&encryption=none&pbk=Eyeex6JYR6bYwdcUbChC4JTq6gEfdN_5w2dyb5C86DU&host=www.kicker.de&type=xhttp&sni=pl-nodeh-01.gruzit.click#%40V2ray_Alpha%F0%9F%99%82%204",
       "name": "V2ray_Alpha",
       "source": "V2ray_Alpha",
       "date": "2026-12-07T13:15:33.408Z"
