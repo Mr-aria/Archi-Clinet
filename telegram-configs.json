@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-24T01:01:35.683Z",
+  "updated": "2026-12-24T01:31:46.526Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-24T01:31:43.641Z"
+    },
     {
       "url": "ss://YWVzLTI1Ni1nY206aU9hSVhOc1FYVkl4d21rWQ==@140.82.56.38:8388#",
       "name": "Farah_VPN",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://4e9c44d1-2bb1-4086-97fd-d9fe83d0ad86@2.26.187.183:8444?encryption=none&fp=&host=www.kicker.de&mode=auto&path=%2Fapi%2Fv2%2Fsync&pbk=Eyeex6JYR6bYwdcUbChC4JTq6gEfdN_5w2dyb5C86DU&security=reality&sni=pl-nodeh-01.gruzit.click&type=xhttp#%F0%9F%95%B9%EF%B8%8F37@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-12-07T12:46:31.125Z"
-    },
-    {
-      "url": "vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@fr3.starmy.store:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=7KmX7ziCeEfp7FL1KrkPToi8LCI3HdVMq3C30_BZdj0&security=reality&sid=ee91aef543760cea&sni=fr3.starmy.store&type=tcp#%F0%9F%95%B9%EF%B8%8F38@oneclickvpnkeys",
       "name": "oneclickvpnkeys",
       "source": "oneclickvpnkeys",
       "date": "2026-12-07T12:46:31.125Z"
