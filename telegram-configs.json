@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-24T15:46:34.983Z",
+  "updated": "2026-12-24T16:15:34.039Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://9174f6d0-1ff8-48c4-9bf7-e3c9bbc56692@trt2.mobileemdad.top:443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=trt2.mobileemdad.top#%40mehrosaboran",
+      "name": "mehrosaboran",
+      "source": "mehrosaboran",
+      "date": "2026-12-24T16:15:33.299Z"
+    },
     {
       "url": "vmess://eyJpZCI6ImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsInBvcnQiOiIxODAwMCIsInR5cGUiOiJub25lIiwicHMiOiLwn4e68J+HuEBOT0ZJTFRFUklORzIiLCJ2IjoiMiIsIm5ldCI6InRjcCIsInNjeSI6ImF1dG8iLCJhZGQiOiI4NC4xNy40MS4yIn0=",
       "name": "nofiltering2",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://faf1e445-794c-4c2d-8838-ccd886c99e8b@nl-egl-1.opentun.net:8443?mode=gun&security=reality&encryption=none&authority=www.bing.com&pbk=6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA&fp=chrome&spx=%2F&type=grpc&serviceName=opentun-grpc&sni=www.bing.com&sid=be7988e8#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29",
-      "name": "prrofile_purple",
-      "source": "prrofile_purple",
-      "date": "2026-12-07T20:01:40.082Z"
-    },
-    {
-      "url": "vless://faf1e445-794c-4c2d-8838-ccd886c99e8b@fi-hel-1.opentun.net:8443?mode=gun&security=reality&encryption=none&authority=www.bing.com&pbk=6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA&fp=firefox&spx=%2F&type=grpc&serviceName=opentun-grpc&sni=www.bing.com&sid=be7988e8#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29",
       "name": "prrofile_purple",
       "source": "prrofile_purple",
       "date": "2026-12-07T20:01:40.082Z"
