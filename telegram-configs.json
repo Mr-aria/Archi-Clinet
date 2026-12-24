@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-24T12:23:45.179Z",
+  "updated": "2026-12-24T12:45:33.550Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@35.180.213.143:22222?encryption=none&security=none&type=tcp#(S104",
+      "name": "PrivateVPNs",
+      "source": "PrivateVPNs",
+      "date": "2026-12-24T12:45:32.062Z"
+    },
     {
       "url": "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@91.107.188.129:2083?security=tls&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#%F0%9F%8F%B3%EF%B8%8F%20%40Shh_Proxy-New%C2%B3",
       "name": "shh_proxy",
@@ -29995,12 +30001,6 @@
       "name": "freakconfig",
       "source": "freakconfig",
       "date": "2026-12-07T18:01:28.550Z"
-    },
-    {
-      "url": "trojan://ibfM46RKgkn6AzpmqWlosaD1-s8z2qY1fRiavfD16Zs@5.222.50.86:443?path=%2Fconnect%2Fc793b4d749868ce5ebc23da06570f20e&security=tls&alpn=http%2F1.1&insecure=0&host=5.222.50.86&fp=chrome&type=ws&allowInsecure=0&sni=5.222.50.86#Telegram%20%40mtmvpn%20",
-      "name": "proxy_mtm",
-      "source": "proxy_mtm",
-      "date": "2026-12-07T18:00:30.073Z"
     }
   ]
 }
