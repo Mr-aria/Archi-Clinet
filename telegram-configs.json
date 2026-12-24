@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-24T09:01:46.412Z",
+  "updated": "2026-12-24T09:33:13.298Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@202.50.253.97:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=%2F#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-24T09:33:10.717Z"
+    },
+    {
+      "url": "vmess://eyJhZGQiOiIxNTEuMjQyLjMxLjEwNSIsImFpZCI6MCwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOjExMzcxLCJwcyI6Ilx1ZDgzY1x1ZGRlOVx1ZDgzY1x1ZGRlYSBKb2luK1RlbGVncmFtOkBGYXJhaF9WUE4gXHVkODNjXHVkZGU5XHVkODNjXHVkZGVhIiwic2N5IjoiYXV0byIsInNlY3VyaXR5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInNraXAtY2VydC12ZXJpZnkiOnRydWV9",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-24T09:33:10.717Z"
+    },
     {
       "url": "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@9.247.23.209:443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=mother-earth.fyi#%40V2ray_Alpha%F0%9F%A5%B6%2010",
       "name": "V2ray_Alpha",
@@ -29989,18 +30001,6 @@
       "name": "V2ray_Alpha",
       "source": "V2ray_Alpha",
       "date": "2026-12-07T15:15:34.551Z"
-    },
-    {
-      "url": "vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@188.114.96.6:8080?security=none&encryption=none&host=free.nadun.store&fp=chrome&type=ws#%F0%9F%87%A8%F0%9F%87%A6%40FreakConfig",
-      "name": "freakconfig",
-      "source": "freakconfig",
-      "date": "2026-12-07T14:31:30.430Z"
-    },
-    {
-      "url": "vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@172.67.66.177:8080?path=%2F&security=none&encryption=none&host=free.nadun.store&type=ws#%F0%9F%87%BA%F0%9F%87%B8%40FreakConfig",
-      "name": "freakconfig",
-      "source": "freakconfig",
-      "date": "2026-12-07T14:31:30.430Z"
     }
   ]
 }
