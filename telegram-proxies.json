@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-24T12:45:38.494Z",
-  "count": 3809,
+  "updated": "2026-12-24T13:00:32.585Z",
+  "count": 3810,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=94.183.203.127&port=443&secret=8ab657a7dc20c566dec2da8c37fca122",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-24T13:00:28.903Z"
+    },
     {
       "url": "https://t.me/proxy?server=62.60.184.148&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ",
       "name": "iRoProxy",
