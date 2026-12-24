@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-24T19:01:49.007Z",
+  "updated": "2026-12-24T19:15:33.722Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://deea9afb-4ea5-4ba4-96a7-9af4e4c5b03f@185.71.219.107:8080?security=none&encryption=mlkem768x25519plus.native.0rtt.gjIXqnWW4QtCLbtTaWirBnykbYsHhh7Kg3y8vD2qSHg&host=tgju.org&headerType=http&type=tcp#%40mehrosaboran",
+      "name": "mehrosaboran",
+      "source": "mehrosaboran",
+      "date": "2026-12-24T19:15:32.538Z"
+    },
     {
       "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.36.190.99:22222?encryption=none&security=none&type=tcp#(S103",
       "name": "PrivateVPNs",
@@ -29995,12 +30001,6 @@
       "name": "oneclickvpnkeys",
       "source": "oneclickvpnkeys",
       "date": "2026-12-08T06:46:30.574Z"
-    },
-    {
-      "url": "vless://11fbe374-35e9-45f7-8402-01a7b6842768@185.134.203.106:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=1.3.3.7&fp=firefox&pbk=fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI&sid=db04ce8bdb8900f1&type=tcp&headerType=none&host=1.3.3.7&path=%2F#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-08T06:15:31.898Z"
     }
   ]
 }
