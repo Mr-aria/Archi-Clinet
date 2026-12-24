@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-24T06:31:35.244Z",
+  "updated": "2026-12-24T07:31:36.838Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://cb42c4e1-bf58-4236-b2ca-80683b1f2562@47.77.239.41:443?sni=47.77.239.41&flow=xtls-rprx-vision&fp=chrome&security=tls#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-24T07:31:33.699Z"
+    },
     {
       "url": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTppam9Vd2Zkbmt6N21YNHBXZGtTcG1FaXhUWkN0MlRSbTFKRHI0QlNhQkFXa0x4WUdvWEJIWGFkRktZNUQ1WmZvVlR3cXN4NDZqQ21FVURuUVVpekpEWXJNN0I1YW5obnU=@23.230.52.119:42878#",
       "name": "Farah_VPN",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://7d63243c-983e-44db-a1b8-13dc3fd6f7a2@5.175.161.102:443?encryption=none&fp=&mode=stream-up&path=%2Fqx7m2d&pbk=x3hvcm2GsiqkNhYvWkqYSNU2e48z-FwE6DerH4N8qEA&security=reality&sni=d2.source-open.cc&type=xhttp#%F0%9F%95%B9%EF%B8%8F32@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-12-07T12:46:31.125Z"
-    },
-    {
-      "url": "vless://9be4a83d-3717-418d-a845-e49147cf7d63@151.241.173.79:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=2xM5VDhb-h96TPPJ68J9oTt8PI6bBPGT7Alz0N60qlw&security=reality&sid=c0129ed0f372d951&sni=www.apple.com&type=tcp#%F0%9F%95%B9%EF%B8%8F33@oneclickvpnkeys",
       "name": "oneclickvpnkeys",
       "source": "oneclickvpnkeys",
       "date": "2026-12-07T12:46:31.125Z"
