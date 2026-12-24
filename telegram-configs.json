@@ -1,7 +1,31 @@
 {
-  "updated": "2026-12-24T20:16:39.883Z",
+  "updated": "2026-12-24T20:30:33.267Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.50.214.4:19999#",
+      "name": "V2ray_official",
+      "source": "V2ray_official",
+      "date": "2026-12-24T20:30:31.284Z"
+    },
+    {
+      "url": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.193:8080#",
+      "name": "V2ray_official",
+      "source": "V2ray_official",
+      "date": "2026-12-24T20:30:31.284Z"
+    },
+    {
+      "url": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToyZTFkMmQ3YTJiZjQ0M2FmYTZlZTM3ZDgzMzcyMjkyYQ@3.70.203.44:489#",
+      "name": "V2ray_official",
+      "source": "V2ray_official",
+      "date": "2026-12-24T20:30:31.284Z"
+    },
+    {
+      "url": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.185:8080#",
+      "name": "V2ray_official",
+      "source": "V2ray_official",
+      "date": "2026-12-24T20:30:31.284Z"
+    },
     {
       "url": "vless://b2c1eb5d-8c0e-4fbe-8949-d45e86a096a4@40.180.36.153:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dqstd2vqyg3ew8fkjtcpvdgsz7l7ssxcygfom0hc9czrke0f0t5j1w45tr9a56rol&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&type=ws&allowInsecure=0&sni=aws32-6220.ir-learn.com#%40V2ray_Alpha%F0%9F%8C%AB%EF%B8%8F%201",
       "name": "V2ray_Alpha",
@@ -29977,30 +30001,6 @@
       "name": "MARAMBASHI",
       "source": "MARAMBASHI",
       "date": "2026-12-08T09:45:29.842Z"
-    },
-    {
-      "url": "vless://5f4e9bd0-4c9a-416b-92c3-ca43174728de@188.114.98.0:443?path=%2F%3FTELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI%3Fed%3D2560&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=farsnewsir.pages.dev&fp=unsafe&type=ws&allowInsecure=0&sni=farsnewsir.pages.dev#Tel%40MARAMBASHI%20%F0%9F%87%B3%F0%9F%87%B1",
-      "name": "MARAMBASHI",
-      "source": "MARAMBASHI",
-      "date": "2026-12-08T09:45:29.842Z"
-    },
-    {
-      "url": "vless://AhvazLife-Group-teLegRam@dl2.datgame.ir:8880?security=none&encryption=mlkem768x25519plus.native.0rtt.3fUfK2V-zGixYOog_SvPYYa0gA88GjMuXZNRhS2GgAg&headerType=none&type=tcp#https%3A%2F%2Ft.me%2Fmtmvpn",
-      "name": "proxy_mtm",
-      "source": "proxy_mtm",
-      "date": "2026-12-08T09:30:36.558Z"
-    },
-    {
-      "url": "vless://5bbb1543-fdb7-00ff-86c3-317d1f465c1e@cdn.vsida.ir:25565?security=none&encryption=mlkem768x25519plus.xorpub.0rtt.dwSkNdbXii8htE3T4kDl81g_3ozHUEAbwjXqwhI3V0g&host=chatgpt.com&headerType=http&type=tcp#https%3A%2F%2Ft.me%2Fmtmvpn",
-      "name": "proxy_mtm",
-      "source": "proxy_mtm",
-      "date": "2026-12-08T09:30:36.558Z"
-    },
-    {
-      "url": "vmess://eyJhZGQiOiI2Ny4yMjAuODUuNDYiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxODAwMCIsInBzIjoiaHR0cHM6Ly90Lm1lL210bXZwbiIsInNjeSI6Im5vbmUiLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=",
-      "name": "proxy_mtm",
-      "source": "proxy_mtm",
-      "date": "2026-12-08T09:30:36.558Z"
     }
   ]
 }
