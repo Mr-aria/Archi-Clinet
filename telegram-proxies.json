@@ -1,7 +1,67 @@
 {
-  "updated": "2026-12-25T15:30:32.474Z",
-  "count": 3853,
+  "updated": "2026-12-25T16:31:43.866Z",
+  "count": 3863,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=62.60.184.221&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "MTP_roto",
+      "source": "MTP_roto",
+      "date": "2026-12-25T16:31:28.696Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=62.60.184.222&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "MTP_roto",
+      "source": "MTP_roto",
+      "date": "2026-12-25T16:31:28.696Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=62.60.184.223&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "MTP_roto",
+      "source": "MTP_roto",
+      "date": "2026-12-25T16:31:28.696Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=62.60.184.224&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "MTP_roto",
+      "source": "MTP_roto",
+      "date": "2026-12-25T16:31:28.696Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=62.60.184.232&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "MTP_roto",
+      "source": "MTP_roto",
+      "date": "2026-12-25T16:31:28.696Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=62.60.184.226&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "MTP_roto",
+      "source": "MTP_roto",
+      "date": "2026-12-25T16:31:28.696Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=62.60.184.228&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "MTP_roto",
+      "source": "MTP_roto",
+      "date": "2026-12-25T16:31:28.696Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=62.60.184.229&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "MTP_roto",
+      "source": "MTP_roto",
+      "date": "2026-12-25T16:31:28.696Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=62.60.184.234&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "MTP_roto",
+      "source": "MTP_roto",
+      "date": "2026-12-25T16:31:28.696Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=62.60.184.231&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "MTP_roto",
+      "source": "MTP_roto",
+      "date": "2026-12-25T16:31:28.696Z"
+    },
     {
       "url": "https://t.me/proxy?server=boost.fastprx.top&port=443&secret=ee5099fb539ecaf232c0f374bfcefd0265626f6f73742e666173747072782e746f70",
       "name": "ProxyMTProto",
