@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-25T22:31:34.433Z",
+  "updated": "2026-12-25T22:45:31.920Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.185:8080#Tel%40V2rayng_Fast%20%F0%9F%87%A7%F0%9F%87%B7",
+      "name": "V2rayng_Fast",
+      "source": "V2rayng_Fast",
+      "date": "2026-12-25T22:45:31.061Z"
+    },
     {
       "url": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.49:8080#",
       "name": "Farah_VPN",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://9e42c913-9d18-46ba-8017-93bcd6fce6c2@leviko-de2021.shopingggg.ir:8443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU&security=reality&sid=10e6b484e4ec&sni=www.github.com&type=tcp#%F0%9F%93%9F39@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-12-09T10:46:34.405Z"
-    },
-    {
-      "url": "vless://4001213f-540e-42b3-8b70-b812a6ae981f@9.205.153.93:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=2aaXoXf7hqQi_f0vYkhu_1oAcxrwwf4F6h51ljvz-lg&security=reality&sid=3e58f1cd0d95a553&sni=www.msftconnecttest.com&type=tcp#%F0%9F%93%9F40@oneclickvpnkeys",
       "name": "oneclickvpnkeys",
       "source": "oneclickvpnkeys",
       "date": "2026-12-09T10:46:34.405Z"
