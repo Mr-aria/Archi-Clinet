@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-25T11:00:33.377Z",
+  "updated": "2026-12-25T11:30:34.546Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.170.86.246:443#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-25T11:30:32.376Z"
+    },
+    {
+      "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@217.217.212.54:19999#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-25T11:30:32.376Z"
+    },
     {
       "url": "vless://80e679e1-36ba-4f0d-a0b6-6f14674e18ef@18.171.108.153:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dvrfwk2xglf1to2yeuv6ggwo0ggznutl7ispy8ryea339666zop3s3mqxf8x1feuh&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=aws13-e282.ir-learn.com#YFZ%20900%20%40Outline_Vpn",
       "name": "outline_vpn",
@@ -29989,18 +30001,6 @@
       "name": "V2ray_Alpha",
       "source": "V2ray_Alpha",
       "date": "2026-12-08T15:45:29.786Z"
-    },
-    {
-      "url": "trojan://fozIZtH5Plx3_baKO2REFvHq@starlink-in1.251313.xyz:443?allowInsecure=1&sni=www.cloudflare.com#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-08T15:45:29.713Z"
-    },
-    {
-      "url": "vless://c1e03378-a52a-0002-898a-1edd57c26ed5@94.185.83.38:443?&security=reality&flow=xtls-rprx-vision&pbk=6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY&sid=1c3e8241a8743df9&fp=chrome&sni=brointelengence.com&type=tcp&headerType=none&host=brointelengence.com&path=%2F#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-08T14:45:29.805Z"
     }
   ]
 }
