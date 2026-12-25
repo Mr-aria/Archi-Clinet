@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-25T07:16:34.766Z",
-  "count": 3831,
+  "updated": "2026-12-25T10:00:37.097Z",
+  "count": 3832,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=62.60.184.233&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "MTP_roto",
+      "source": "MTP_roto",
+      "date": "2026-12-25T10:00:29.768Z"
+    },
     {
       "url": "https://t.me/proxy?server=79.137.197.203&port=443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
       "name": "ProxyMTProto",
