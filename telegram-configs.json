@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-25T18:15:34.807Z",
+  "updated": "2026-12-25T18:30:38.975Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://8f50a6b9-1123-4da9-8b34-fce0cb3af464@apex.nexulio.ir:65409?security=reality&encryption=mlkem768x25519plus.native.0rtt.Rqf3GGai-SlRhVtWeJ5Q38bgcyDMMjpoeVvFluYixhU&pbk=pOBGB5KiOFRPK1nw76rMPT0pcoHsKG2H2eoxFtLbDgY&headerType=none&fp=chrome&type=tcp&sni=aparat.com&sid=ec299312c2fee52e#%40mehrosaboran",
+      "name": "mehrosaboran",
+      "source": "mehrosaboran",
+      "date": "2026-12-25T18:30:37.469Z"
+    },
+    {
+      "url": "vless://8f50a6b9-1123-4da9-8b34-fce0cb3af464@apex.nexulio.ir:57766?security=reality&encryption=mlkem768x25519plus.native.0rtt.zYFma7XcdzqH5s1Oj6FhUJT-0ASCTyZzQs5hFglyPGQ&pbk=8B2zev7BOCCtzvnqE0Ae5g3mD4WrVGilhMCFZI-STw4&headerType=none&fp=chrome&type=tcp&sni=aparat.com&sid=e58bed1a7beddb52#%40mehrosaboran",
+      "name": "mehrosaboran",
+      "source": "mehrosaboran",
+      "date": "2026-12-25T18:30:37.469Z"
+    },
+    {
+      "url": "vless://8f50a6b9-1123-4da9-8b34-fce0cb3af464@apex.nexulio.ir:52366?security=reality&encryption=mlkem768x25519plus.native.0rtt.e26s8PnWyj3SLLK2oZm8aQmxtracKcomczF5L56OjS4&pbk=jCH8yA-BR2U2J00yJHsZ5M68rBhiBUfCF4Y3Ut-cV3s&headerType=none&fp=chrome&type=tcp&sni=aparat.com&sid=1208b05f4390f91c#%40mehrosaboran",
+      "name": "mehrosaboran",
+      "source": "mehrosaboran",
+      "date": "2026-12-25T18:30:37.469Z"
+    },
     {
       "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@154.47.19.43:19999#",
       "name": "V2ray_official",
@@ -29983,24 +30001,6 @@
       "name": "prrofile_purple",
       "source": "prrofile_purple",
       "date": "2026-12-09T01:31:36.560Z"
-    },
-    {
-      "url": "vless://cc9cf2b7-f1b8-4c0e-828d-bc27b70d2238@38.55.158.126:443?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=1&headerType=none&fp=chrome&type=tcp&allowInsecure=1&flow=xtls-rprx-vision&sni=www.microsoft.com#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29",
-      "name": "prrofile_purple",
-      "source": "prrofile_purple",
-      "date": "2026-12-09T01:31:36.560Z"
-    },
-    {
-      "url": "vless://410bfc12-8d44-42ae-8205-e63c91aa73e3@help.web130job.com:44433?security=reality&encryption=none&pbk=R43ZUDfXBA2Eb1Xd61rJzO9IhMEKKnMIyFP8LmeefX4&headerType=none&fp=chrome&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=aparat.com&sid=ffdb3abc#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29",
-      "name": "prrofile_purple",
-      "source": "prrofile_purple",
-      "date": "2026-12-09T01:31:36.560Z"
-    },
-    {
-      "url": "vless://cc9cf2b7-f1b8-4c0e-828d-bc27b70d2238@38.55.158.126:443?sni=www.microsoft.com&alpn=h2%2Chttp/1.1&flow=xtls-rprx-vision&fp=chrome&security=tls#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-09T01:15:29.743Z"
     }
   ]
 }
