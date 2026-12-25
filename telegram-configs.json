@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-25T06:46:43.861Z",
+  "updated": "2026-12-25T07:00:32.803Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://04cb4bd0-fc75-4fdc-9d76-d2f34bb59d5c@melipars.netbazshop.ir:54405?flow=&type=tcp&headerType=http&host=&path=&security=none#@NOFILTERING2",
+      "name": "nofiltering2",
+      "source": "nofiltering2",
+      "date": "2026-12-25T07:00:32.160Z"
+    },
+    {
+      "url": "vmess://eyJpZCI6ImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsInR5cGUiOiJub25lIiwic2N5IjoiYXV0byIsInBzIjoi8J+HuvCfh7hATk9GSUxURVJJTkcyIiwibmV0IjoidGNwIiwicG9ydCI6IjE4MDAwIiwiYWRkIjoiMzguOTEuMTA3LjQ5IiwidiI6IjIifQ==",
+      "name": "nofiltering2",
+      "source": "nofiltering2",
+      "date": "2026-12-25T07:00:32.160Z"
+    },
     {
       "url": "vmess://eyJhZGQiOiIzOC4xMTAuMS4yNDYiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxODAwMCIsInBzIjoi8J+HuvCfh7hARnJlYWtDb25maWciLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9",
       "name": "freakconfig",
@@ -29986,18 +29998,6 @@
     },
     {
       "url": "vless://24491fcb-f180-4e9f-b091-36cfb2d918ce@194.58.68.192:443?security=reality&encryption=none&pbk=6bJTn_PjVC0zVkzv3157U0M1AbCc-W04t3Gh7mBgp3k&headerType=&fp=chrome&spx=%2F080aa8f3a06c34f&type=tcp&flow=xtls-rprx-vision&sni=www.nos.nl&sid=1d8356aceee5f73a#MTMVPN-410",
-      "name": "proxy_mtm",
-      "source": "proxy_mtm",
-      "date": "2026-12-08T12:30:32.663Z"
-    },
-    {
-      "url": "vless://ef425596-cebf-4b9a-a717-e8723a9af17c@135.126.12.63:443?security=reality&encryption=none&pbk=RKk0ZI_HLCIcKazpSNmHMj8ZSAS9zMbkJyEEOSgGFDs&headerType=none&fp=qq&type=tcp&flow=xtls-rprx-vision&sni=nl11.haar.lol&sid=06160f2c28b98314#MTMVPN-412",
-      "name": "proxy_mtm",
-      "source": "proxy_mtm",
-      "date": "2026-12-08T12:30:32.663Z"
-    },
-    {
-      "url": "vless://b91c0d1f-4546-45fb-8bf0-3cdfc843da41@13.143.180.179:443?security=reality&encryption=none&pbk=vUWfgJbhUT6UPK4gX_eX1qXa-82S5J9h84lOx9G_iSo&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=user212.rise-tech.uk&sid=bcbddae33bef0495#MTMVPN-413",
       "name": "proxy_mtm",
       "source": "proxy_mtm",
       "date": "2026-12-08T12:30:32.663Z"
