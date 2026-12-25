@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-25T17:45:35.809Z",
+  "updated": "2026-12-25T17:46:37.742Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://630f82e2-b4bf-4733-94ed-be320b6880fc@83.243.86.10:443?security=reality&encryption=none&pbk=-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw&headerType=none&fp=edge&type=tcp&flow=xtls-rprx-vision&sni=fr.cdn-tech-images.com&sid=50#Telegram%20%40mtmvpn%20",
+      "name": "proxy_mtm",
+      "source": "proxy_mtm",
+      "date": "2026-12-25T17:46:36.165Z"
+    },
+    {
+      "url": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6ZVlWYVJIOEtSL3MyYkRxTG1JYVh1NE05MC95ZUdwVkJJNFEvekZHT3ZzZz0@34.245.4.98:443#Telegram%20%40mtmvpn%20",
+      "name": "proxy_mtm",
+      "source": "proxy_mtm",
+      "date": "2026-12-25T17:46:36.165Z"
+    },
+    {
+      "url": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@13.135.129.171:443#Telegram%20%40mtmvpn%20",
+      "name": "proxy_mtm",
+      "source": "proxy_mtm",
+      "date": "2026-12-25T17:46:36.165Z"
+    },
     {
       "url": "vless://50dbb011-4bed-4354-b657-eb464aea0a05@aws4873-91dd.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dqsjvsuzh7tr36o8vl73a4fd8s5el137j6j78n5e04ii7rkfuzq68npefs7w12gzx&security=tls&sni=aws4873-91dd.ir-learn.com&type=ws#%E2%9D%8461@oneclickvpnkeys",
       "name": "oneclickvpnkeys",
@@ -29983,24 +30001,6 @@
       "name": "Farah_VPN",
       "source": "Farah_VPN",
       "date": "2026-12-09T00:45:33.362Z"
-    },
-    {
-      "url": "vless://b789f9f2-4c24-49f5-8c8d-d023b8777f3f@162.159.129.239:443?sni=senflarelink-node-71i.pages.dev&type=ws&host=senflarelink-node-71i.pages.dev&path=/fp=chrome&security=tls#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-09T00:45:33.362Z"
-    },
-    {
-      "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.90:19999#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-08T22:45:32.807Z"
-    },
-    {
-      "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.45:19999#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-08T22:15:32.676Z"
     }
   ]
 }
