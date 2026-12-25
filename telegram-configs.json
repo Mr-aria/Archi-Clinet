@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-25T11:31:41.192Z",
+  "updated": "2026-12-25T12:01:43.904Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://59e7dd31-ef37-4f8c-a7cc-9467d83bbb11@aws11-9f19.ir-learn.com:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dfis8zcra0fnu0urb8glrwyc3iy497t988kmwb88priskyc78jdoenk6vym2duk1e&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=aws11-9f19.ir-learn.com#@ICV2RAY",
+      "name": "icv2ray",
+      "source": "icv2ray",
+      "date": "2026-12-25T12:01:41.185Z"
+    },
+    {
+      "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@134.195.199.25:19999#@ICV2RAY",
+      "name": "icv2ray",
+      "source": "icv2ray",
+      "date": "2026-12-25T12:01:41.185Z"
+    },
+    {
+      "url": "vless://015cc4a2-93f3-4577-98d9-16efaca6b61b@107.181.155.217:8080?security=&encryption=mlkem768x25519plus.native.0rtt.TB1oqeB8ga0T4HJq5qkk8GIFgeXQn_lMRHFbNG2amgk&host=tgju.org&headerType=http&type=tcp#@ICV2RAY",
+      "name": "icv2ray",
+      "source": "icv2ray",
+      "date": "2026-12-25T12:01:41.185Z"
+    },
     {
       "url": "vmess://5c040f1d-45db-43bd-8d46-e4950e433735@82.22.99.8:1270?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp#%E2%9D%8445@oneclickvpnkeys",
       "name": "oneclickvpnkeys",
@@ -29980,24 +29998,6 @@
     },
     {
       "url": "vless://ba93203b-4f07-4bd1-a170-6f19d93665bf@f0ec5ex.se-p1.hopnode.icu:443?encryption=none&fp=&mode=auto&path=%2Fc5c7aba7cd92&pbk=o1JKRXaaJZxROKcz-fN_J2rl09TySHY4wed3nXRusmk&security=reality&sid=7ed3bf41c96c38ca&sni=f0ec5ex.se-p1.hopnode.icu&type=xhttp#%F0%9F%AA%9464@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-12-08T16:46:32.477Z"
-    },
-    {
-      "url": "vless://d5b9b669-40f8-4cbb-9920-073e63301391@131.123.13.211:2096?encryption=none&flow=xtls-rprx-vision&fp=&pbk=CrbrmnQIxwg3zNLzvT6D1osJg9Q_wDCYSFWtRL4GbS0&security=reality&sid=34c1b24258bd35f4&sni=fi-sn.shelter-vpn.site&type=tcp#%F0%9F%AA%9465@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-12-08T16:46:32.477Z"
-    },
-    {
-      "url": "vless://ada7e824-5efe-46f9-bbe9-0568f7798800@82.202.180.133:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI&security=reality&sni=smart-api02.burevestnik.io&type=tcp#%F0%9F%AA%9466@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-12-08T16:46:32.477Z"
-    },
-    {
-      "url": "hysteria2://2c11e026-9a44-47f4-9232-712c7a5288ce@179.254.186.152:8443/?obfs=salamander&obfs-password=QDubtywIPbBBrO05cbzysuqjcsQf66JE&sni=portal-702s5.tokmods.top#%F0%9F%AA%9468@oneclickvpnkeys",
       "name": "oneclickvpnkeys",
       "source": "oneclickvpnkeys",
       "date": "2026-12-08T16:46:32.477Z"
