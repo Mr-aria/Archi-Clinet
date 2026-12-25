@@ -1,7 +1,61 @@
 {
-  "updated": "2026-12-25T08:45:31.416Z",
+  "updated": "2026-12-25T09:00:35.008Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vmess://eyJhZGQiOiJsZXZpa28tYXQ5MjE5LnNob3BpbmdnZ2cuaXIiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwb3J0IjoiMTEzNzEiLCJwcyI6IkBWMnJheV9BbHBoYfCfmqwgMSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2026-12-25T09:00:33.436Z"
+    },
+    {
+      "url": "vless://04cb4bd0-fc75-4fdc-9d76-d2f34bb59d5c@melipars.netbazshop.ir:54405?security=none&encryption=mlkem768x25519plus.native.0rtt.wfZxV8ylIGqMjLlRF1l3osx1lTw-RNICU0vO-miyJ0k&headerType=http&type=tcp#%40V2ray_Alpha%F0%9F%9A%AC%203",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2026-12-25T09:00:33.436Z"
+    },
+    {
+      "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@167.17.64.175:19999#%40V2ray_Alpha%F0%9F%9A%AC%205",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2026-12-25T09:00:33.436Z"
+    },
+    {
+      "url": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@13.38.59.163:443#%40V2ray_Alpha%F0%9F%9A%AC%206",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2026-12-25T09:00:33.436Z"
+    },
+    {
+      "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@69.30.254.115:19999#%40V2ray_Alpha%F0%9F%9A%AC%2011",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2026-12-25T09:00:33.436Z"
+    },
+    {
+      "url": "vless://b538377e-c372-414d-bd02-becfed21852f@162.159.249.219:443?path=%2Fu7HtaBd&security=tls&encryption=none&insecure=0&host=shazam.wbciran.com&fp=chrome&type=ws&allowInsecure=0&sni=shazam.wbciran.com#%40V2ray_Alpha%F0%9F%9A%AC%2012",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2026-12-25T09:00:33.436Z"
+    },
+    {
+      "url": "vless://c7e6ab00-89dd-48b5-acf0-759eb3ade519@138.124.184.223:443?security=reality&encryption=none&pbk=ft4XJOsmwyg-ms0sg9h_mcln3Gdf3_w6t9jc3rq2NmU&headerType=none&fp=chrome&spx=%2F&type=tcp&flow=xtls-rprx-vision&sid=1f78c2e45a11250b#%40V2ray_Alpha%F0%9F%9A%AC%2013",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2026-12-25T09:00:33.436Z"
+    },
+    {
+      "url": "vless://ecc0e60a-f2cc-4266-8353-b228df89730a@150.241.87.52:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=pl.galacticworld.online&fp=chrome&pbk=GBO_paFyK9FihgPMH8r_vHa4IKMkSGfvAQ2fhPK_1H4&type=tcp&headerType=none#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-25T09:00:33.078Z"
+    },
+    {
+      "url": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0=@3.8.97.5:443#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-25T09:00:33.078Z"
+    },
     {
       "url": "vless://9ca7c028-2fe7-456e-bb13-e7043bdf299e@zibanabz.jonsonvip.ir:8080?encryption=none&security=reality&type=tcp&headerType=none&flow=xtls-rprx-vision&path=%2F%40zibanabz%40zibanabz%40zibanabz&sni=ssh.webdade.com&fp=firefox&pbk=aiFPeLurQNAOYZhwdXsYwxCxBgw6qg8rt0UvdrdNPTY&sid=ed516450fce897dd#%DA%A9%D8%A7%D9%86%D9%81%DB%8C%DA%AF%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%20%40zibanabz",
       "name": "ZibaNabz",
@@ -29947,60 +30001,6 @@
       "name": "MARAMBASHI",
       "source": "MARAMBASHI",
       "date": "2026-12-08T12:45:29.592Z"
-    },
-    {
-      "url": "vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.26:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn&sid=01#Tel%40MARAMBASHI%20%F0%9F%87%B8%F0%9F%87%AA",
-      "name": "MARAMBASHI",
-      "source": "MARAMBASHI",
-      "date": "2026-12-08T12:45:29.592Z"
-    },
-    {
-      "url": "vless://d65cc14c-f53f-4fe2-b262-97856601319c@169.40.42.35:443?security=reality&encryption=none&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=yahoo.com&sid=c39cc7310a#Tel%40MARAMBASHI%20%F0%9F%87%B8%F0%9F%87%AA",
-      "name": "MARAMBASHI",
-      "source": "MARAMBASHI",
-      "date": "2026-12-08T12:45:29.592Z"
-    },
-    {
-      "url": "vless://ad314faa-4153-4f50-9165-be9ba738bb1e@tr.subscriptionservice.ir:8443?security=&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com&headerType=http&type=tcp#MTMVPN-400",
-      "name": "proxy_mtm",
-      "source": "proxy_mtm",
-      "date": "2026-12-08T12:30:32.663Z"
-    },
-    {
-      "url": "vless://24491fcb-f180-4e9f-b091-36cfb2d918ce@194.58.68.192:443?security=reality&encryption=none&pbk=6bJTn_PjVC0zVkzv3157U0M1AbCc-W04t3Gh7mBgp3k&headerType=none&fp=chrome&spx=%2F080aa8f3a06c34f&type=tcp&flow=xtls-rprx-vision&sni=www.nos.nl&sid=1d8356aceee5f73a#MTMVPN-401",
-      "name": "proxy_mtm",
-      "source": "proxy_mtm",
-      "date": "2026-12-08T12:30:32.663Z"
-    },
-    {
-      "url": "vless://b8f74944-eece-4b77-bd5e-d7a37a737275@n-eu-oidh.amberfieldtech.com:8443?security=reality&encryption=none&pbk=BSTPquAsnsvB1y9zVfljcvDGPpZFPk6RjAOxrDrhrRw&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=n-eu-oidh.amberfieldtech.com&sid=3315a86ce173209a#MTMVPN-402",
-      "name": "proxy_mtm",
-      "source": "proxy_mtm",
-      "date": "2026-12-08T12:30:32.663Z"
-    },
-    {
-      "url": "vless://f72a1c13-8f4d-41f8-b481-4b1f753b1f8f@172.67.68.132:2083?pcs=6ABC529345B8CBC18EA49BFF3A9FA205A90647A44F2DAEC2250D250B7C7E47A4&security=tls&encryption=none&insecure=0&host=CP48btUgNxQVhX0Yn.d3kVLCx9b2.wOrKERs.dev&fp=chrome&type=ws&allowInsecure=0&sni=CP48btUgNxQVhX0Yn.d3kVLCx9b2.wOrKERs.dev#MTMVPN-403",
-      "name": "proxy_mtm",
-      "source": "proxy_mtm",
-      "date": "2026-12-08T12:30:32.663Z"
-    },
-    {
-      "url": "vmess://eyJhZGQiOiI1Ny4xMjkuMTMyLjIyMyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiZ29vZ2xlLmNvbSIsImlkIjoiYTI1Y2JmMTEtMjkwOC00YTFiLWEzYTgtOWE1NzE3NzdkY2EzIiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiL3ZtZXNzLz9lZCNUZWxlZ3JhbS0tLVBMQU5CX05FVC0tLVBMQU5CX05FVC0tLVBMQU5CX05FVC0tLVBMQU5CX05FVCIsInBjcyI6IiIsInBvcnQiOiI4MCIsInBzIjoiTVRNVlBOLTQwNCIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiJub25lIiwidHlwZSI6Ii0tLSIsInYiOiIyIiwidmNuIjoiIn0=",
-      "name": "proxy_mtm",
-      "source": "proxy_mtm",
-      "date": "2026-12-08T12:30:32.663Z"
-    },
-    {
-      "url": "vless://845f5627-0cbb-4bd1-b1ce-f50836a18ee9@4263735de24626gem.garluma.ir:3393?security=reality&alpn=h2&encryption=none&pbk=UOa0v_JpSPRPMO6ABMM7tIir-GclotOVfnbI2WqJGVE&headerType=none&fp=chrome&type=tcp&sni=www.hetzner.com&sid=9791feaccc1ca4d8#MTMVPN-406",
-      "name": "proxy_mtm",
-      "source": "proxy_mtm",
-      "date": "2026-12-08T12:30:32.663Z"
-    },
-    {
-      "url": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@15.236.39.0:443#MTMVPN-407",
-      "name": "proxy_mtm",
-      "source": "proxy_mtm",
-      "date": "2026-12-08T12:30:32.663Z"
     }
   ]
 }
