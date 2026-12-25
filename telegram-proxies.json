@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-25T15:15:33.636Z",
-  "count": 3852,
+  "updated": "2026-12-25T15:30:32.474Z",
+  "count": 3853,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=boost.fastprx.top&port=443&secret=ee5099fb539ecaf232c0f374bfcefd0265626f6f73742e666173747072782e746f70",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-25T15:30:28.606Z"
+    },
     {
       "url": "https://t.me/proxy?server=45.135.194.221&port=443&secret=dd27729feca8dbcd8008c3fa4f12d92793",
       "name": "oneclickvpnkeys",
