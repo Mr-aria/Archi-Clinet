@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-25T01:30:32.001Z",
+  "updated": "2026-12-25T04:30:33.142Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxMjI0Mg==@115.161.136.145:10099#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-25T04:30:31.703Z"
+    },
     {
       "url": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@89.40.166.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=chrome&spx=/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#",
       "name": "Farah_VPN",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://775c9d67-2ef3-47e8-8e23-656b68333da8@172.67.235.78:443?path=%2F1e0b190b5bbf9d36%3Fed%3D2560&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=web-flow-263808-gw.poryya22o.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=web-flow-263808-gw.poryya22o.workers.dev#MTMVPN-431",
-      "name": "proxy_mtm",
-      "source": "proxy_mtm",
-      "date": "2026-12-08T12:30:32.663Z"
-    },
-    {
-      "url": "vless://2c11e026-9a44-47f4-9232-712c7a5288ce@31.76.54.48:8443?mode=gun&security=reality&encryption=none&pbk=jp88R_lXu66nVjgq_T9sJxRsOw8q5gi9Fooi7JzW-04&fp=firefox&type=grpc&serviceName=telemetry.v1.IngestService%2FStreamEvents&sni=api-7j335.tokmods.top&sid=4a5338f3#MTMVPN-435",
       "name": "proxy_mtm",
       "source": "proxy_mtm",
       "date": "2026-12-08T12:30:32.663Z"
