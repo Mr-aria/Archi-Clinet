@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-25T18:45:33.408Z",
+  "updated": "2026-12-25T18:46:47.785Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@35.181.157.93:22222?encryption=none&security=none&type=tcp#(S103",
+      "name": "PrivateVPNs",
+      "source": "PrivateVPNs",
+      "date": "2026-12-25T18:46:41.025Z"
+    },
     {
       "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@23.166.88.7:19999#@ICV2RAY",
       "name": "icv2ray",
@@ -29995,12 +30001,6 @@
       "name": "Farah_VPN",
       "source": "Farah_VPN",
       "date": "2026-12-09T02:45:29.841Z"
-    },
-    {
-      "url": "vless://ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d@104.19.168.19:2096?&security=tls&fp=chrome&sni=1-5l3.pages.dev&type=ws&headerType=none&host=1-5l3.pages.dev&path=%2F#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-09T01:45:33.784Z"
     }
   ]
 }
