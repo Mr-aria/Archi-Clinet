@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-25T22:01:41.645Z",
+  "updated": "2026-12-25T22:31:34.433Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.49:8080#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-25T22:31:30.885Z"
+    },
+    {
+      "url": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.178:443#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-25T22:31:30.885Z"
+    },
     {
       "url": "vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGU5XHVkODNjXHVkZGVhIEpvaW4rVGVsZWdyYW06QEZhcmFoX1ZQTiBcdWQ4M2NcdWRkZTlcdWQ4M2NcdWRkZWEiLCJhZGQiOiI4Mi4xNTMuNjIuNDQiLCJwb3J0IjoxMjcwLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsInRscyI6InRscyIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1Iiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZX0=",
       "name": "Farah_VPN",
@@ -29986,18 +29998,6 @@
     },
     {
       "url": "vless://4001213f-540e-42b3-8b70-b812a6ae981f@9.205.153.93:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=2aaXoXf7hqQi_f0vYkhu_1oAcxrwwf4F6h51ljvz-lg&security=reality&sid=3e58f1cd0d95a553&sni=www.msftconnecttest.com&type=tcp#%F0%9F%93%9F40@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-12-09T10:46:34.405Z"
-    },
-    {
-      "url": "vless://7d63243c-983e-44db-a1b8-13dc3fd6f7a2@13.143.191.29:443?encryption=none&fp=&host=hu1.source-open.cc&mode=auto&path=%2Fhu1&pbk=msDTRAK9QO184QF4acSlPhN3Zve00pbblTiPpQh7eXg&security=reality&sni=hu1.source-open.cc&type=xhttp#%F0%9F%93%9F41@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-12-09T10:46:34.405Z"
-    },
-    {
-      "url": "vless://8b557c27-da14-4947-92d5-bbb75283c1b4@88.216.130.35:443?encryption=none&fp=&pbk=YbYk6IadxlJdeIXtZdTiMYqy1rSXUpUYcKzZJKzVjRg&security=reality&serviceName=sync.v1.RelayService&sid=1ffa7edc68cbee82&sni=store.shiftsforge.com&type=grpc#%F0%9F%93%9F42@oneclickvpnkeys",
       "name": "oneclickvpnkeys",
       "source": "oneclickvpnkeys",
       "date": "2026-12-09T10:46:34.405Z"
