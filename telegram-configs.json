@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-26T19:00:33.844Z",
+  "updated": "2026-12-26T19:01:35.928Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@38.86.135.168:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=%2F%3FTelegram---mehrosaboran&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%40mehrosaboran",
+      "name": "mehrosaboran",
+      "source": "mehrosaboran",
+      "date": "2026-12-26T19:01:34.029Z"
+    },
+    {
+      "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@46.105.222.156:19999#%40mehrosaboran",
+      "name": "mehrosaboran",
+      "source": "mehrosaboran",
+      "date": "2026-12-26T19:01:34.029Z"
+    },
     {
       "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@35.181.236.156:22222?encryption=none&security=none&type=tcp#(S103",
       "name": "PrivateVPNs",
@@ -29989,18 +30001,6 @@
       "name": "prrofile_purple",
       "source": "prrofile_purple",
       "date": "2026-12-09T20:15:34.091Z"
-    },
-    {
-      "url": "vless://accb5c85-acf5-43c8-a3f8-bdd775e86044@jo8uidai.zibayeman.com:8443?path=%2F&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=jo8uidai.zibayeman.com&fp=chrome&type=ws&allowInsecure=0&sni=jo8uidai.zibayeman.com#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29",
-      "name": "prrofile_purple",
-      "source": "prrofile_purple",
-      "date": "2026-12-09T20:15:34.091Z"
-    },
-    {
-      "url": "vless://976f82d9-0e6b-40ed-9c09-cafd06c4bc98@135.126.21.141:47443?security=reality&encryption=none&pbk=2-l612CTVIhib8m5qtGe1cFB1r9ob8K9ZONMKxy6vn8&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=tg.mech-pro.online&sid=73c41be2#Tel%40V2rayng_Fast%20%F0%9F%87%BA%F0%9F%87%B8",
-      "name": "V2rayng_Fast",
-      "source": "V2rayng_Fast",
-      "date": "2026-12-09T20:00:30.186Z"
     }
   ]
 }
