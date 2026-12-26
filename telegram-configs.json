@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-26T20:16:46.230Z",
+  "updated": "2026-12-26T20:30:33.019Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.37.161.55:22222?encryption=none&security=none&type=tcp#(S104",
+      "name": "PrivateVPNs",
+      "source": "PrivateVPNs",
+      "date": "2026-12-26T20:30:31.830Z"
+    },
     {
       "url": "vless://a152c293-96cd-403a-af32-ff9a2d6d0340@bugfreenet.outlineishere.cv:8080?security=reality&encryption=mlkem768x25519plus.native.0rtt.Swectew2S69NRStW9jFzZtiZUIogbr8FpmAVLFkKa1Q&pbk=H0mrmON6GtWiv5v8ar3r10qn08UYQVx11m9ov7JWW08&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&spx=%2F3d2922d4f259695&type=tcp&sni=www.sony.sk&sid=933ce0#",
       "name": "V2ray_official",
@@ -29995,12 +30001,6 @@
       "name": "Farah_VPN",
       "source": "Farah_VPN",
       "date": "2026-12-10T01:16:35.697Z"
-    },
-    {
-      "url": "vless://87f11bac-7d5a-408b-877b-5436bf9a1485@104.26.14.111:2096?sni=sayna-marazazian-try3324xyzcvbsfdg.pages.dev&type=ws&host=sayna-marazazian-try3324xyzcvbsfdg.pages.dev&path=/novels/torrent/teacher/pasargadcofp=firefox&security=tls#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-10T00:46:38.055Z"
     }
   ]
 }
