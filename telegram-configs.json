@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-26T01:45:33.346Z",
+  "updated": "2026-12-26T02:15:31.774Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGU5XHVkODNjXHVkZGVhIEpvaW4rVGVsZWdyYW06QEZhcmFoX1ZQTiBcdWQ4M2NcdWRkZTlcdWQ4M2NcdWRkZWEiLCJhZGQiOiIxNzguMjA4LjE4Ni44IiwicG9ydCI6MTI3MCwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJ0bHMiOiJ0bHMiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsInNraXAtY2VydC12ZXJpZnkiOnRydWV9",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-26T02:15:30.005Z"
+    },
+    {
+      "url": "vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGZhXHVkODNjXHVkZGY4IEpvaW4rVGVsZWdyYW06QEZhcmFoX1ZQTiBcdWQ4M2NcdWRkZmFcdWQ4M2NcdWRkZjgiLCJhZGQiOiIxODguMjA4LjQ5LjgiLCJwb3J0IjoxMjcwLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsInRscyI6InRscyIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1Iiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZX0=",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-26T02:15:30.005Z"
+    },
+    {
+      "url": "vless://ae63fc82-33cf-4e57-abf1-431067ee54ff@179.254.166.8:443?sni=rankbackoff.cleanfoodshop.org&type=grpc&serviceName=/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/&fp=firefox&security=tls#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-26T02:15:30.005Z"
+    },
     {
       "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@151.244.213.45:19999#",
       "name": "Farah_VPN",
@@ -29983,24 +30001,6 @@
       "name": "shh_proxy",
       "source": "shh_proxy",
       "date": "2026-12-09T11:45:29.953Z"
-    },
-    {
-      "url": "vless://5d6d933d-948e-40dc-896b-a56f63a6ec9d@bn.krypton.info.tr:1500?security=reality&alpn=h3%2Ch2%2Chttp%2F1.1&encryption=mlkem768x25519plus.native.0rtt.dJfiBjt1uhgUJkOXFTdvasYLBkSUS3AivBdEFPNbjBw&pbk=AmZpQrL6anpwch9Gr84yoLo4-87Ubpt9lH0lfUBZgD0&host=bn.krypton.info.tr&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=arxiv.org&sid=392c2513a04dfb37#Telegram%20%40mtmvpn%20",
-      "name": "proxy_mtm",
-      "source": "proxy_mtm",
-      "date": "2026-12-09T11:30:34.661Z"
-    },
-    {
-      "url": "vless://6b29ebf9-df6a-472d-bcd1-f4ee439e23c7@107.191.47.150:8443?security=tls&encryption=none&insecure=0&host=mf07wzul.zibayeman.com&fp=chrome&type=ws&allowInsecure=0&sni=mf07wzul.zibayeman.com#Telegram%20%40mtmvpn%20",
-      "name": "proxy_mtm",
-      "source": "proxy_mtm",
-      "date": "2026-12-09T11:30:34.661Z"
-    },
-    {
-      "url": "vless://5d6d933d-948e-40dc-896b-a56f63a6ec9d@no.krypton.info.tr:1111?mode=auto&security=none&encryption=mlkem768x25519plus.native.0rtt.6Sv4CZPHf__cSOcj5tOkpMKLPp2RtsOCNu7gyeNoxT4&host=no.krypton.info.tr&type=xhttp#Telegram%20%40mtmvpn%20",
-      "name": "proxy_mtm",
-      "source": "proxy_mtm",
-      "date": "2026-12-09T11:30:34.661Z"
     }
   ]
 }
