@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-26T16:46:32.533Z",
+  "updated": "2026-12-26T17:00:39.748Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@3.9.27.169:22222?encryption=none&security=none&type=tcp#(S102",
+      "name": "PrivateVPNs",
+      "source": "PrivateVPNs",
+      "date": "2026-12-26T17:00:37.957Z"
+    },
     {
       "url": "vless://fc27b8cf-e2d4-4e72-a6bb-b87c73476257@65.109.219.49:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=5jZHFhjZlqvsukF_WDvL5JRukrPOyqQb144NbPJdjV4&security=reality&sid=e0a9a29791b649a4&sni=www.ubuntu.com&type=tcp#%E2%9B%8462@oneclickvpnkeys",
       "name": "oneclickvpnkeys",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@nl.alpheratzz.org:8443?security=tls&encryption=none&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=api-v2-6b128932.vmagnum.win#",
-      "name": "V2ray_official",
-      "source": "V2ray_official",
-      "date": "2026-12-09T19:00:29.744Z"
-    },
-    {
-      "url": "vless://34f62515-e6bf-458a-a823-09332361cc5d@155.138.156.13:8443?path=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&encryption=none&host=lfk45ky1.zibayeman.com&fp=chrome&type=ws&sni=lfk45ky1.zibayeman.com#",
       "name": "V2ray_official",
       "source": "V2ray_official",
       "date": "2026-12-09T19:00:29.744Z"
