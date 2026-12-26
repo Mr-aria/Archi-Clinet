@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-26T02:15:31.774Z",
+  "updated": "2026-12-26T04:15:35.118Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.153.62.145:19999#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-26T04:15:33.098Z"
+    },
     {
       "url": "vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGU5XHVkODNjXHVkZGVhIEpvaW4rVGVsZWdyYW06QEZhcmFoX1ZQTiBcdWQ4M2NcdWRkZTlcdWQ4M2NcdWRkZWEiLCJhZGQiOiIxNzguMjA4LjE4Ni44IiwicG9ydCI6MTI3MCwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJ0bHMiOiJ0bHMiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsInNraXAtY2VydC12ZXJpZnkiOnRydWV9",
       "name": "Farah_VPN",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://88360a6d-0fd7-49ef-ad06-6397fc7a80e5@substack.com:8443?path=%2F&security=tls&alpn=h2%2C%20http%2F1.1%2C%20h3&encryption=none&insecure=0&host=nox.therealcs.shop&fp=chrome&type=ws&allowInsecure=0&sni=nox.therealcs.shop#%40Shh_Proxy-New%C2%B9%C2%B9",
-      "name": "shh_proxy",
-      "source": "shh_proxy",
-      "date": "2026-12-09T11:45:29.953Z"
-    },
-    {
-      "url": "vless://b56a7590-d6fc-461f-8bbf-bbaa02e33747@tajomk.co.uk:2083?security=reality&encryption=none&pbk=5vA8j4TqM3oC_Y0ot3ZM5ZtvGAm2y6xWKtwgFi7fhXU&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision…",
       "name": "shh_proxy",
       "source": "shh_proxy",
       "date": "2026-12-09T11:45:29.953Z"
