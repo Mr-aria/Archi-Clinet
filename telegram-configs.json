@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-26T13:46:34.831Z",
+  "updated": "2026-12-26T14:15:35.319Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@79.127.184.104:19999#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-26T14:15:33.165Z"
+    },
+    {
+      "url": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.181:443#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-26T14:15:33.165Z"
+    },
     {
       "url": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@172.99.189.219:8443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=adfstat.yandex.ru&type=tcp#%E2%9B%8431@oneclickvpnkeys",
       "name": "oneclickvpnkeys",
@@ -29989,18 +30001,6 @@
       "name": "mehrosaboran",
       "source": "mehrosaboran",
       "date": "2026-12-09T17:45:30.064Z"
-    },
-    {
-      "url": "vless://656823aa-f266-4698-b462-1c7d68076d14@18.173.205.64:443?path=%2F%3F--%3Fed%3D2560&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=d2xs59pu74epaq.cloudfront.net&fp=chrome&type=ws&allowInsecure=0&sni=d2xs59pu74epaq.cloudfront.net#Telegram%20%40mtmvpn%20",
-      "name": "proxy_mtm",
-      "source": "proxy_mtm",
-      "date": "2026-12-09T17:31:36.385Z"
-    },
-    {
-      "url": "vless://656823aa-f266-4698-b462-1c7d68076d14@18.173.205.64:443?path=%2F%3F---%---%40---%---%&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=d2xs59pu74epaq.cloudfront.net&fp=chrome&type=ws&allowInsecure=0&sni=d2xs59pu74epaq.cloudfront.net#Telegram%20%40mtmvpn%20",
-      "name": "proxy_mtm",
-      "source": "proxy_mtm",
-      "date": "2026-12-09T17:31:36.385Z"
     }
   ]
 }
