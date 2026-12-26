@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-26T15:01:39.057Z",
-  "count": 3890,
+  "updated": "2026-12-26T15:45:32.943Z",
+  "count": 3891,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=62.60.184.104&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "MTP_roto",
+      "source": "MTP_roto",
+      "date": "2026-12-26T15:45:30.087Z"
+    },
     {
       "url": "https://t.me/proxy?server=62.60.184.99&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
       "name": "YamYamProxy",
