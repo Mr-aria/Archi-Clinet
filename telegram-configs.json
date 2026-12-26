@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-26T13:00:34.594Z",
+  "updated": "2026-12-26T13:15:33.439Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@152.233.20.235:19999#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-26T13:15:31.960Z"
+    },
+    {
+      "url": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@64.204.147.25:52014?encryption=none&flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&type=tcp&headerType=none#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-26T13:15:31.960Z"
+    },
+    {
+      "url": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@38.86.135.39:52014?security=reality&type=tcp&packetEncoding=xudp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&encryption=none#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-26T13:15:31.960Z"
+    },
     {
       "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@52.47.141.56:22222?encryption=none&security=none&type=tcp#(S104",
       "name": "PrivateVPNs",
@@ -29983,24 +30001,6 @@
       "name": "PrivateVPNs",
       "source": "PrivateVPNs",
       "date": "2026-12-09T17:01:41.020Z"
-    },
-    {
-      "url": "vless://db80088c-32a1-4cb8-a907-0f3cb7844152@ru1.japancase.site:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=ru1.japancase.site&pbk=SiwxBWpYrdcS70DDnr0yBrTgpJY-MiqKiOs3_yjK1Cc&sid=5b555442d5975d6b&fp=edge#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-09T16:46:35.403Z"
-    },
-    {
-      "url": "vless://656823aa-f266-4698-b462-1c7d68076d14@18.173.205.64:443?sni=d2xs59pu74epaq.cloudfront.net&alpn=http/1.1&type=ws&host=d2xs59pu74epaq.cloudfront.net&path=/?Telegram---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24//fp=chrome&security=tls#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-09T16:46:35.403Z"
-    },
-    {
-      "url": "vless://656823aa-f266-4698-b462-1c7d68076d14@18.245.62.76:443?sni=d2a1gr4sy2alwn.cloudfront.net&alpn=http/1.1&type=ws&host=d2a1gr4sy2alwn.cloudfront.net&path=/?Telegram---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24//fp=chrome&security=tls#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-09T16:46:35.403Z"
     }
   ]
 }
