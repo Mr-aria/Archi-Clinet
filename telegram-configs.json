@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-27T18:00:31.821Z",
+  "updated": "2026-12-27T18:31:39.364Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://8f1b3638-1be6-44e7-9f8a-2788ec386ff2@62.144.51.114:443?security=reality&encryption=none&pbk=NG00hb2Ld0QT8VuLMIG-JYpE0KFylM4wnBHtomh2vXk&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.hetzner.com&sid=fcc47a02030a5e99#Telegram%20%40mtmvpn%20",
+      "name": "proxy_mtm",
+      "source": "proxy_mtm",
+      "date": "2026-12-27T18:31:37.549Z"
+    },
     {
       "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.114.120.169:19999#@ICV2RAY",
       "name": "icv2ray",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://b97f0812-31dd-4855-9e6d-c27d235e7637@178.214.125.5:443?security=reality&encryption=none&pbk=ZxCwJxbsZWJYYCPzeWj7_fxJMVhwh4XGfpvjmEIQjHY&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=7k2mx9qvwp.mail.ru&sid=6172ba9cffe9c22f#Telegram%20%40mtmvpn%20",
-      "name": "proxy_mtm",
-      "source": "proxy_mtm",
-      "date": "2026-12-10T14:31:33.712Z"
-    },
-    {
-      "url": "vless://13982bad-0fae-4878-aafc-b185c8422abc@196.240.6.121:443?mode=auto&security=tls&alpn=h2&encryption=none&insecure=0&fp=firefox&type=xhttp&allowInsecure=0&sni=13982bad.ferrin.uk#Telegram%20%40mtmvpn%20",
       "name": "proxy_mtm",
       "source": "proxy_mtm",
       "date": "2026-12-10T14:31:33.712Z"
