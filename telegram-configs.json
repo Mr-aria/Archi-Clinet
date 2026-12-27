@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-27T01:30:33.175Z",
+  "updated": "2026-12-27T02:24:21.660Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@162.251.62.31:19999#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-27T02:24:18.985Z"
+    },
     {
       "url": "vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@196.196.148.227:443?encryption=none&security=reality&sni=6d0d3ct.se5.h1clayd.shop&fp=firefox&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&sid=5d790b096b251cd7&type=tcp&headerType=none#",
       "name": "Farah_VPN",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://106a7dd1-8701-4016-82fb-eb75226390ff@status.kwaratskhelia.top:4443?encryption=none&fp=&mode=stream-one&path=%2Fapi%2Fv2%2Fsync&pbk=22mH2kO_6Q43slZjf-njD9TMv9xeYMA1P28PzEtqOWo&security=reality&sni=status.kwaratskhelia.top&type=xhttp#%F0%9F%93%9F92@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-12-10T05:00:30.172Z"
-    },
-    {
-      "url": "vless://bb48557d-6406-4b2a-b371-86876221eee6@194.238.79.149:443?encryption=none&security=none&type=tcp#%F0%9F%92%A01@oneclickvpnkeys",
       "name": "oneclickvpnkeys",
       "source": "oneclickvpnkeys",
       "date": "2026-12-10T05:00:30.172Z"
