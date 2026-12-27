@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-27T18:31:39.364Z",
+  "updated": "2026-12-27T19:01:41.623Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.39.207.220:22222?encryption=none&security=none&type=tcp#(S103",
+      "name": "PrivateVPNs",
+      "source": "PrivateVPNs",
+      "date": "2026-12-27T19:01:39.328Z"
+    },
     {
       "url": "vless://8f1b3638-1be6-44e7-9f8a-2788ec386ff2@62.144.51.114:443?security=reality&encryption=none&pbk=NG00hb2Ld0QT8VuLMIG-JYpE0KFylM4wnBHtomh2vXk&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.hetzner.com&sid=fcc47a02030a5e99#Telegram%20%40mtmvpn%20",
       "name": "proxy_mtm",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://d44728ab-b37e-4e6f-b9c0-b3f0e9e5fb67@18.64.211.61:443?security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=d3hyb2kq2ef9jr.cloudfront.net&fp=chrome&type=ws&allowInsecure=0&sni=d3hyb2kq2ef9jr.cloudfront.net#Telegram%20%40mtmvpn%20",
-      "name": "proxy_mtm",
-      "source": "proxy_mtm",
-      "date": "2026-12-10T14:31:33.712Z"
-    },
-    {
-      "url": "vless://b97f0812-31dd-4855-9e6d-c27d235e7637@178.214.125.5:443?security=reality&encryption=none&pbk=ZxCwJxbsZWJYYCPzeWj7_fxJMVhwh4XGfpvjmEIQjHY&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=7k2mx9qvwp.mail.ru&sid=6172ba9cffe9c22f#Telegram%20%40mtmvpn%20",
       "name": "proxy_mtm",
       "source": "proxy_mtm",
       "date": "2026-12-10T14:31:33.712Z"
