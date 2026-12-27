@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-27T18:46:42.351Z",
-  "count": 3955,
+  "updated": "2026-12-27T20:31:48.235Z",
+  "count": 3956,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=85.133.194.12&port=2020&secret=00000000000000000000000000000000",
+      "name": "free_vpn02",
+      "source": "free_vpn02",
+      "date": "2026-12-27T20:31:32.721Z"
+    },
     {
       "url": "https://t.me/proxy?server=138.199.220.230&port=8443&secret=dd104462821249bd7ac519130220c25d09",
       "name": "MTP_roto",
