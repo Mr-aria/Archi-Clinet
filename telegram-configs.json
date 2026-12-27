@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-27T06:16:33.170Z",
+  "updated": "2026-12-27T06:46:41.745Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://ca52e2b6-fb9f-4dac-b6dc-49da9923f251@209.200.246.148:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.cloudflare.com&fp=firefox&flow=xtls-rprx-vision&sid=f98843107912e782&pbk=uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-27T06:46:38.693Z"
+    },
     {
       "url": "ss://YWVzLTI1Ni1nY206Y2RCSURWNDJEQ3duZklO@51.79.85.185:8118#",
       "name": "Farah_VPN",
@@ -29995,12 +30001,6 @@
       "name": "V2ray_Alpha",
       "source": "V2ray_Alpha",
       "date": "2026-12-10T06:46:35.604Z"
-    },
-    {
-      "url": "vless://814bd064-544d-4255-a070-5705c03f6da9@67.220.73.204:16016?security=reality&type=tcp&packetEncoding=xudp&sni=www.apple.com&fp=chrome&flow=xtls-rprx-vision&sid=48050fab&pbk=k2hPp0tTW0Da-HK94wYpSCLbuK44LfGqC2MSJIM1Ti0#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-10T06:46:35.345Z"
     }
   ]
 }
