@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-27T12:15:33.096Z",
-  "count": 3931,
+  "updated": "2026-12-27T12:45:34.715Z",
+  "count": 3932,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=79.172.204.157&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
+      "name": "mehrosaboran",
+      "source": "mehrosaboran",
+      "date": "2026-12-27T12:45:33.783Z"
+    },
     {
       "url": "https://t.me/proxy?server=62.60.184.105&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
       "name": "YamYamProxy",
