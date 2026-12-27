@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-27T11:00:30.955Z",
+  "updated": "2026-12-27T11:01:36.750Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.37.160.186:22222?encryption=none&security=none&type=tcp#(S103",
+      "name": "PrivateVPNs",
+      "source": "PrivateVPNs",
+      "date": "2026-12-27T11:01:33.785Z"
+    },
     {
       "url": "vless://d11ba951-ffc0-48f0-9058-beef0d340c87@5.149.254.13:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=GrQb3mGyQCZk2HY-46YyA7VTG7-KUNWjSgUKxSh-D14&security=reality&sid=992550e8bb0f53a6&sni=www.ubuntu.com&type=tcp#%E2%9B%B8%EF%B8%8F31@oneclickvpnkeys",
       "name": "oneclickvpnkeys",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://e22e58e8-6834-4d09-896f-b49e0099062c@DEONE.zqpm.ir:22421?security=reality&encryption=none&pbk=PF8LdirtBEOQ_w9-1-i3mhgeFYbIQ1iOu1FPCfxUHQo&headerType=none&fp=chrome&type=tcp&sni=yahoo.com&sid=2efbb0033df59520#@ICV2RAY",
-      "name": "icv2ray",
-      "source": "icv2ray",
-      "date": "2026-12-10T11:00:32.968Z"
-    },
-    {
-      "url": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@47.91.78.232:443#@ICV2RAY",
       "name": "icv2ray",
       "source": "icv2ray",
       "date": "2026-12-10T11:00:32.968Z"
