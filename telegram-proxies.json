@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-27T17:15:34.574Z",
-  "count": 3943,
+  "updated": "2026-12-27T17:16:52.301Z",
+  "count": 3946,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=85.133.194.247&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "free_netplus",
+      "source": "free_netplus",
+      "date": "2026-12-27T17:16:40.807Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=85.133.194.249&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "free_netplus",
+      "source": "free_netplus",
+      "date": "2026-12-27T17:16:40.807Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=85.133.194.250&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "free_netplus",
+      "source": "free_netplus",
+      "date": "2026-12-27T17:16:40.807Z"
+    },
     {
       "url": "https://t.me/proxy?server=85.133.219.113&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
       "name": "ProxyMTProto",
