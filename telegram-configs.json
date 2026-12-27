@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-27T16:30:33.378Z",
+  "updated": "2026-12-27T16:46:34.921Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@151.244.213.36:19999#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-27T16:46:32.139Z"
+    },
     {
       "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@154.47.19.38:19999#",
       "name": "V2ray_official",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@172.64.150.205:2083?path=%2F%3FTELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI%3Fed%3D2560&security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=ios&type=ws&allowInsecure=0&sni=site.check-looks.space#Tel%40MARAMBASHI%20%F0%9F%87%A7%F0%9F%87%B7",
-      "name": "MARAMBASHI",
-      "source": "MARAMBASHI",
-      "date": "2026-12-10T13:46:29.945Z"
-    },
-    {
-      "url": "vless://696a23e6-12b3-43e6-bdfe-e5c0a9d21242@103.17.203.156:443?security=reality&encryption=none&pbk=qTqup8CcM30uUD6WZItyftJnC_BF7R8HGGTjlWRXHSo&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=pl01.stillgrid.net&sid=54e6b22bb76580ce#Tel%40MARAMBASHI%20%F0%9F%87%A7%F0%9F%87%B7",
       "name": "MARAMBASHI",
       "source": "MARAMBASHI",
       "date": "2026-12-10T13:46:29.945Z"
