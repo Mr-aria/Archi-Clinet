@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-27T20:31:38.727Z",
+  "updated": "2026-12-27T20:45:31.159Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "trojan://m%69t%69vpn@208.103.161.248:443?pcs=269860ac87ec93b0940ffdda080a568911f4af517b1967e5535a4355f558f4c4&path=%2Fmitivpn%3F&security=tls&alpn=http%2F1.1&insecure=0&host=sh%61h.m%69t%69.l%69f%65Styl%65.&fp=chrome&type=ws&allowInsecure=0&sni=shah.miti.lifeStyle#%40bored_vpn",
+      "name": "mehrosaboran",
+      "source": "mehrosaboran",
+      "date": "2026-12-27T20:45:30.392Z"
+    },
+    {
+      "url": "trojan://m%69t%69vpn@216.24.57.245:443?pcs=269860ac87ec93b0940ffdda080a568911f4af517b1967e5535a4355f558f4c4&path=%2Fmitivpn%3F&security=tls&alpn=http%2F1.1&insecure=0&host=sh%61h.m%69t%69.l%69f%65Styl%65.&fp=chrome&type=ws&allowInsecure=0&sni=shah.miti.lifeStyle#%40bored_vpn",
+      "name": "mehrosaboran",
+      "source": "mehrosaboran",
+      "date": "2026-12-27T20:45:30.392Z"
+    },
     {
       "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.236.173.211:22222?encryption=none&security=none&type=tcp#(S104",
       "name": "PrivateVPNs",
@@ -29989,18 +30001,6 @@
       "name": "V2ray_official",
       "source": "V2ray_official",
       "date": "2026-12-10T16:31:32.824Z"
-    },
-    {
-      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@18.168.158.184:22222?encryption=none&security=none&type=tcp#(S101",
-      "name": "PrivateVPNs",
-      "source": "PrivateVPNs",
-      "date": "2026-12-10T16:15:33.508Z"
-    },
-    {
-      "url": "vmess://eyJhZGQiOiIxNTQuNDcuMTkuMjI1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoiQFNoaF9Qcm94eS1OZXfCsiIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiIiLCJ2IjoiMiIsInZjbiI6IiJ9",
-      "name": "shh_proxy",
-      "source": "shh_proxy",
-      "date": "2026-12-10T15:30:32.185Z"
     }
   ]
 }
