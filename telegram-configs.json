@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-27T09:16:42.363Z",
+  "updated": "2026-12-27T09:31:33.908Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@52.56.156.142:22222?encryption=none&security=none&type=tcp#(S102",
+      "name": "PrivateVPNs",
+      "source": "PrivateVPNs",
+      "date": "2026-12-27T09:31:31.515Z"
+    },
     {
       "url": "vless://8ebb90ec-bc3e-4a67-b230-040cb9fd2229@aws23-5f99.ir-learn.com:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dzeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=aws23-5f99.ir-learn.com#%40V2ray_Alpha%F0%9F%A6%BD%209",
       "name": "V2ray_Alpha",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://bf4a73fb-a07f-4e76-9d60-254347aebea1@48.102.143.105:8443?mode=gun&security=reality&encryption=none&authority=TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&pbk=ToEUItAN5Af4NmizWY-S0D94mBxAf60mCxOa2Ogm33I&fp=firefox&type=grpc&serviceName=api&sni=chatgpt.com#Tel%40MARAMBASHI%20%F0%9F%87%AC%F0%9F%87%A7",
-      "name": "MARAMBASHI",
-      "source": "MARAMBASHI",
-      "date": "2026-12-10T09:46:30.604Z"
-    },
-    {
-      "url": "vless://bf4a73fb-a07f-4e76-9d60-254347aebea1@fi-reserv.alderfield.apruxdomain.xyz:8443?mode=gun&security=reality&encryption=none&authority=TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&pbk=curfgvydJgmpmijm6QcMRHKk_BB1UADfhexLuh0pYAI&fp=firefox&type=grpc&serviceName=api&sni=chatgpt.com#Tel%40MARAMBASHI%20%F0%9F%87%AC%F0%9F%87%A7",
       "name": "MARAMBASHI",
       "source": "MARAMBASHI",
       "date": "2026-12-10T09:46:30.604Z"
