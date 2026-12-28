@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-28T16:31:35.106Z",
+  "updated": "2026-12-28T16:45:33.269Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@18.171.50.92:22222?encryption=none&security=none&type=tcp#(S102",
+      "name": "PrivateVPNs",
+      "source": "PrivateVPNs",
+      "date": "2026-12-28T16:45:31.851Z"
+    },
     {
       "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@leviko-nl8644.shopingggg.ir:19999#@ICV2RAY",
       "name": "icv2ray",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://055a1ce8-2a16-4a0d-a2c2-22826c9b2413@47.253.226.114:443?security=reality&encryption=none&pbk=Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc&headerType=&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com#MTMVPN-509",
-      "name": "proxy_mtm",
-      "source": "proxy_mtm",
-      "date": "2026-12-11T11:45:32.208Z"
-    },
-    {
-      "url": "vless://50414e45-4c5f-5a45-5553-3a16f3365f2c@45.194.53.197:443?path=%2Fstream%2FPANEL_ZEUS%2F3a16f3365f2c&security=tls&encryption=none&insecure=0&host=exzomne9uess.ssegfsgvfetgsvbherbsderhsbehwh.workers.dev&type=ws&allowInsecure=0&sni=exzomne9uess.ssegfsgvfetgsvbherbsderhsbehwh.workers.dev#MTMVPN-510",
       "name": "proxy_mtm",
       "source": "proxy_mtm",
       "date": "2026-12-11T11:45:32.208Z"
