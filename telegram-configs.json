@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-28T18:00:33.347Z",
+  "updated": "2026-12-28T18:30:33.286Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://eaeb9077-b90c-45e3-a52c-da847f5f86d7@5.61.28.51:443?security=tls&encryption=none&insecure=0&host=%2F&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=v5p.sabermusic.ir#%40V2ray_Alpha%F0%9F%8D%97%201",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2026-12-28T18:30:32.016Z"
+    },
+    {
+      "url": "vmess://eyJhZGQiOiI2Mi42MC4xNDYuODMiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6Ii8iLCJpZCI6IjJlNTYxZjg1LWIwYmYtNGEzMS04OTg4LTg2ZmFiZmVmMTNmNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiNTA1MCIsInBzIjoiQFYycmF5X0FscGhh8J+NlyA0Iiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIifQ==",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2026-12-28T18:30:32.016Z"
+    },
+    {
+      "url": "vless://84bee45a-6ccc-446b-8bf1-65cbc04bbe77@uk.soonteam.online:443?mode=auto&path=%2Fe%40SoonTeam&security=reality&encryption=none&extra=%7B%22mode%22%3A%22auto%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&pbk=sXkN3GZh4w2kdsiTrskKEqvZw-CfSIv8M6XHKBzbYj8&host=www.speedtest.net&fp=chrome&spx=%2F1ac45bb68f41941&type=xhttp&sni=mongodb.com&sid=3c139a393c813a#%40V2ray_Alpha%F0%9F%8D%97%206",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2026-12-28T18:30:32.016Z"
+    },
     {
       "url": "vmess://eyJhZGQiOiI2NC4yMDQuMTQ3LjEzNCIsImFpZCI6MCwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOjEyNzAsInBzIjoiXHVkODNjXHVkZGU5XHVkODNjXHVkZGVhIEpvaW4rVGVsZWdyYW06QEZhcmFoX1ZQTiBcdWQ4M2NcdWRkZTlcdWQ4M2NcdWRkZWEiLCJzY3kiOiJhdXRvIiwic2VjdXJpdHkiOiJhdXRvIiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZSwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=",
       "name": "Farah_VPN",
@@ -29983,24 +30001,6 @@
       "name": "V2ray_Alpha",
       "source": "V2ray_Alpha",
       "date": "2026-12-11T13:30:33.002Z"
-    },
-    {
-      "url": "vless://55bd4521-3f45-4749-9855-6f37d0140984@48.102.204.17:2083?security=reality&encryption=none&pbk=YgWl7PTPUyepnWLa9bAy7P5KJP2aAqhBZ8btviIqFEY&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.amd.com&sid=28dc0db9e90f71b4#%40V2ray_Alpha%F0%9F%8F%88%209",
-      "name": "V2ray_Alpha",
-      "source": "V2ray_Alpha",
-      "date": "2026-12-11T13:30:33.002Z"
-    },
-    {
-      "url": "vless://4c687ae5-3a56-4269-950c-ea7306db566d@miva.netvia.ir:443?mode=auto&security=tls&alpn=h3%2Ch2%2Chttp%2F1.1&encryption=none&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=nevra.netvia.ir#%40V2ray_Alpha%F0%9F%8F%88%2010",
-      "name": "V2ray_Alpha",
-      "source": "V2ray_Alpha",
-      "date": "2026-12-11T13:30:33.002Z"
-    },
-    {
-      "url": "vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGY4XHVkODNjXHVkZGVjIEpvaW4rVGVsZWdyYW06QEZhcmFoX1ZQTiBcdWQ4M2NcdWRkZjhcdWQ4M2NcdWRkZWMiLCJhZGQiOiI4LjIyMi4xNzIuMTQ2IiwicG9ydCI6IjU0MzI3IiwidHlwZSI6Im5vbmUiLCJpZCI6IjhhM2QwM2JjLTliMzUtNDNiNC1kOTAxLWM4NTMxZjJiYmM2ZCIsImFpZCI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvcGFnZXMiLCJob3N0IjoiIiwidGxzIjoiIiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZX0=",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-11T13:30:32.642Z"
     }
   ]
 }
