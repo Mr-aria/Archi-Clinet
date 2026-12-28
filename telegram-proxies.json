@@ -1,7 +1,55 @@
 {
-  "updated": "2026-12-28T08:45:36.186Z",
-  "count": 3960,
+  "updated": "2026-12-28T09:00:36.763Z",
+  "count": 3968,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?port=8880&port=2020&secret=EERighJJvXrFGRMCIMJdCQ&server=85.133.194.242&server=62.60.190.26&secret=EERighJJvXrFGRMCIMJdCQAAAA",
+      "name": "free_netplus",
+      "source": "free_netplus",
+      "date": "2026-12-28T09:00:29.987Z"
+    },
+    {
+      "url": "https://t.me/proxy?port=8880&port=2020&secret=EERighJJvXrFGRMCIMJdCQAAAA&server=85.133.194.243&server=62.60.190.26&secret=EERighJJvXrFGRMCIMJdCQAAAA",
+      "name": "free_netplus",
+      "source": "free_netplus",
+      "date": "2026-12-28T09:00:29.987Z"
+    },
+    {
+      "url": "https://t.me/proxy?port=8880&port=2020&secret=EERighJJvXrFGRMCIMJdCQ&server=85.133.194.241&server=62.60.190.26&secret=EERighJJvXrFGRMCIMJdCQAAAA",
+      "name": "free_netplus",
+      "source": "free_netplus",
+      "date": "2026-12-28T09:00:29.987Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=85.133.199.197&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "free_netplus",
+      "source": "free_netplus",
+      "date": "2026-12-28T09:00:29.987Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=85.133.199.198&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "free_netplus",
+      "source": "free_netplus",
+      "date": "2026-12-28T09:00:29.987Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=85.133.199.199&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "free_netplus",
+      "source": "free_netplus",
+      "date": "2026-12-28T09:00:29.987Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=85.133.199.201&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "free_netplus",
+      "source": "free_netplus",
+      "date": "2026-12-28T09:00:29.987Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=85.133.199.135&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "free_netplus",
+      "source": "free_netplus",
+      "date": "2026-12-28T09:00:29.987Z"
+    },
     {
       "url": "https://t.me/proxy?server=host.banafsh.co.uk&port=2083&secret=eeNEgYdJvXrFGRMCIMJdCQ",
       "name": "iRoProxy",
