@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-28T10:46:45.016Z",
-  "count": 3970,
+  "updated": "2026-12-28T12:16:42.881Z",
+  "count": 3971,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=85.133.219.123&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-28T12:16:35.682Z"
+    },
     {
       "url": "https://t.me/proxy?server=TabLes.tamarwood.com&port=8443&secret=eed9fe66b4e3675c12e448203af46ae2ec616c646572706174682e6272656e6b746563682e636f6d",
       "name": "ProxyMTProto",
