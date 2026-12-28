@@ -1,7 +1,31 @@
 {
-  "updated": "2026-12-28T19:34:18.156Z",
+  "updated": "2026-12-28T20:00:31.559Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://3bdb9b1b-7d0f-4ec0-a9b5-e141ea66ce2d@11a3aet.al1.safetunn.shop:443?security=reality&encryption=none&pbk=7hfcirs6-nnlG8lUlMjxMjAkDYYqcTQ68QtZXFy6SWI&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=11a3aet.al1.safetunn.shop&sid=8a554f2a5bffb13f#Tel%40MARAMBASHI%20%F0%9F%87%BA%F0%9F%87%A6",
+      "name": "MARAMBASHI",
+      "source": "MARAMBASHI",
+      "date": "2026-12-28T20:00:30.118Z"
+    },
+    {
+      "url": "vless://7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa@de2.lalibobi.online:443?security=reality&encryption=none&pbk=TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=rheinmode.rtxownerez.com&sid=569eb4ca6edbd45f#Tel%40MARAMBASHI%20%F0%9F%87%BA%F0%9F%87%A6",
+      "name": "MARAMBASHI",
+      "source": "MARAMBASHI",
+      "date": "2026-12-28T20:00:30.118Z"
+    },
+    {
+      "url": "vless://4bd9a50d-204f-4df6-a8a8-120f4c4d0e61@195.123.240.202:443?security=reality&encryption=none&pbk=aHhylDmJKn--tWe46ToBKG37oQcAIkK1LEqMUv271ls&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.ubuntu.com&sid=b62a206e928f79e5#%40MARAMBASHI%20%F0%9F%87%A9%F0%9F%87%AA%20",
+      "name": "MARAMBASHI",
+      "source": "MARAMBASHI",
+      "date": "2026-12-28T20:00:30.118Z"
+    },
+    {
+      "url": "vless://cb50423e-92a1-4afb-b767-8bd6bc435b67@31.70.206.203:443?security=reality&encryption=none&pbk=k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=edge&type=tcp&flow=xtls-rprx-vision&sni=storage.yandexcloud.net&sid=c44bcdb731f12c41#Tel%40MARAMBASHI%20%F0%9F%87%A9%F0%9F%87%AA%20%D9%87%D9%85%D8%B1%D8%A7%D9%86%D8%B3%D9%84",
+      "name": "MARAMBASHI",
+      "source": "MARAMBASHI",
+      "date": "2026-12-28T20:00:30.118Z"
+    },
     {
       "url": "vless://f50c6965-df53-46fb-8015-bb7633af6835@45.132.245.195:31012?encryption=none&flow=xtls-rprx-vision&fp=&pbk=0gn5xUYhgS8PJZGSuJDhT3jNchLO4d0HN0a3r3mXEXw&security=reality&sid=73c3c657&sni=apple.com&type=tcp#%F0%9F%A5%B691@oneclickvpnkeys",
       "name": "oneclickvpnkeys",
@@ -29977,30 +30001,6 @@
       "name": "outline_vpn",
       "source": "outline_vpn",
       "date": "2026-12-11T18:00:28.930Z"
-    },
-    {
-      "url": "vless://cebc5f19-18d9-48e6-9029-fb4b04caf393@45.38.143.210:30584?security=reality&encryption=none&pbk=2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y&headerType=none&type=tcp&sni=m.vk.com&sid=67ece882d65d0f1a#YFZ%20736%20%40Outline_Vpn",
-      "name": "outline_vpn",
-      "source": "outline_vpn",
-      "date": "2026-12-11T18:00:28.930Z"
-    },
-    {
-      "url": "vless://d10ea503-b527-4b00-8636-bdf5d44845af@dr.lezzatflow.ir:8080?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=direct.tkteam-shop.com#YFZ%20737%20%40Outline_Vpn",
-      "name": "outline_vpn",
-      "source": "outline_vpn",
-      "date": "2026-12-11T18:00:28.930Z"
-    },
-    {
-      "url": "vless://adb6dbbd-b9bb-4ba9-bf4c-474f58b049db@mych.lostgaming.ir:2626?mode=auto&path=%2FDeliveryxut%2F%2F&security=reality&encryption=mlkem768x25519plus.native.0rtt.lXgnMVFwg4gX2HKZIPtjlSNS_QzQjs_uklSPbTzImgo&pbk=3ie1FxvUVye5Vxv5dPjiGSbkVELMvUVJ_NrPdSB2SAU&host=channel.varna-rp.ir&fp=chrome&type=xhttp&sni=Aparat.com&sid=d730b1113d638b44#%40mehrosaboran",
-      "name": "mehrosaboran",
-      "source": "mehrosaboran",
-      "date": "2026-12-11T17:46:36.181Z"
-    },
-    {
-      "url": "vless://d65cc14c-f53f-4fe2-b262-97856601319c@82.39.171.12:443?security=reality&type=tcp&packetEncoding=xudp&sni=yahoo.com&fp=ios&flow=xtls-rprx-vision&sid=c39cc7310a&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-11T17:30:31.160Z"
     }
   ]
 }
