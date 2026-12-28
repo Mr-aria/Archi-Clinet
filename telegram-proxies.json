@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-28T17:46:38.174Z",
-  "count": 4000,
+  "updated": "2026-12-28T18:30:38.227Z",
+  "count": 4003,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?port=8880&port=2020&secret=EERighJJvXrFGRMCIMJdCQAAAA&server=85.133.194.240&server=62.60.190.26&secret=EERighJJvXrFGRMCIMJdCQAAAA",
+      "name": "free_netplus",
+      "source": "free_netplus",
+      "date": "2026-12-28T18:30:31.466Z"
+    },
+    {
+      "url": "https://t.me/proxy?port=8880&port=2020&secret=EERighJJvXrFGRMCIMJdCQAAAA&server=85.133.194.239&server=62.60.190.26&secret=EERighJJvXrFGRMCIMJdCQAAAA",
+      "name": "free_netplus",
+      "source": "free_netplus",
+      "date": "2026-12-28T18:30:31.466Z"
+    },
+    {
+      "url": "https://t.me/proxy?port=8880&port=2020&secret=EERighJJvXrFGRMCIMJdCQAAAA&server=85.133.194.244&server=62.60.190.26&secret=EERighJJvXrFGRMCIMJdCQAAAA",
+      "name": "free_netplus",
+      "source": "free_netplus",
+      "date": "2026-12-28T18:30:31.466Z"
+    },
     {
       "url": "https://t.me/proxy?server=16.192.61.209&port=443&secret=dd7b7adc2b58a6fc76a4496e60592d376a",
       "name": "mehrosaboran",
