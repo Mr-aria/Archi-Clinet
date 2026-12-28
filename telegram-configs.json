@@ -1,7 +1,79 @@
 {
-  "updated": "2026-12-28T12:45:33.746Z",
+  "updated": "2026-12-28T13:00:35.347Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.18.249:5555#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-28T13:00:33.309Z"
+    },
+    {
+      "url": "vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGZhXHVkODNjXHVkZGY4IEpvaW4rVGVsZWdyYW06QEZhcmFoX1ZQTiBcdWQ4M2NcdWRkZmFcdWQ4M2NcdWRkZjgiLCJhZGQiOiIxNzMuMjMyLjE4Ni4zNSIsInBvcnQiOjEyNzAsImFpZCI6MCwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIiwidGxzIjoidGxzIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlLCJzbmkiOiJ4bWZobHB5LmNvbSJ9",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-28T13:00:33.309Z"
+    },
+    {
+      "url": "vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGU4XHVkODNjXHVkZGVkIEpvaW4rVGVsZWdyYW06QEZhcmFoX1ZQTiBcdWQ4M2NcdWRkZThcdWQ4M2NcdWRkZWQiLCJhZGQiOiIxNzguODMuMjA5LjY5IiwicG9ydCI6MTEzNzEsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJ0bHMiOiJ0bHMiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsInNuaSI6InhtZmhscHkuY29tIiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZX0=",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-28T13:00:33.309Z"
+    },
+    {
+      "url": "vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGVkXHVkODNjXHVkZGYwIEpvaW4rVGVsZWdyYW06QEZhcmFoX1ZQTiBcdWQ4M2NcdWRkZWRcdWQ4M2NcdWRkZjAiLCJhZGQiOiJnZHAtcGVybWFsaW5rLW1pc2NlbGxhbmVvdXMtY2FuYWwudHJ5Y2xvdWRmbGFyZS5jb20iLCJwb3J0Ijo0NDMsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0Ijoid3MiLCJ0eXBlIjoibm9uZSIsInRscyI6InRscyIsImlkIjoiMmE0ZDI0YmYtMzY3YS00OTUxLWJmZTYtNTBjN2EwYmRiNWVhIiwic25pIjoiZ2RwLXBlcm1hbGluay1taXNjZWxsYW5lb3VzLWNhbmFsLnRyeWNsb3VkZmxhcmUuY29tIiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZSwiaG9zdCI6ImdkcC1wZXJtYWxpbmstbWlzY2VsbGFuZW91cy1jYW5hbC50cnljbG91ZGZsYXJlLmNvbSIsInBhdGgiOiIvMmE0ZDI0YmYtMzY3YS00OTUxLWJmZTYtNTBjN2EwYmRiNWVhLXZtIn0=",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-28T13:00:33.309Z"
+    },
+    {
+      "url": "vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGY3XHVkODNjXHVkZGZhIEpvaW4rVGVsZWdyYW06QEZhcmFoX1ZQTiBcdWQ4M2NcdWRkZjdcdWQ4M2NcdWRkZmEiLCJhZGQiOiIxMzYuMTc2LjEyNC44IiwicG9ydCI6MTI3MCwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJ0bHMiOiJ0bHMiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsInNuaSI6InhtZmhscHkuY29tIiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZX0=",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-28T13:00:33.309Z"
+    },
+    {
+      "url": "ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206MlBxMjJ4NGtDd01xVURkWXR0cnUyR0YyZkFPNFJxNkJRWmNGVGw0RmErND06Q01CTW5TUCtEaUQxdVduWDVZZXRtUkxYSHV3ejVwMHZKNWlaVEVPam5aTT0=@dc.goharirad.sbs:55315#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-28T13:00:33.309Z"
+    },
+    {
+      "url": "vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGVkXHVkODNjXHVkZGYwIEpvaW4rVGVsZWdyYW06QEZhcmFoX1ZQTiBcdWQ4M2NcdWRkZWRcdWQ4M2NcdWRkZjAiLCJhZGQiOiIxNTcuMjU0LjI1LjE1IiwicG9ydCI6MTEzNzEsImFpZCI6MCwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIiwidGxzIjoidGxzIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlLCJzbmkiOiJ4bWZobHB5LmNvbSJ9",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-28T13:00:33.309Z"
+    },
+    {
+      "url": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpKUFlmelEwUVV0MDdDMFlFOWJLZVFyVjBvblpxSm9wbA==@213.176.16.147:1080#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-28T13:00:33.309Z"
+    },
+    {
+      "url": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpsRE4zLUh2VTUyQVdwalFqMERpMjFQVVFPMkNBNUMyXw==@188.130.154.46.nip.io:7341#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-28T13:00:33.309Z"
+    },
+    {
+      "url": "vless://f4826dca-0f6a-4441-9a04-ec25b016eab5@sw3.abyssguard.online:8443?sni=sw3.abyssguard.online&flow=xtls-rprx-vision&fp=qq&security=tls#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-28T13:00:33.309Z"
+    },
+    {
+      "url": "vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGZhXHVkODNjXHVkZGY4IEpvaW4rVGVsZWdyYW06QEZhcmFoX1ZQTiBcdWQ4M2NcdWRkZmFcdWQ4M2NcdWRkZjgiLCJhZGQiOiIzOC45MS4xMDAuMjE2IiwicG9ydCI6MTI3MCwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJ0bHMiOiJ0bHMiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsInNraXAtY2VydC12ZXJpZnkiOnRydWUsInNuaSI6InhtZmhscHkuY29tIn0=",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-28T13:00:33.309Z"
+    },
+    {
+      "url": "vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGU5XHVkODNjXHVkZGVhIEpvaW4rVGVsZWdyYW06QEZhcmFoX1ZQTiBcdWQ4M2NcdWRkZTlcdWQ4M2NcdWRkZWEiLCJhZGQiOiIxNTEuMjQyLjMxLjEyNSIsInBvcnQiOjEyNzAsImFpZCI6MCwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIiwidGxzIjoidGxzIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlfQ==",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-28T13:00:33.309Z"
+    },
     {
       "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.39.154.42:22222?encryption=none&security=none&type=tcp#(S104",
       "name": "PrivateVPNs",
@@ -29929,78 +30001,6 @@
       "name": "MARAMBASHI",
       "source": "MARAMBASHI",
       "date": "2026-12-11T09:00:30.982Z"
-    },
-    {
-      "url": "vless://3d8554fe-5048-49cb-851c-b5f7074dd83b@132.243.242.246:9543?security=reality&encryption=none&pbk=M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=storage.yandexcloud.net&sid=123abcdf#Tel%40MARAMBASHI%20%F0%9F%87%A9%F0%9F%87%AA",
-      "name": "MARAMBASHI",
-      "source": "MARAMBASHI",
-      "date": "2026-12-11T09:00:30.982Z"
-    },
-    {
-      "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.176.206.9:19999#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-11T08:30:34.045Z"
-    },
-    {
-      "url": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@15.224.222.136:443#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-11T08:00:31.024Z"
-    },
-    {
-      "url": "ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.7.10:6666#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-11T07:00:30.880Z"
-    },
-    {
-      "url": "ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.217:5555#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-11T07:00:30.880Z"
-    },
-    {
-      "url": "ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.17.125:5555#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-11T07:00:30.880Z"
-    },
-    {
-      "url": "ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.6.223:5555#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-11T07:00:30.880Z"
-    },
-    {
-      "url": "ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.18.170:5555#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-11T07:00:30.880Z"
-    },
-    {
-      "url": "ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.130.59:5555#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-11T07:00:30.880Z"
-    },
-    {
-      "url": "ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.15.30:5555#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-11T07:00:30.880Z"
-    },
-    {
-      "url": "ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.6.19:5555#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-11T07:00:30.880Z"
-    },
-    {
-      "url": "ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.18.189:5555#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-11T07:00:30.880Z"
     }
   ]
 }
