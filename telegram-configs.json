@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-28T20:16:48.529Z",
+  "updated": "2026-12-28T20:30:35.468Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://cc6d1712-d08a-4462-b468-772f3aa772d9@203.57.51.177:8443?type=ws&host=203.57.51.177&path=/#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-28T20:30:33.315Z"
+    },
     {
       "url": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6cXdJa3k1VmpDVDlOMEtnMFhDMlNWL29FNExMbW9qMkpnQTY3OXhTYWh4ST0@43.114.187.182:443#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29",
       "name": "prrofile_purple",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://8c681512-941a-465b-a942-a1c1be61a42b@18.66.102.79:443?path=%2F&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=d2r7eq8yzhs660.cloudfront.net&fp=chrome&type=ws&allowInsecure=0&sni=d2r7eq8yzhs660.cloudfront.net#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29",
-      "name": "prrofile_purple",
-      "source": "prrofile_purple",
-      "date": "2026-12-11T20:16:29.706Z"
-    },
-    {
-      "url": "vless://8c681512-941a-465b-a942-a1c1be61a42b@18.66.102.79:443?path=%2F&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=d8smton4ynx0u.cloudfront.net&fp=chrome&type=ws&allowInsecure=0&sni=d8smton4ynx0u.cloudfront.net#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29",
       "name": "prrofile_purple",
       "source": "prrofile_purple",
       "date": "2026-12-11T20:16:29.706Z"
