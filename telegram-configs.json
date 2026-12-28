@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-28T07:00:36.017Z",
+  "updated": "2026-12-28T07:16:33.934Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.111.38.241:19999#%F0%9F%87%BA%F0%9F%87%B8%40FreakConfig",
+      "name": "freakconfig",
+      "source": "freakconfig",
+      "date": "2026-12-28T07:16:28.618Z"
+    },
+    {
+      "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@216.106.178.79:19999#%F0%9F%87%BA%F0%9F%87%B8%40FreakConfig",
+      "name": "freakconfig",
+      "source": "freakconfig",
+      "date": "2026-12-28T07:16:28.618Z"
+    },
+    {
+      "url": "vless://25f86cb1-2140-4085-abcb-c3a0ea7a4be0@152.228.162.19:80?path=%2Fvless%2F&security=none&encryption=none&type=ws#%F0%9F%87%AB%F0%9F%87%B7%40FreakConfig",
+      "name": "freakconfig",
+      "source": "freakconfig",
+      "date": "2026-12-28T07:16:28.618Z"
+    },
     {
       "url": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6c24yMlpwTGRiTmtwVFRmV2o0MThLUFdzWmxKZVF2RXdaOGpNUUxSZkZFVT0@54.247.58.183:443#",
       "name": "Farah_VPN",
@@ -29983,24 +30001,6 @@
       "name": "V2ray_Alpha",
       "source": "V2ray_Alpha",
       "date": "2026-12-10T20:00:33.409Z"
-    },
-    {
-      "url": "vless://b5bf9485-f066-448d-afb6-ad4a003573cd@82.22.36.16:2053?path=%2Fe836aaccf195%3Fed%23Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=d-ch2.mixerobxod.site&type=ws&allowInsecure=0&sni=d-ch2.mixerobxod.site#%40V2ray_Alpha%F0%9F%95%B6%EF%B8%8F%207",
-      "name": "V2ray_Alpha",
-      "source": "V2ray_Alpha",
-      "date": "2026-12-10T20:00:33.409Z"
-    },
-    {
-      "url": "ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ==@57.131.27.21:8388#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-10T20:00:33.030Z"
-    },
-    {
-      "url": "vless://1f8cf47a-b66a-4916-979f-26edfcf44eea@185.95.231.156:443?security=reality&encryption=none&pbk=8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=a3a578ab#Tel%40MARAMBASHI%20%F0%9F%87%AE%F0%9F%87%B9",
-      "name": "MARAMBASHI",
-      "source": "MARAMBASHI",
-      "date": "2026-12-10T20:00:32.221Z"
     }
   ]
 }
