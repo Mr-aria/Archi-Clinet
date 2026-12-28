@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-28T11:31:36.654Z",
+  "updated": "2026-12-28T12:30:41.120Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.236.2:5555#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-28T12:30:38.701Z"
+    },
+    {
+      "url": "ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.249.190:5555#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-28T12:30:38.701Z"
+    },
+    {
+      "url": "ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.14.94:5555#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-28T12:30:38.701Z"
+    },
     {
       "url": "vless://01446051-b2fc-4f3d-a85c-7c211e6d5da9@arubcheck2.footballfantasyforum.com:8443?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&host=%2F%3FTelegram---%40pirozi_ArGaP---%40pirozi_ArGaP---%40pirozi_ArGaP---%40pirozi_ArGaP&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=arubcheck2.footballfantasyforum.com#@ICV2RAY",
       "name": "icv2ray",
@@ -29980,24 +29998,6 @@
     },
     {
       "url": "ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.42:5555#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-11T07:00:30.880Z"
-    },
-    {
-      "url": "ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.154:5555#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-11T07:00:30.880Z"
-    },
-    {
-      "url": "ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.17.52:5555#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-11T07:00:30.880Z"
-    },
-    {
-      "url": "ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.14.14:5555#",
       "name": "Farah_VPN",
       "source": "Farah_VPN",
       "date": "2026-12-11T07:00:30.880Z"
