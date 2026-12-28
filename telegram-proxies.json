@@ -1,7 +1,31 @@
 {
-  "updated": "2026-12-28T17:16:53.595Z",
-  "count": 3996,
+  "updated": "2026-12-28T17:46:38.174Z",
+  "count": 4000,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=16.192.61.209&port=443&secret=dd7b7adc2b58a6fc76a4496e60592d376a",
+      "name": "mehrosaboran",
+      "source": "mehrosaboran",
+      "date": "2026-12-28T17:46:35.654Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=novii-god.subaru-volga.com&port=443&secret=ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-28T17:46:28.549Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=kitty.murka.fun&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-28T17:46:28.549Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=chak-chak.kemerovo.online&port=443&secret=ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-28T17:46:28.549Z"
+    },
     {
       "url": "https://t.me/proxy?server=87.248.144.91&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
       "name": "YamYamProxy",
