@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-28T15:31:36.496Z",
+  "updated": "2026-12-28T16:15:31.830Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@51.24.54.216:22222?encryption=none&security=none&type=tcp#(S101",
+      "name": "PrivateVPNs",
+      "source": "PrivateVPNs",
+      "date": "2026-12-28T16:15:30.457Z"
+    },
     {
       "url": "vmess://5c040f1d-45db-43bd-8d46-e4950e433735@87.82.61.6:11371?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp#%F0%9F%A5%B661@oneclickvpnkeys",
       "name": "oneclickvpnkeys",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://4c4bf903-6049-4d37-b0e4-1addc0b5e5ff@194.116.236.75:443?security=reality&encryption=none&pbk=lTSYWfP9BqaOWEsH6rXo_eu8JM0ot2CHUOyv67KDshI&headerType=&fp=chrome&spx=%2F99188f29ea39a71&type=tcp&sni=origin-www.amazon.com&sid=12af#MTMVPN-518",
-      "name": "proxy_mtm",
-      "source": "proxy_mtm",
-      "date": "2026-12-11T11:45:32.208Z"
-    },
-    {
-      "url": "vless://bfcdf13a-5696-43af-be33-97c4e4e4b8e5@144.31.172.152:2083?path=%2Fvless-ws&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=firefox&type=ws&allowInsecure=0&sni=onecloudstream.com#MTMVPN-519",
       "name": "proxy_mtm",
       "source": "proxy_mtm",
       "date": "2026-12-11T11:45:32.208Z"
