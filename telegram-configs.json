@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-28T20:31:36.282Z",
+  "updated": "2026-12-28T21:00:31.383Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.253.213:5555#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-28T21:00:29.882Z"
+    },
     {
       "url": "vless://376a3c7f-f765-403d-ab16-b8ff7fed1f1a@aisplay.ais.co.th:80?path=%2Fyay&security=&encryption=none&host=d37bawnvqx75hf.cloudfront.net&type=ws#",
       "name": "V2ray_official",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://e82fb509-5254-438d-a724-cbc2c8e79adc@hello-up.myservicehptt11.ir:57589?encryption=mlkem768x25519plus.native.0rtt.kBgqWiIjAtPWX9lrvFIIh991kpuZYMfgzTP4PjWncy0&fp=&mode=auto&path=%2F&pbk=gBFztBOGR09-SyYVqBLB5ipwiX76taPdFPEfIKjK9jg&security=reality&sid=993c3d2bb93b03db&sni=translate.google.com&type=xhttp#%F0%9F%A7%8A99@oneclickvpnkrys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-12-11T21:31:32.704Z"
-    },
-    {
-      "url": "vless://870484fa-adfd-44a0-a61e-06480bff3080@3.148.234.166:443?encryption=mlkem768x25519plus.native.0rtt.yaJeKwiNwX1tZM199xBKt9nOS9pLf6Pg__facPJ071g&fp=&pbk=0JmZrp-TP0Xoqa90Ht8gmxnKEHrkl9CzU_Ds9f9hjS4&security=reality&sid=b41f&sni=www.sony.ee&type=tcp#%F0%9F%A7%8A100@oneclickvpnkrys",
       "name": "oneclickvpnkeys",
       "source": "oneclickvpnkeys",
       "date": "2026-12-11T21:31:32.704Z"
