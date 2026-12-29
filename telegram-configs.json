@@ -1,7 +1,43 @@
 {
-  "updated": "2026-12-29T11:00:31.543Z",
+  "updated": "2026-12-29T11:01:32.577Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://bc28780a-98a3-409f-9343-70bf2260f31e@api.ferrin.uk:443?security=tls&alpn=h2&encryption=none&insecure=0&type=xhttp&allowInsecure=0&sni=bc28780a.ferrin.uk#@ICV2RAY",
+      "name": "icv2ray",
+      "source": "icv2ray",
+      "date": "2026-12-29T11:01:30.845Z"
+    },
+    {
+      "url": "vless://ee76f6a6-6d4f-4373-b1eb-46b6a68f4ed7@mojigr.fusetea.ir:1102?mode=packet-up&security=reality&encryption=none&pbk=r753xovnUQvFw0toamiB3UsmgR33o8SXswOK_HrKrmU&fp=chrome&type=xhttp&sni=www.aparat.com&sid=886cff912766c2d1#@ICV2RAY",
+      "name": "icv2ray",
+      "source": "icv2ray",
+      "date": "2026-12-29T11:01:30.845Z"
+    },
+    {
+      "url": "vless://a7eb93fe-4515-4e37-b30a-d78fa5265ecb@fdn8.gmax12.ir:8080?security=reality&encryption=none&pbk=tIQQp41fRrliguh9hOjPdKHkR5P_tFHqfhpHU_SKazc&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=tgju.org&sid=eb11f7630faaaf60#@ICV2RAY",
+      "name": "icv2ray",
+      "source": "icv2ray",
+      "date": "2026-12-29T11:01:30.845Z"
+    },
+    {
+      "url": "vless://a7eb93fe-4515-4e37-b30a-d78fa5265ecb@ona.cryo-networks.com:443?security=reality&encryption=none&pbk=tIQQp41fRrliguh9hOjPdKHkR5P_tFHqfhpHU_SKazc&headerType=none&fp=edge&type=tcp&flow=xtls-rprx-vision&sni=tgju.org&sid=eb11f7630faaaf60#@ICV2RAY",
+      "name": "icv2ray",
+      "source": "icv2ray",
+      "date": "2026-12-29T11:01:30.845Z"
+    },
+    {
+      "url": "vless://4abc0bd1-3eac-4715-b248-c77418a0c8a1@ipv4.zedmodeonfu.cyou:443?mode=packet-up&pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=%2Fed%3D2048&security=tls&alpn=h2&encryption=none&insecure=0&host=agatha.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=grok.com#Channel%20id%3A%20%40ShadowProxy66",
+      "name": "icv2ray",
+      "source": "icv2ray",
+      "date": "2026-12-29T11:01:30.845Z"
+    },
+    {
+      "url": "vless://a7eb93fe-4515-4e37-b30a-d78fa5265ecb@trn27.mobileemdad.top:443?security=reality&encryption=none&pbk=PjR-SM4fOm2fY4mTqWoqZDRyxontvpailM0gBqUxlUQ&headerType=none&fp=ios&type=tcp&flow=xtls-rprx-vision&sni=delivery.mp.microsoft.com&sid=08#@ICV2RAY",
+      "name": "icv2ray",
+      "source": "icv2ray",
+      "date": "2026-12-29T11:01:30.845Z"
+    },
     {
       "url": "vless://fc66f21f-419c-41ff-8753-2c4c96a29dfd@157.90.163.56:443?path=%2F&security=tls&encryption=none&insecure=0&host=nam.node-37.ir&fp=chrome&type=ws&allowInsecure=0&sni=nam.node-37.ir#%F0%9F%87%B3%F0%9F%87%B1%20%40Shh_Proxy-New%C2%B2",
       "name": "shh_proxy",
@@ -29962,42 +29998,6 @@
     },
     {
       "url": "vless://9958519e-fd0b-4e73-8169-68d807f35c69@54.37.136.194:2053?encryption=none&fp=&pbk=pm3ipyg_kGjvoIz3_y1nm4BnrknM6JevsjKPv9kgWw8&security=reality&sid=c11f8da39d01266b&sni=www.apple.com&type=tcp#%F0%9F%91%8138@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-12-12T11:31:35.457Z"
-    },
-    {
-      "url": "vmess://5c040f1d-45db-43bd-8d46-e4950e433735@leviko-at5939.shopingggg.ir:1270?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp#%F0%9F%91%8139@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-12-12T11:31:35.457Z"
-    },
-    {
-      "url": "vless://43875cea-4940-4e9c-8362-b3858171968f@143.246.202.102:8010?alpn=h2%2Chttp%2F1.1&encryption=none&fp=firefox&host=ch2.skskks.top&mode=auto&path=%2Fxh&security=tls&sni=ch2.skskks.top&type=xhttp#%F0%9F%91%8140@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-12-12T11:31:35.457Z"
-    },
-    {
-      "url": "vmess://82648b5b-b01f-4bee-b9dd-260144fe6be4@155.103.70.195:26779?encryption=auto&security=none&type=tcp#%F0%9F%91%8141@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-12-12T11:31:35.457Z"
-    },
-    {
-      "url": "vless://1a8cc0eb-42e0-4ab1-a75a-1a94e387acb0@at-108-nsl7.new-wave-split.site:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=fVa30KkL-Q-B7C0WHvGh30NTLaUCUM_0a2QOd9p6BHo&security=reality&sid=4cffb186a2c09392&sni=at-108-nsl7.new-wave-split.site&type=tcp#%F0%9F%91%8142@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-12-12T11:31:35.457Z"
-    },
-    {
-      "url": "vless://b4d0f7dc-0820-41b9-bb72-c6877b9d20cf@mojigr.fusetea.ir:1102?encryption=none&fp=&host=www.aparat.com&mode=packet-up&path=%2F&pbk=r753xovnUQvFw0toamiB3UsmgR33o8SXswOK_HrKrmU&security=reality&sid=886cff912766c2d1&sni=www.aparat.com&type=xhttp#%F0%9F%91%8143@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-12-12T11:31:35.457Z"
-    },
-    {
-      "url": "vless://893fdb90-b1a1-4235-8f0d-56aac1cfde9e@103.200.28.8:25812?encryption=none&fp=&pbk=3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU&security=reality&serviceName=7acacc2cc9d3&sid=8643513c64b7f35e&sni=cz2.jetstoreapp.ru&type=grpc#%F0%9F%91%8144@oneclickvpnkeys",
       "name": "oneclickvpnkeys",
       "source": "oneclickvpnkeys",
       "date": "2026-12-12T11:31:35.457Z"
