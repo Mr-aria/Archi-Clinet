@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-28T23:16:53.348Z",
-  "count": 4009,
+  "updated": "2026-12-29T05:16:49.649Z",
+  "count": 4012,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=87.248.144.94&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "YamYamProxy",
+      "source": "YamYamProxy",
+      "date": "2026-12-29T05:16:33.274Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=85.133.219.16&port=8443&secret=104462821249bd7ac519130220c25d09",
+      "name": "YamYamProxy",
+      "source": "YamYamProxy",
+      "date": "2026-12-29T05:16:33.273Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=95.217.1.204&port=443&secret=ddbb534a4866e44d0e7cbb1b1d9cf0165a7777772e636c6f7564666c6172652e636f6d",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-29T05:16:32.199Z"
+    },
     {
       "url": "https://t.me/proxy?server=85.133.219.143&port=8443&secret=104462821249bd7ac519130220c25d09",
       "name": "mehrosaboran",
