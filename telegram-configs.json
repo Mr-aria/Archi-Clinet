@@ -1,7 +1,37 @@
 {
-  "updated": "2026-12-29T10:15:37.827Z",
+  "updated": "2026-12-29T10:30:33.652Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGU5XHVkODNjXHVkZGVhIEpvaW4rVGVsZWdyYW06QEZhcmFoX1ZQTiBcdWQ4M2NcdWRkZTlcdWQ4M2NcdWRkZWEiLCJhZGQiOiIxNTEuMjQyLjMxLjM1IiwicG9ydCI6MTI3MCwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJ0bHMiOiJ0bHMiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsInNraXAtY2VydC12ZXJpZnkiOnRydWV9",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-29T10:30:31.795Z"
+    },
+    {
+      "url": "vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGU5XHVkODNjXHVkZGVhIEpvaW4rVGVsZWdyYW06QEZhcmFoX1ZQTiBcdWQ4M2NcdWRkZTlcdWQ4M2NcdWRkZWEiLCJhZGQiOiI2NC4yMDQuMTQ3LjYyIiwicG9ydCI6MTI3MCwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJ0bHMiOiJ0bHMiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsInNraXAtY2VydC12ZXJpZnkiOnRydWV9",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-29T10:30:31.795Z"
+    },
+    {
+      "url": "vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGVjXHVkODNjXHVkZGU3IEpvaW4rVGVsZWdyYW06QEZhcmFoX1ZQTiBcdWQ4M2NcdWRkZWNcdWQ4M2NcdWRkZTciLCJhZGQiOiIxNDkuNy4xNi4yNDEiLCJwb3J0IjoxMjcwLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsInRscyI6InRscyIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1Iiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZX0=",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-29T10:30:31.795Z"
+    },
+    {
+      "url": "vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGVlXHVkODNjXHVkZGY5IEpvaW4rVGVsZWdyYW06QEZhcmFoX1ZQTiBcdWQ4M2NcdWRkZWVcdWQ4M2NcdWRkZjkiLCJhZGQiOiIxODUuMTY0LjE3NS40NCIsInBvcnQiOjEyNzAsImFpZCI6MCwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIiwidGxzIjoidGxzIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlfQ==",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-29T10:30:31.795Z"
+    },
+    {
+      "url": "vless://d2285863-72f2-4ba5-8046-21f5066877ab@anecdotal-part.video-streams.org:443?&security=tls&fp=chrome&sni=anecdotal-part.video-streams.org&type=ws&headerType=none&host=anecdotal-part.video-streams.org&path=%2Fws#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-29T10:30:31.795Z"
+    },
     {
       "url": "vless://480d23c1-1b3e-4682-a089-795fe54735c5@185.230.137.214:2083?security=reality&encryption=mlkem768x25519plus.native.0rtt.F0VW2GWzPOSqexaz4epCnIcc1q41EDnzC7lBCHmwUkU&pbk=Kyu80GD8O-ufXwnyOARz9TO2Xv6wIQXTOMUz3pHy4F8&host=MTMVPN---MTMVPN---MTMVPN---MTMVPN---MTMVPN&headerType=none&fp=chrome&spx=%2Fcc089e0003069b3&type=tcp&sni=ai.android&sid=a11be574aa#Telegram%20%40mtmvpn%20",
       "name": "proxy_mtm",
@@ -29971,36 +30001,6 @@
       "name": "V2ray_Alpha",
       "source": "V2ray_Alpha",
       "date": "2026-12-12T11:00:29.892Z"
-    },
-    {
-      "url": "vless://1b7f90cf-1fb9-4457-892a-a4c4eef01a9b@78.46.249.178:443?security=reality&encryption=none&pbk=JC22U77q6jkMdLSaJHu21s8dhQ-eVqhEYU2zVWmUgR8&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=api57.killershop.shop&sid=1b2a3f#%40V2ray_Alpha%F0%9F%90%AF%208",
-      "name": "V2ray_Alpha",
-      "source": "V2ray_Alpha",
-      "date": "2026-12-12T11:00:29.892Z"
-    },
-    {
-      "url": "vless://cfc856cf-f830-4f58-889c-11a7af76784e@88.210.12.89:2096?mode=auto&path=%2Fxhttp&security=reality&encryption=none&pbk=cJtOUwICAL-4Ktc_2r7jZBSSHtKJvP9xVLggSPAcXTc&type=xhttp&sni=n4k8s2u3p7.kaspers.icu&sid=1febc316#%40V2ray_Alpha%F0%9F%90%AF%209",
-      "name": "V2ray_Alpha",
-      "source": "V2ray_Alpha",
-      "date": "2026-12-12T11:00:29.892Z"
-    },
-    {
-      "url": "vless://c4d352a6-5430-4257-ab43-45444f210b78@82.102.10.131:8445?security=reality&encryption=none&pbk=y2AdR-AYETSqAS-tSKEBfKvOPBe_ZOXSvij9ui6TDgg&headerType=none&fp=chrome&type=tcp&sni=www.microsoft.com&sid=3885dbc5bed9faae#Telegram%20%40mtmvpn%20",
-      "name": "proxy_mtm",
-      "source": "proxy_mtm",
-      "date": "2026-12-12T10:45:31.699Z"
-    },
-    {
-      "url": "vless://37b30acd-6479-4289-ab45-d300692aa49c@91.98.108.121:1152?security=reality&encryption=none&pbk=Fmhl6wGywDftzMcxYFyzGrlHvP-XCwujzo_ULibHfHE&headerType=none&fp=chrome&type=tcp&sni=in.tradingview.com&sid=ead6bdba606219a2#Telegram%20%40mtmvpn%20",
-      "name": "proxy_mtm",
-      "source": "proxy_mtm",
-      "date": "2026-12-12T10:45:31.699Z"
-    },
-    {
-      "url": "vless://fd165a5e-66a3-4bd2-ae7d-8828e10212c0@taw.genik.lol:443?mode=gun&security=reality&encryption=none&pbk=1EJHH69i3KfzK64-4pWiHjuvv8vUoQZI0alZLHJliWE&fp=safari&type=grpc&serviceName=main&sni=cz.genik.lol&sid=1f9a8d8d1e9b4a23#Telegram%20%40mtmvpn%20",
-      "name": "proxy_mtm",
-      "source": "proxy_mtm",
-      "date": "2026-12-12T10:45:31.699Z"
     }
   ]
 }
