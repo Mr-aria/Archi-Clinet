@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-29T04:30:33.511Z",
+  "updated": "2026-12-29T05:00:32.746Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.83.209.97:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=%2F#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-29T05:00:31.455Z"
+    },
+    {
+      "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.7.16.241:19999#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-29T05:00:31.455Z"
+    },
     {
       "url": "vless://d2285863-72f2-4ba5-8046-21f5066877ab@151.101.65.242:443?&security=tls&fp=chrome&sni=barbered-mattocks.video-streams.org&type=ws&headerType=none&host=barbered-mattocks.video-streams.org&path=%2Fws#",
       "name": "Farah_VPN",
@@ -29989,18 +30001,6 @@
       "name": "Farah_VPN",
       "source": "Farah_VPN",
       "date": "2026-12-12T01:30:29.598Z"
-    },
-    {
-      "url": "vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@196.196.148.227:443?encryption=none&fp=chrome&headerType=none&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&security=reality&sid=5d790b096b251cd7&sni=6d0d3ct.se5.h1clayd.shop&type=tcp#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-12T01:30:29.598Z"
-    },
-    {
-      "url": "vless://7335723e-8a3e-450e-a192-8c6164c10b97@187.55.160.179:443?sni=alder-fen.cdn.cachefleet.com&type=grpc&serviceName=lqf494l6wg00q71y&fp=qq&security=tls#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-12T01:00:31.135Z"
     }
   ]
 }
