@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-29T20:00:35.143Z",
+  "updated": "2026-12-29T20:15:30.880Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.224.90.112:22222?encryption=none&security=none&type=tcp#(S104",
+      "name": "PrivateVPNs",
+      "source": "PrivateVPNs",
+      "date": "2026-12-29T20:15:29.994Z"
+    },
     {
       "url": "vless://bbeb1d86-f4a6-46c3-adcb-e67290d95ad7@129.225.216.246:2053?security=reality&encryption=none&pbk=zRYILDpfkddIbXYu10kE3d-NouoDNvQR_Rq9UPx-lyM&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=4cec9735d61bb53e#Tel%40MARAMBASHI%20%F0%9F%92%9F",
       "name": "MARAMBASHI",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "trojan://13ad57a3-0db2-417d-9da3-85c6842c2534@f01.fzvip1.com:27190?allowInsecure=1&sni=www.biliimg.com#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-12T21:00:32.497Z"
-    },
-    {
-      "url": "trojan://13ad57a3-0db2-417d-9da3-85c6842c2534@f01.fzvip1.com:27305?allowInsecure=1&sni=www.biliimg.com#",
       "name": "Farah_VPN",
       "source": "Farah_VPN",
       "date": "2026-12-12T21:00:32.497Z"
