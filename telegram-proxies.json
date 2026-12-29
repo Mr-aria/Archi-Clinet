@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-29T19:00:39.827Z",
-  "count": 4050,
+  "updated": "2026-12-29T19:16:35.236Z",
+  "count": 4051,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=85.133.219.115&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-29T19:16:29.775Z"
+    },
     {
       "url": "https://t.me/proxy?server=comahdipokco.goalir.co.uk&port=56267&secret=Lbcp8Ff3yVSRkp0aKbkTSwAAAAAAAAAAAAAAAAAAAA",
       "name": "v2ryNG01",
