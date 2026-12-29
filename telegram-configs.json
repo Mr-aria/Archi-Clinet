@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-29T05:30:32.962Z",
+  "updated": "2026-12-29T06:30:30.417Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://eaeb9077-b90c-45e3-a52c-da847f5f86d7@5.61.28.51:443?&security=tls&fp=chrome&sni=v5p.sabermusic.ir&type=tcp&headerType=none&path=%2F#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-29T06:30:29.542Z"
+    },
+    {
+      "url": "vless://cc762291-9400-426b-893d-c946555e8686@45.12.19.163:8443?&security=tls&fp=chrome&alpn=http%2F1.1&sni=veylr.org&type=ws&headerType=none&host=veylr.org&path=%2Fapi%2Fv2%2Fevents#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-29T06:30:29.542Z"
+    },
     {
       "url": "vmess://eyJhZGQiOiI2NC4yMDQuMTQ3LjgwIiwiYWlkIjowLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6MTI3MCwicHMiOiJcdWQ4M2NcdWRkZTlcdWQ4M2NcdWRkZWEgSm9pbitUZWxlZ3JhbTpARmFyYWhfVlBOIFx1ZDgzY1x1ZGRlOVx1ZDgzY1x1ZGRlYSIsInNjeSI6ImF1dG8iLCJzZWN1cml0eSI6ImF1dG8iLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==",
       "name": "Farah_VPN",
@@ -29989,18 +30001,6 @@
       "name": "Farah_VPN",
       "source": "Farah_VPN",
       "date": "2026-12-12T05:30:33.070Z"
-    },
-    {
-      "url": "vless://1c8a8bf6-f6a6-40a4-a573-4db5010b2bd2@179.254.166.3:443?sni=graphregion.cleanfoodshop.org&type=grpc&serviceName=/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/&fp=firefox&security=tls#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-12T05:00:30.790Z"
-    },
-    {
-      "url": "vless://2424febb-43cb-488d-bdd1-401e923c8e48@3h-kazakhstan1.09vpn.com:8443?security=tls&type=ws&path=%2Fvless%2F&packetEncoding=xudp&sni=3h-kazakhstan1.09vpn.com&fp=chrome#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-12T05:00:30.790Z"
     }
   ]
 }
