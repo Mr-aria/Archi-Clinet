@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-29T09:30:32.612Z",
+  "updated": "2026-12-29T10:00:37.057Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@3.10.139.148:443#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-29T10:00:34.378Z"
+    },
     {
       "url": "vless://eaeb9077-b90c-45e3-a52c-da847f5f86d7@v5p.sabermusic.ir:443?security=tls&encryption=none&insecure=0&headerType=none&fp=ios&type=tcp&allowInsecure=0#YFZ%201031%20%40Outline_Vpn",
       "name": "outline_vpn",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.182:443#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-12T08:30:34.977Z"
-    },
-    {
-      "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@79.127.184.75:19999#",
       "name": "Farah_VPN",
       "source": "Farah_VPN",
       "date": "2026-12-12T08:30:34.977Z"
