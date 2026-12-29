@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-29T10:30:33.652Z",
+  "updated": "2026-12-29T10:45:31.962Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@35.181.253.252:22222?encryption=none&security=none&type=tcp#(S103",
+      "name": "PrivateVPNs",
+      "source": "PrivateVPNs",
+      "date": "2026-12-29T10:45:30.842Z"
+    },
     {
       "url": "vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGU5XHVkODNjXHVkZGVhIEpvaW4rVGVsZWdyYW06QEZhcmFoX1ZQTiBcdWQ4M2NcdWRkZTlcdWQ4M2NcdWRkZWEiLCJhZGQiOiIxNTEuMjQyLjMxLjM1IiwicG9ydCI6MTI3MCwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJ0bHMiOiJ0bHMiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsInNraXAtY2VydC12ZXJpZnkiOnRydWV9",
       "name": "Farah_VPN",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://cfc856cf-f830-4f58-889c-11a7af76784e@88.210.12.89:443?security=reality&encryption=none&pbk=cJtOUwICAL-4Ktc_2r7jZBSSHtKJvP9xVLggSPAcXTc&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=n4k8s2u3p7.kaspers.icu&sid=2e7feb84#%40V2ray_Alpha%F0%9F%90%AF%205",
-      "name": "V2ray_Alpha",
-      "source": "V2ray_Alpha",
-      "date": "2026-12-12T11:00:29.892Z"
-    },
-    {
-      "url": "vless://77fe9ae4-4f51-407e-bfe5-26ea32988f98@103.112.70.144:32813?mode=auto&path=%2F9e9705c66229&security=reality&encryption=none&pbk=oO6y127P2jivtU9YEUR5GMnIRJEjShrv9S1RA_RNVTE&type=xhttp&sni=pl2.jetstoreapp.ru&sid=cd2615d39f14d919#%40V2ray_Alpha%F0%9F%90%AF%207",
       "name": "V2ray_Alpha",
       "source": "V2ray_Alpha",
       "date": "2026-12-12T11:00:29.892Z"
