@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-29T03:00:32.174Z",
+  "updated": "2026-12-29T04:30:33.511Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://d2285863-72f2-4ba5-8046-21f5066877ab@151.101.65.242:443?&security=tls&fp=chrome&sni=barbered-mattocks.video-streams.org&type=ws&headerType=none&host=barbered-mattocks.video-streams.org&path=%2Fws#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-29T04:30:32.147Z"
+    },
+    {
+      "url": "vmess://eyJhZGQiOiIxOTMuMTA4LjExNy42MSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6Ilx1ZDgzY1x1ZGRlOVx1ZDgzY1x1ZGRlYSBKb2luK1RlbGVncmFtOkBGYXJhaF9WUE4gXHVkODNjXHVkZGU5XHVkODNjXHVkZGVhIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6IiIsInYiOiIyIiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZX0=",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-29T04:30:32.147Z"
+    },
+    {
+      "url": "vmess://eyJhZGQiOiI0Ni4xMDUuMjIyLjE1NyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6Ilx1ZDgzY1x1ZGRlYlx1ZDgzY1x1ZGRmNyBKb2luK1RlbGVncmFtOkBGYXJhaF9WUE4gXHVkODNjXHVkZGViXHVkODNjXHVkZGY3Iiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInNraXAtY2VydC12ZXJpZnkiOnRydWV9",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-29T04:30:32.147Z"
+    },
     {
       "url": "vless://53f28446-c866-4e3a-ba8e-be9e888d90a8@129.146.20.52:52709?&type=ws&headerType=none&host=129.146.20.52&path=%2F#",
       "name": "Farah_VPN",
@@ -29983,24 +30001,6 @@
       "name": "Farah_VPN",
       "source": "Farah_VPN",
       "date": "2026-12-12T01:00:31.135Z"
-    },
-    {
-      "url": "trojan://790c6741-ea40-4af2-99e5-8eaf193d8acc@159.69.25.32:2053?allowInsecure=1&sni=wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id&alpn=http/1.1&type=ws&host=wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id&path=/tr/xgIpW572ghv1vWk0aW9?ed=2560#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-12T01:00:31.135Z"
-    },
-    {
-      "url": "vless://05488656-d4bf-4634-8b2e-e4ff5a56c7e2@82.118.22.161:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.cloudflare.com&fp=safari&flow=xtls-rprx-vision&sid=fa3ea655619a3e78&pbk=xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E&encryption=none#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-11T22:30:31.526Z"
-    },
-    {
-      "url": "vless://9c4e1a7b-3f2d-4b8e-9a1c-6d5e4f3a2b10@xray-vless.apps.opsily.com:443?encryption=none&host=xray-vless.apps.opsily.com&path=%2Fvless&security=tls&sni=xray-vless.apps.opsily.com&type=ws#%F0%9F%A7%8A62@oneclickvpnkrys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-12-11T21:31:32.704Z"
     }
   ]
 }
