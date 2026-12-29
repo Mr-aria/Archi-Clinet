@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-29T13:33:12.192Z",
+  "updated": "2026-12-29T13:46:31.875Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://4b013134-9a9d-4116-80f4-56356019b267@ip-f2.bntabriz.ir:443?mode=packet-up&pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=%2Fyalda&security=tls&alpn=h2&encryption=none&insecure=0&host=elijah.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=www.office.net#%40bored_vpn",
+      "name": "mehrosaboran",
+      "source": "mehrosaboran",
+      "date": "2026-12-29T13:46:30.313Z"
+    },
+    {
+      "url": "vmess://eyJhZGQiOiIxMDQuMjEuMy45OSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0Ijoid3d3LndpbmRvd3Ntc2lkb3dubG9hZHMuY29tIiwiaWQiOiI4MGJlMmRlYi0zYjI3LTQ3NzUtOWJkMS03ZjJhMmI5YzI2MWIiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvdHJ1dGgiLCJwY3MiOiIiLCJwb3J0IjoiNDQzIiwicHMiOiLwn4eo8J+HpkBGcmVha0NvbmZpZyIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiLS0tIiwidiI6IjIiLCJ2Y24iOiIifQ==",
+      "name": "freakconfig",
+      "source": "freakconfig",
+      "date": "2026-12-29T13:46:27.351Z"
+    },
     {
       "url": "vless://f034d04f-b831-45b5-b12e-837b92545636@31.97.58.104:443?path=%2F%3Fed%3D2560%26cc%3DNL%26sb%3D1&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=build-relay-c38080.z0t0dt2rdg.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=build-relay-c38080.z0t0dt2rdg.workers.dev#%40V2rayng_Fast%F0%9F%8C%90",
       "name": "V2rayng_Fast",
@@ -29986,18 +29998,6 @@
     },
     {
       "url": "vless://900fc659-17f9-4dc0-8a4b-e50d72a9f55f@sv2.nonpath.ir:42538?security=none&encryption=mlkem768x25519plus.native.0rtt.AVXFMcglKPJZWipMVvK2BeYTTGe4QD6Z1Srm7d7Q5Bk&host=tgju.org&headerType=http&type=tcp&flow=xtls-rprx-vision#Telegram%20%40mtmvpn%20",
-      "name": "proxy_mtm",
-      "source": "proxy_mtm",
-      "date": "2026-12-12T14:45:31.757Z"
-    },
-    {
-      "url": "vless://1a8cc0eb-42e0-4ab1-a75a-1a94e387acb0@at-108-nsl7.new-wave-split.site:443?security=reality&encryption=none&pbk=fVa30KkL-Q-B7C0WHvGh30NTLaUCUM_0a2QOd9p6BHo&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=at-108-nsl7.new-wave-split.site&sid=4cffb186a2c09392#Telegram%20%40mtmvpn%20",
-      "name": "proxy_mtm",
-      "source": "proxy_mtm",
-      "date": "2026-12-12T14:45:31.757Z"
-    },
-    {
-      "url": "vless://d0f35bd0-51f6-46b1-8fc7-91b0dc64013b@grq3.sublinkplas.ir:12190?security=reality&encryption=none&pbk=33hVTwP-1rQYG0F92oXJ-o1zPo4Cc8n2Uml_i9tv6XM&headerType=none&fp=firefox&type=tcp&sni=delivery.mp.microsoft.com&sid=8101b9ba16eb77c7#Telegram%20%40mtmvpn%20",
       "name": "proxy_mtm",
       "source": "proxy_mtm",
       "date": "2026-12-12T14:45:31.757Z"
