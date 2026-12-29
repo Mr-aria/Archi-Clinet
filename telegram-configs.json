@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-29T17:30:33.589Z",
+  "updated": "2026-12-29T17:46:31.482Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vmess://eyJhZGQiOiIxNDkuODguMjMuMjAyIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6ImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTgwMDAiLCJwcyI6IvCfh7jwn4esQEZyZWFrQ29uZmlnIiwic2N5IjoiYXV0byIsInNuaSI6IjE0OS44OC4yMy4yMDIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=",
+      "name": "freakconfig",
+      "source": "freakconfig",
+      "date": "2026-12-29T17:46:26.878Z"
+    },
+    {
+      "url": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.211:8080#%F0%9F%87%B3%F0%9F%87%B1%40FreakConfig",
+      "name": "freakconfig",
+      "source": "freakconfig",
+      "date": "2026-12-29T17:46:26.878Z"
+    },
     {
       "url": "vless://eaeb9077-b90c-45e3-a52c-da847f5f86d7@5.61.28.51:443?sni=v5p.sabermusic.ir&fp=chrome&security=tls#",
       "name": "Farah_VPN",
@@ -29989,18 +30001,6 @@
       "name": "mehrosaboran",
       "source": "mehrosaboran",
       "date": "2026-12-12T17:16:32.729Z"
-    },
-    {
-      "url": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@13.39.242.163:443#%40mehrosaboran",
-      "name": "mehrosaboran",
-      "source": "mehrosaboran",
-      "date": "2026-12-12T17:16:32.729Z"
-    },
-    {
-      "url": "vless://fa2ced7f-ab56-4c6a-aa6c-d0a5aa1989f9@guessable-turnpikes.cdn-content.com:443?&security=tls&fp=chrome&sni=guessable-turnpikes.cdn-content.com&type=ws&headerType=none&host=guessable-turnpikes.cdn-content.com&path=%2Fws#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-12T17:00:33.208Z"
     }
   ]
 }
