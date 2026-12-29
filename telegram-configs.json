@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-29T18:01:33.309Z",
+  "updated": "2026-12-29T18:15:35.922Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@16.61.50.253:22222?encryption=none&security=none&type=tcp#(S101",
+      "name": "PrivateVPNs",
+      "source": "PrivateVPNs",
+      "date": "2026-12-29T18:15:34.077Z"
+    },
     {
       "url": "vless://fb7f13f5-5ee8-4fe0-a401-d7fbc643477d@95.181.167.79:13449?encryption=none&flow=xtls-rprx-vision&fp=&pbk=p7DmitbILtTL75hd1iDau7lQe_UI6qN9OCkXGIHKgy4&security=reality&sid=dad9818930514b8f&sni=studio.noralvio.com&type=tcp#%F0%9F%8E%8591@oneclickvpnkeys",
       "name": "oneclickvpnkeys",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "trojan://PZ21Lf0lOv43ISp3wWtpOg@90.98.22.173:443?mode=auto&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=%2F&security=tls&insecure=0&host=0yh5fx0h24pv.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net#%40V2ray_Alpha%E2%99%A8%EF%B8%8F%202",
-      "name": "V2ray_Alpha",
-      "source": "V2ray_Alpha",
-      "date": "2026-12-12T18:00:31.172Z"
-    },
-    {
-      "url": "vless://a0cbcae7-53b0-5972-a140-c896694207c2@142.111.17.243:443?security=reality&encryption=none&pbk=QaUDS7LuBlI9nqp38If1qiSgCJDJfnLiaSOGgs3HyWw&headerType=none&type=tcp&sni=www.microsoft.com&sid=85338d3f6157600a#%40V2ray_Alpha%E2%99%A8%EF%B8%8F%204",
       "name": "V2ray_Alpha",
       "source": "V2ray_Alpha",
       "date": "2026-12-12T18:00:31.172Z"
