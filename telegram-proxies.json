@@ -1,7 +1,55 @@
 {
-  "updated": "2026-12-30T16:00:33.561Z",
-  "count": 4092,
+  "updated": "2026-12-30T16:46:34.186Z",
+  "count": 4100,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=62.60.190.24&port=444333&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "YamYamProxy",
+      "source": "YamYamProxy",
+      "date": "2026-12-30T16:46:30.706Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=62.60.190.25&port=444333&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "YamYamProxy",
+      "source": "YamYamProxy",
+      "date": "2026-12-30T16:46:30.706Z"
+    },
+    {
+      "url": "https://t.me/proxy?port=8880&port=2020&secret=EERighJJvXrFGRMCIMJdCQAAAA&server=62.60.190.27&server=62.60.190.26&secret=EERighJJvXrFGRMCIMJdCQAAAA",
+      "name": "YamYamProxy",
+      "source": "YamYamProxy",
+      "date": "2026-12-30T16:46:30.706Z"
+    },
+    {
+      "url": "https://t.me/proxy?port=8880&port=2020&secret=EERighJJvXrFGRMCIMJdCQAAAA&server=62.60.190.26&server=62.60.190.27&secret=EERighJJvXrFGRMCIMJdCQAAAA",
+      "name": "YamYamProxy",
+      "source": "YamYamProxy",
+      "date": "2026-12-30T16:46:30.706Z"
+    },
+    {
+      "url": "https://t.me/proxy?port=8880&port=2020&secret=EERighJJvXrFGRMCIMJdCQAAAA&server=62.60.190.25&server=62.60.190.25&secret=EERighJJvXrFGRMCIMJdCQAAAA",
+      "name": "YamYamProxy",
+      "source": "YamYamProxy",
+      "date": "2026-12-30T16:46:30.706Z"
+    },
+    {
+      "url": "https://t.me/proxy?port=8880&port=2020&secret=EERighJJvXrFGRMCIMJdCQAAAA&server=62.60.190.30&server=62.60.190.25&secret=EERighJJvXrFGRMCIMJdCQAAAA",
+      "name": "YamYamProxy",
+      "source": "YamYamProxy",
+      "date": "2026-12-30T16:46:30.706Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=ceRAmics.harborkiln.com&port=8443&secret=ee22df97a1280e366d62e39f70bb900df662617972696467652e76616c656e6361726f6173742e636f6d",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-30T16:46:29.967Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=Cafe.orchardloaf.com&port=8443&secret=ee22df97a1280e366d62e39f70bb900df66d69737472696467652e76616c656e6361726f6173742e636f6d",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-30T16:46:29.967Z"
+    },
     {
       "url": "https://t.me/proxy?server=co.vpscode.ir&port=58222&secret=Lbcp8Ff3yVSRkp0aKbkTSwAAAAAAAAAAAAAAAAAAAA",
       "name": "v2ryNG01",
