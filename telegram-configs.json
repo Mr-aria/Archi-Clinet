@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-30T18:30:32.570Z",
+  "updated": "2026-12-30T18:45:33.529Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.236.66.44:22222?encryption=none&security=none&type=tcp#(S103",
+      "name": "PrivateVPNs",
+      "source": "PrivateVPNs",
+      "date": "2026-12-30T18:45:32.187Z"
+    },
     {
       "url": "vless://06285b43-b428-4512-9e49-715154406d4a@45.137.201.245:443?security=reality&encryption=none&pbk=yZuRk-wlaVq72CKdr_z9L33HUE2zNYJxjX0GfvwlJwM&host=bl3-mwscloud.msemse.ru&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=bl3-mwscloud.msemse.ru&sid=bf1e9d96359b4450#%40V2ray_Alpha%F0%9F%9B%B4%203",
       "name": "V2ray_Alpha",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://c3a8fe3a-5203-44dd-b301-28815e71dcf6@ipfaast2.kingmna.com:443?mode=auto&pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=%2F&security=tls&encryption=none&insecure=0&host=wikskz8rytdd.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net#YFZ%20753%20%40Outline_Vpn",
-      "name": "outline_vpn",
-      "source": "outline_vpn",
-      "date": "2026-12-13T17:30:29.805Z"
-    },
-    {
-      "url": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@leviko-se7304.shopingggg.ir:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#YFZ%20754%20%40Outline_Vpn",
       "name": "outline_vpn",
       "source": "outline_vpn",
       "date": "2026-12-13T17:30:29.805Z"
