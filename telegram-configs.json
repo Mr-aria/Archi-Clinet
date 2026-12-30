@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-30T05:30:31.223Z",
+  "updated": "2026-12-30T06:00:31.253Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://b81b4d1b-7f20-48f1-82dc-d24bef898cab@161.97.160.224:443?security=reality&encryption=none&pbk=33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision-udp443&sni=passport.yandex.ru&sid=e6#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-30T06:00:30.078Z"
+    },
+    {
+      "url": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@47.245.174.186:443#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-30T06:00:30.078Z"
+    },
     {
       "url": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@47.245.170.249:443#",
       "name": "Farah_VPN",
@@ -29986,18 +29998,6 @@
     },
     {
       "url": "vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@bdc5a0t.lt4.h1clayd.click:443?security=reality&encryption=none&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=firefox&type=tcp&sni=bdc5a0t.lt4.h1clayd.click&sid=0b7a02ad3ef5b4e3#Tel%40MARAMBASHI%20%F0%9F%92%9F",
-      "name": "MARAMBASHI",
-      "source": "MARAMBASHI",
-      "date": "2026-12-13T10:00:29.435Z"
-    },
-    {
-      "url": "vless://b4f9985b-2809-4e20-89d0-9255107ee4a1@vl.005.node-for-bigairport.com:443?security=reality&encryption=none&pbk=-mfTYsZrNua6VlZPaMEV71rejbPyQ_7OmUqfF2pZWmw&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=safari&type=tcp&flow=xtls-rprx-vision&sni=us-west-2.console.aws.amazon.com&sid=d0de44#Tel%40MARAMBASHI%20%F0%9F%92%9F",
-      "name": "MARAMBASHI",
-      "source": "MARAMBASHI",
-      "date": "2026-12-13T10:00:29.435Z"
-    },
-    {
-      "url": "vless://b4f9985b-2809-4e20-89d0-9255107ee4a1@vl.030.node-for-bigairport.com:443?security=reality&encryption=none&pbk=VmW98Kp-1hor3whgMc3txhLEXq12pSBe_Zz-Put3llo&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=us-west-2.console.aws.amazon.com&sid=d466a9#Tel%40MARAMBASHI%20%F0%9F%92%9F",
       "name": "MARAMBASHI",
       "source": "MARAMBASHI",
       "date": "2026-12-13T10:00:29.435Z"
