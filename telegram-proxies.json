@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-30T20:16:45.316Z",
-  "count": 4128,
+  "updated": "2026-12-30T23:00:39.445Z",
+  "count": 4129,
   "proxies": [
+    {
+      "url": "tg://proxy?server=65.109.161.78&port=8443&secret=dd104462821249bd7ac519130220c25d09",
+      "name": "khabari_18",
+      "source": "khabari_18",
+      "date": "2026-12-30T23:00:32.265Z"
+    },
     {
       "url": "https://t.me/proxy?server=85.133.219.136&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
       "name": "ProxyMTProto",
