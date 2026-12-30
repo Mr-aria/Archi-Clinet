@@ -1,7 +1,31 @@
 {
-  "updated": "2026-12-30T09:46:42.254Z",
-  "count": 4056,
+  "updated": "2026-12-30T10:16:34.388Z",
+  "count": 4060,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=85.133.219.85&port=77777&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "YamYamProxy",
+      "source": "YamYamProxy",
+      "date": "2026-12-30T10:16:30.180Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=85.133.219.125&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "YamYamProxy",
+      "source": "YamYamProxy",
+      "date": "2026-12-30T10:16:30.180Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=85.133.219.135&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "YamYamProxy",
+      "source": "YamYamProxy",
+      "date": "2026-12-30T10:16:30.180Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=85.133.219.145&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "YamYamProxy",
+      "source": "YamYamProxy",
+      "date": "2026-12-30T10:16:30.180Z"
+    },
     {
       "url": "https://t.me/proxy?server=dElIvery.tamarwood.com&port=8443&secret=eebfa51c6df79b8b6e88757b06c07b94b8616c646572706174682e6272656e6b746563682e636f6d",
       "name": "ProxyMTProto",
