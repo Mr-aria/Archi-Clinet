@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-30T13:00:33.195Z",
+  "updated": "2026-12-30T13:16:35.962Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://4777d90d-265b-4927-a0d1-63f36ed1421c@94.241.172.107:443?mode=packet-up&pcs=67fa1e374feaeb232157317d6ace682475cb1a826e0cf8657151a254681aed62&path=%2Fassets%2Fnl02%2F&security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=94.241.172.107#%F0%9F%87%B3%F0%9F%87%B1%40FreakConfig",
+      "name": "freakconfig",
+      "source": "freakconfig",
+      "date": "2026-12-30T13:16:30.071Z"
+    },
     {
       "url": "vless://f1dbff03-6b63-47aa-b7e9-9722beb5d9c6@d-df.ok-habits.xyz:443?security=reality&encryption=none&pbk=fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI&headerType=none&fp=firefox&type=tcp&sni=nvidia.com&sid=db04ce8bdb8900f1#%40V2ray_Alpha%F0%9F%AA%82%201",
       "name": "V2ray_Alpha",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://c3a8fe3a-5203-44dd-b301-28815e71dcf6@52.84.222.33:443?&security=tls&fp=chrome&sni=d2cm0e01u53o0i.cloudfront.net&type=ws&headerType=none&host=d2cm0e01u53o0i.cloudfront.net&path=%2F#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-13T15:30:37.399Z"
-    },
-    {
-      "url": "vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGVmXHVkODNjXHVkZGY1IEpvaW4rVGVsZWdyYW06QEZhcmFoX1ZQTiBcdWQ4M2NcdWRkZWZcdWQ4M2NcdWRkZjUiLCJhZGQiOiJKUDAzMjAwNy5zc2dyZWVuLm9yZyIsInBvcnQiOiI0NDMiLCJ0eXBlIjoibm9uZSIsImlkIjoiMjQ1OGI0ZjctMWY2Ny00YjI2LTg3NmMtNDA4MGMwODZjY2U5IiwiYWlkIjoiMCIsIm5ldCI6IndzIiwicGF0aCI6Ii93ZXMiLCJob3N0IjoiSlAwMzIwMDcuc3NncmVlbi5vcmciLCJ0bHMiOiJ0bHMiLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlfQ==",
       "name": "Farah_VPN",
       "source": "Farah_VPN",
       "date": "2026-12-13T15:30:37.399Z"
