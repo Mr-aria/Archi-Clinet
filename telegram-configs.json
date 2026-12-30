@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-30T09:30:33.424Z",
+  "updated": "2026-12-30T09:46:32.539Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vmess://eyJhZGQiOiIxMDQuMjEuMTUuMjUxIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6ImNocm9tZSIsImhvc3QiOiJ3d3cud2luZG93c3NlYXJjaHRvb2xzLmNvbSIsImlkIjoiYmExMTE2ZTItOGMyZi00ZTNkLThlNTAtYzk1NDM2MGNmOTcwIiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiL3RydXRoIiwicGNzIjoiIiwicG9ydCI6IjQ0MyIsInBzIjoiQGJvcmVkX3ZwbiIsInNjeSI6ImF1dG8iLCJzbmkiOiJ3d3cud2luZG93c3NlYXJjaHRvb2xzLmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==",
+      "name": "mehrosaboran",
+      "source": "mehrosaboran",
+      "date": "2026-12-30T09:46:31.003Z"
+    },
+    {
+      "url": "vless://06285b43-b428-4512-9e49-715154406d4a@fi-outgress.cdn.msemse.ru:443?security=reality&encryption=none&pbk=9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww&host=%2F%3FTelegram---bored_vpn---bored_vpn---bored_vpn---bored_vpn&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=fi-outgress.cdn.msemse.ru&sid=56cf3d9448b626bf#%40bored_vpn",
+      "name": "mehrosaboran",
+      "source": "mehrosaboran",
+      "date": "2026-12-30T09:46:31.003Z"
+    },
+    {
+      "url": "vless://f45a9021-3ce4-419b-9c43-c1f1703ee168@f-input-1.kryvento.ir:443?pcs=e1eb6d676f7cd067c43bcfa424dba72c0f6f51a37c64ccd7297c5d8a74c8f6be&security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=f-output-1.kryvento.ir#%40bored_vpn",
+      "name": "mehrosaboran",
+      "source": "mehrosaboran",
+      "date": "2026-12-30T09:46:31.003Z"
+    },
     {
       "url": "vless://6a13953a-ddec-431f-8e0e-d184e80a8087@95.135.125.222:443?security=reality&encryption=none&pbk=JHhSFq3bnjrXzmWdjCssqFoOc6Qqov9K14OIoVoTK2Y&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.samsung.com&sid=144e8d0828689308#%40V2ray_Alpha%F0%9F%9A%A6%202",
       "name": "V2ray_Alpha",
@@ -29983,24 +30001,6 @@
       "name": "V2ray_Alpha",
       "source": "V2ray_Alpha",
       "date": "2026-12-13T11:00:31.434Z"
-    },
-    {
-      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.224.93.37:22222?encryption=none&security=none&type=tcp#(S103",
-      "name": "PrivateVPNs",
-      "source": "PrivateVPNs",
-      "date": "2026-12-13T10:45:32.058Z"
-    },
-    {
-      "url": "vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@62.106.70.68:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=unsafe&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22packets%22%3A%22tlshello%22%2C%22lengths%22%3A%5B%220%22%2C%22104%22%2C%221%22%5D%2C%22delays%22%3A%5B%220%22%5D%2C%22maxSplit%22%3A%220%22%7D%7D%2C%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22packets%22%3A%221-1%22%2C%22lengths%22%3A%5B%22114%22%2C%221%22%5D%2C%22delays%22%3A%5B%221%22%5D%2C%22maxSplit%22%3A%2211%22%7D%7D%5D%7D&type=ws&host=jp3.yohototo.top&path=%2Ftyxyws#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-13T10:30:29.548Z"
-    },
-    {
-      "url": "vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@13.141.51.162:443?encryption=none&security=reality&sni=55661dt.nl9.hopnode.icu&fp=firefox&pbk=9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY&sid=e1fe01eaac657173&type=tcp&headerType=none#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-13T10:30:29.548Z"
     }
   ]
 }
