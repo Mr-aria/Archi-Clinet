@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-29T22:30:31.394Z",
+  "updated": "2026-12-30T01:00:33.787Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://d812bb31-0b21-4fb8-8c61-4034f6f42a74@104.17.74.134:443?sni=s2.subs.ccwu.cc&type=ws&host=s2.subs.ccwu.cc&path=/?ed=2048fp=chrome&security=tls#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-30T01:00:32.166Z"
+    },
+    {
+      "url": "vless://VnexVpn@s.vnexjet.ir:9443?sni=s.vnexjet.ir&fp=chrome&security=tls#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-30T01:00:32.166Z"
+    },
+    {
+      "url": "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@79.182.39.16:443?security=reality&type=grpc&mode=gun&serviceName=5b79e8a94241&packetEncoding=xudp&sni=15b171g.nl7.h1clayd.click&fp=firefox&sid=50a749f0eccb628c&pbk=zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-30T01:00:32.166Z"
+    },
     {
       "url": "vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@15.204.97.219:23576?security=reality&type=tcp&packetEncoding=xudp&sni=fuck.rkn&fp=chrome&flow=xtls-rprx-vision&sid=01&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&encryption=none#",
       "name": "Farah_VPN",
@@ -29983,24 +30001,6 @@
       "name": "oneclickvpnkeys",
       "source": "oneclickvpnkeys",
       "date": "2026-12-13T08:31:39.888Z"
-    },
-    {
-      "url": "vless://d9aeb9e5-754b-45f4-a940-94fbfd255c29@18.65.40.49:443?alpn=http%2F1.1&encryption=none&fp=chrome&host=djb2br1cgydas.cloudfront.net&path=%2F&security=tls&sni=djb2br1cgydas.cloudfront.net&type=ws#%F0%9F%93%B614@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-12-13T08:31:39.888Z"
-    },
-    {
-      "url": "vless://06d371b4-84d5-46a6-8e9c-b12c88bd78ca@89.34.219.222:8443?alpn=http%2F1.1&encryption=none&fp=chrome&security=tls&sni=ge.flen-service.biz&type=tcp#%F0%9F%93%B615@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-12-13T08:31:39.888Z"
-    },
-    {
-      "url": "vless://b81b4d1b-7f20-48f1-82dc-d24bef898cab@161.97.160.224:443?security=reality&encryption=none&pbk=33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision-udp443&sni=passport.yandex.ru&sid=e6#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-13T07:00:30.914Z"
     }
   ]
 }
