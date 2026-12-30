@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-30T19:30:39.417Z",
-  "count": 4125,
+  "updated": "2026-12-30T19:46:41.981Z",
+  "count": 4127,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=OrcharD.quincebarn.com&port=8443&secret=eea4aa4dfde86dffb0ebcd0e0974c6ec8c72697665722e6b657374726f627974652e636f6d",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-30T19:46:36.550Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=pasTRy.lanternloaf.com&port=8443&secret=eea4aa4dfde86dffb0ebcd0e0974c6ec8c6865617468706174682e646f726e61766f6c742e636f6d",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-30T19:46:36.550Z"
+    },
     {
       "url": "https://t.me/proxy?server=d.vpscode.ir&port=53263&secret=Lbcp8Ff3yVSRkp0aKbkTSwAAAAAAAAAAAAAAAAAAAA",
       "name": "v2ryNG01",
