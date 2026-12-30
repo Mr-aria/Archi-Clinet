@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-30T21:31:33.576Z",
+  "updated": "2026-12-30T22:00:34.487Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGU2XHVkODNjXHVkZGY5IEpvaW4rVGVsZWdyYW06QEZhcmFoX1ZQTiBcdWQ4M2NcdWRkZTZcdWQ4M2NcdWRkZjkiLCJhZGQiOiIxNTQuNDcuMTkuMjYiLCJwb3J0IjoxMjcwLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsInRscyI6InRscyIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1Iiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZX0=",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-30T22:00:32.955Z"
+    },
+    {
+      "url": "vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGZhXHVkODNjXHVkZGY4IEpvaW4rVGVsZWdyYW06QEZhcmFoX1ZQTiBcdWQ4M2NcdWRkZmFcdWQ4M2NcdWRkZjgiLCJhZGQiOiIzOC44Ni4xMzUuMTI3IiwicG9ydCI6MTI3MCwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJ0bHMiOiJ0bHMiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsInNraXAtY2VydC12ZXJpZnkiOnRydWV9",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-30T22:00:32.955Z"
+    },
     {
       "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0%3D@172.111.36.9:19999#%40V2rayng_Fast",
       "name": "V2rayng_Fast",
@@ -29986,18 +29998,6 @@
     },
     {
       "url": "trojan://68a01eb12e6f4114a9901360e2825a31@panel.jeprost.ir:2097?security=reality&pbk=9iN1Ontpn1AO02bWXZI_jiz1cKny96WvXP40XIPdKD4&headerType=&fp=chrome&spx=%2F06e800d8ac488dd&type=tcp&sni=dl.google.com&sid=e9bbd5068fe4#MTMVPN-71",
-      "name": "proxy_mtm",
-      "source": "proxy_mtm",
-      "date": "2026-12-13T20:45:32.241Z"
-    },
-    {
-      "url": "vless://7311f13c-0dae-4aec-aba1-7680d6bf9332@panel.jeprost.ir:2083?security=reality&encryption=none&pbk=llKlcNb9vVsBclt6U2Q9hhTln9jYZGuqW9-fM3s7yX8&headerType=&fp=chrome&spx=%2F92de9edaf41a462&type=tcp&sni=www.samsung.com&sid=aa1d1ed72c#MTMVPN-74",
-      "name": "proxy_mtm",
-      "source": "proxy_mtm",
-      "date": "2026-12-13T20:45:32.241Z"
-    },
-    {
-      "url": "vless://2b884bbc-5674-4360-a782-62189b5ec314@138.249.14.235:443?security=reality&encryption=none&pbk=VJW18faTJ9MNU_LWHziWlo-BTrevTZ9xxtaif553CRo&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=by.global-cdn.org&sid=7a3f9e2b1c8d4f6a#MTMVPN-78",
       "name": "proxy_mtm",
       "source": "proxy_mtm",
       "date": "2026-12-13T20:45:32.241Z"
