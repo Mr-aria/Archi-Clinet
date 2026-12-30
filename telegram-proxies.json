@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-30T15:45:38.787Z",
-  "count": 4090,
+  "updated": "2026-12-30T15:48:34.061Z",
+  "count": 4091,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=rain.fekr.co.uk&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+      "name": "YamYamProxy",
+      "source": "YamYamProxy",
+      "date": "2026-12-30T15:48:30.259Z"
+    },
     {
       "url": "https://t.me/proxy?server=62.60.184.40&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ",
       "name": "iRoProxy",
