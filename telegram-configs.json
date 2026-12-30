@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-30T16:30:36.088Z",
+  "updated": "2026-12-30T16:45:31.517Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@35.177.109.56:22222?encryption=none&security=none&type=tcp#(S102",
+      "name": "PrivateVPNs",
+      "source": "PrivateVPNs",
+      "date": "2026-12-30T16:45:30.532Z"
+    },
     {
       "url": "vless://501dd094-eb7e-4c52-9457-04333cc04744@leviko-de2476.shopingggg.ir:8443?mode=auto&path=%2FMeh%3Fdi%3D443&security=tls&alpn=h2&encryption=none&extra=%7B%22scMaxBufferedPosts%22%3A30%2C%22scMaxEachPostBytes%22%3A%221000000%22%2C%22scStreamUpServerSecs%22%3A%2220-80%22%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22scMinPostsIntervalMs%22%3A%2230%22%2C%22xmux%22%3A%7B%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A0%2C%22cMaxReuseTimes%22%3A0%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22hKeepAlivePeriod%22%3A0%7D%7D&insecure=0&host=host.taghvimtime.ir&fp=chrome&type=xhttp&allowInsecure=0&sni=host.taghvimtime.ir#%40V2ray_Alpha%F0%9F%9A%83%206",
       "name": "V2ray_Alpha",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://d4a2cd69-f8e1-4f93-8af3-f57746ebe468@frq1.sublinkplas.ir:12190?security=reality&encryption=none&pbk=33hVTwP-1rQYG0F92oXJ-o1zPo4Cc8n2Uml_i9tv6XM&headerType=&fp=firefox&type=tcp&sni=delivery.mp.microsoft.com&sid=8101b9ba16eb77c7#MTMVPN-5",
-      "name": "proxy_mtm",
-      "source": "proxy_mtm",
-      "date": "2026-12-13T16:15:37.881Z"
-    },
-    {
-      "url": "vless://b8eeb3e8-0049-5247-e2d1-cc1f3bb81928@fngpya-se.happy-cozy.com:443?security=reality&encryption=none&pbk=PDEDIOsSeIfbkcl_EE3wxkPIFWjMVZ3x3FZFNn7VKkU&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=deepl.com&sid=f1953d9ab1b909#MTMVPN-6",
       "name": "proxy_mtm",
       "source": "proxy_mtm",
       "date": "2026-12-13T16:15:37.881Z"
