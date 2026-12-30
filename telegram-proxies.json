@@ -1,7 +1,31 @@
 {
-  "updated": "2026-12-30T10:16:34.388Z",
-  "count": 4060,
+  "updated": "2026-12-30T10:46:35.034Z",
+  "count": 4064,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=62.60.184.127&port=444333&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "YamYamProxy",
+      "source": "YamYamProxy",
+      "date": "2026-12-30T10:46:30.863Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=62.60.184.131&port=444333&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "YamYamProxy",
+      "source": "YamYamProxy",
+      "date": "2026-12-30T10:46:30.863Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=RecipEs.orchardloaf.com&port=8443&secret=ee304d074c1b2e231bf22657df43a0bd926d69737472696467652e76616c656e6361726f6173742e636f6d",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-30T10:46:30.152Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=stuDiO.harborkiln.com&port=8443&secret=ee304d074c1b2e231bf22657df43a0bd9262617972696467652e76616c656e6361726f6173742e636f6d",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-30T10:46:30.152Z"
+    },
     {
       "url": "https://t.me/proxy?server=85.133.219.85&port=77777&secret=EERighJJvXrFGRMCIMJdCQ",
       "name": "YamYamProxy",
