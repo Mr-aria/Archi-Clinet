@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-30T10:31:35.136Z",
+  "updated": "2026-12-30T10:45:32.760Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.39.169.75:22222?encryption=none&security=none&type=tcp#(S103",
+      "name": "PrivateVPNs",
+      "source": "PrivateVPNs",
+      "date": "2026-12-30T10:45:31.638Z"
+    },
     {
       "url": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@185.164.175.25:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%E2%98%83%EF%B8%8F31@oneclickvpnkeys",
       "name": "oneclickvpnkeys",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://00d598f7-7273-4f8a-8ebb-c2715d3996c0@nx.shadowcrow.ir:2093?security=reality&encryption=mlkem768x25519plus.native.0rtt.7fHjOZK828oIhL1LsX53GPGiDVV6aWkDsyBFLil6QhA&pbk=MReUy6En4SVITy59vCH7hi5YpnEptMVSCZrheBzeyCY&host=nx.shadowcrow.ir&headerType=none&fp=chrome&type=tcp&sni=speed.cloudflare.com&sid=cfc194e774eea858#%40Shh_Proxy-New%C2%B2",
-      "name": "shh_proxy",
-      "source": "shh_proxy",
-      "date": "2026-12-13T12:00:30.750Z"
-    },
-    {
-      "url": "vless://b8eeb3e8-0049-5247-e2d1-cc1f3bb81928@leviko-de7022.shopingggg.ir:443?security=reality&encryption=none&pbk=7cpxvlf8aR8zwd5mTky86J0oR135SJZ6u6FV59S_SSU&headerType=none&fp=firefox&type=tcp&sni=deepl.com&sid=0b13a6123f41#%40Shh_Proxy-New%E2%81%B4",
       "name": "shh_proxy",
       "source": "shh_proxy",
       "date": "2026-12-13T12:00:30.750Z"
