@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-30T20:16:35.064Z",
+  "updated": "2026-12-30T20:30:33.067Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.97.6:2083?path=%2F%3FTELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI%3Fed%3D512&security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#Tel%40MARAMBASHI%20%F0%9F%87%AE%F0%9F%87%B9",
+      "name": "MARAMBASHI",
+      "source": "MARAMBASHI",
+      "date": "2026-12-30T20:30:31.383Z"
+    },
+    {
+      "url": "vless://1f8cf47a-b66a-4916-979f-26edfcf44eea@185.95.231.156:443?security=reality&encryption=none&pbk=8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To&host=www.apple.com%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=a3a578ab#Tel%40MARAMBASHI%20%F0%9F%87%AE%F0%9F%87%B9",
+      "name": "MARAMBASHI",
+      "source": "MARAMBASHI",
+      "date": "2026-12-30T20:30:31.383Z"
+    },
+    {
+      "url": "vless://06285b43-b428-4512-9e49-715154406d4a@plcdn-a1.msemse.ru:443?security=reality&encryption=none&pbk=0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=plcdn-a1.msemse.ru&sid=58b281371fb21d07#Tel%40MARAMBASHI%20%F0%9F%87%AE%F0%9F%87%B9",
+      "name": "MARAMBASHI",
+      "source": "MARAMBASHI",
+      "date": "2026-12-30T20:30:31.383Z"
+    },
     {
       "url": "vless://09599649-4ba3-44b2-8ab7-05079a4add13@landigrafffiholndi.dorexa.ir:15629?mode=auto&path=%2Fws-nl2&security=tls&alpn=h2&encryption=none&insecure=0&host=b5.dl-primenet.com&fp=chrome&type=xhttp&allowInsecure=0&sni=b5.dl-primenet.com#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29",
       "name": "prrofile_purple",
@@ -29983,24 +30001,6 @@
       "name": "prrofile_purple",
       "source": "prrofile_purple",
       "date": "2026-12-13T20:16:35.379Z"
-    },
-    {
-      "url": "vless://16079c57-b94d-4e4a-b974-538acdb8f23a@178.104.67.24:9053?security=reality&encryption=none&pbk=sx3DoHxeStGE2ZaYTUMU2FVqk7X1wmTMYqNTgqqHliY&headerType=none&fp=chrome&type=tcp&sni=www.hetzner.com&sid=9ef61e7bb420a318#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29",
-      "name": "prrofile_purple",
-      "source": "prrofile_purple",
-      "date": "2026-12-13T20:16:35.379Z"
-    },
-    {
-      "url": "vless://d4d4e5b8-de0b-4453-a75e-46d7f331ba7d@sos.v4.rnpteam.com:443?path=%2F&security=tls&encryption=none&insecure=0&host=force-xn.xelfona.ir&type=ws&allowInsecure=0&sni=force-xn.xelfona.ir#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29",
-      "name": "prrofile_purple",
-      "source": "prrofile_purple",
-      "date": "2026-12-13T20:16:35.379Z"
-    },
-    {
-      "url": "vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@196.240.5.25:443?alpn=h2&encryption=none&fp=chrome&mode=auto&path=%2Flv&security=tls&sni=96c7d0b7.ferrin.uk&type=xhttp#%F0%9F%93%B691@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-12-13T20:01:35.033Z"
     }
   ]
 }
