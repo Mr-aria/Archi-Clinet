@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-30T10:00:34.417Z",
+  "updated": "2026-12-30T10:15:30.830Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://4abc0bd1-3eac-4715-b248-c77418a0c8a1@90.98.8.100:443?mode=packet-up&pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=%2FTELEGRAM--%5A%45%44%4D%4F%44%45%4F%4E%56%50%4E--%5A%45%44%4D%4F%44%45%4F%4E--%5A%45%44%4D%4F%44%45%4F%4E%56%50%4E--JOIN--%5A%45%44%4D%4F%44%45%4F%4E%56%50%4E--%5A%45%44%4D%4F%44%45%4F%4E-CHANNEL--%5A%45%44%4D%4F%44%45%4F%4E%56%50%4Eed%3D2048&security=tls&alpn=h2&encryption=none&insecure=0&host=jasmine.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=grok.com#",
+      "name": "proxy_mtm",
+      "source": "proxy_mtm",
+      "date": "2026-12-30T10:15:30.277Z"
+    },
     {
       "url": "vmess://eyJhZGQiOiIyMDIuNTAuMjUzLjYwIiwiYWlkIjowLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6MTEzNzEsInBzIjoiXHVkODNjXHVkZGVlXHVkODNjXHVkZGY5IEpvaW4rVGVsZWdyYW06QEZhcmFoX1ZQTiBcdWQ4M2NcdWRkZWVcdWQ4M2NcdWRkZjkiLCJzY3kiOiJhdXRvIiwic2VjdXJpdHkiOiJhdXRvIiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZSwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=",
       "name": "Farah_VPN",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@153.56.229.45:443?encryption=none&fp=&pbk=4-wFukWF_9gseyS__CzzRXpnMDXFQUVUGoMVzipFQjk&security=reality&serviceName=e5095a920705&sid=382b3627f689eb99&sni=fcbda2g.ch1.h1clayd.click&type=grpc#%F0%9F%93%B637@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-12-13T11:31:36.299Z"
-    },
-    {
-      "url": "vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.222:8443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp#%F0%9F%93%B638@oneclickvpnkeys",
       "name": "oneclickvpnkeys",
       "source": "oneclickvpnkeys",
       "date": "2026-12-13T11:31:36.299Z"
