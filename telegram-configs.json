@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-30T01:30:33.493Z",
+  "updated": "2026-12-30T02:00:30.542Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGVlXHVkODNjXHVkZGY5IEpvaW4rVGVsZWdyYW06QEZhcmFoX1ZQTiBcdWQ4M2NcdWRkZWVcdWQ4M2NcdWRkZjkiLCJhZGQiOiIyMDIuNTAuMjUzLjg3IiwicG9ydCI6MTEzNzEsImFpZCI6MCwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIiwidGxzIjoidGxzIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlLCJzbmkiOiJ4bWZobHB5LmNvbSJ9",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-30T02:00:29.618Z"
+    },
     {
       "url": "vless://61bbdd12-1ae7-42ad-9d76-b243c31e8516@45.135.235.1:443?&security=tls&fp=chrome&sni=permskiykray.click&type=ws&headerType=none&host=permskiykray.click&path=%2F#",
       "name": "Farah_VPN",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://e9756df6-c789-416d-b264-6d94035b9e17@196.240.5.28:443?encryption=none&fp=firefox&mode=auto&security=tls&sni=e9756df6.ferrin.uk&type=xhttp#%F0%9F%93%B68@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-12-13T08:31:39.888Z"
-    },
-    {
-      "url": "vless://dba03ab6-b6d0-4872-b6a3-3ab136c15663@jjmamad.qevmar.ir:443?encryption=none&fp=chrome&host=night-candy-snow-56487.global.ssl.fastly.net&mode=packet-up&path=%2Fassets%3Fed%23Telegram---mtmvpn---mtmvpn---mtmvpn---MTMVPN&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&security=tls&sni=office.net&type=xhttp#%F0%9F%93%B69@oneclickvpnkeys",
       "name": "oneclickvpnkeys",
       "source": "oneclickvpnkeys",
       "date": "2026-12-13T08:31:39.888Z"
