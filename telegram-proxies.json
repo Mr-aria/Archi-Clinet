@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-31T19:00:31.433Z",
-  "count": 4232,
+  "updated": "2026-12-31T19:16:35.735Z",
+  "count": 4233,
   "proxies": [
+    {
+      "url": "tg://proxy?server=wood.road-digger.info.&port=443&secret=2I25nuNyHw_LQKT_Y7XNKA",
+      "name": "MyPoroxy",
+      "source": "MyPoroxy",
+      "date": "2026-12-31T19:16:32.496Z"
+    },
     {
       "url": "https://t.me/proxy?server=85.133.200.199&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
       "name": "YamYamProxy",
