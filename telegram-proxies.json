@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-31T08:30:33.959Z",
-  "count": 4165,
+  "updated": "2026-12-31T08:45:32.835Z",
+  "count": 4167,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=ww2.satamo.co.uk&port=443&secret=ee79e7010200010007f0030386e24c3add63646e2e79656b74616e65742e636f6d",
+      "name": "MineProxy",
+      "source": "MineProxy",
+      "date": "2026-12-31T08:45:30.010Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=ww2.satamo.co.uk&port=4435&secret=dd79e7010200010007f0030386e24c3add",
+      "name": "MineProxy",
+      "source": "MineProxy",
+      "date": "2026-12-31T08:45:30.010Z"
+    },
     {
       "url": "https://t.me/proxy?server=orDeRs.cedarbakes.com&port=8443&secret=ee73ad0a5388d28e4f122b62bd3a426f846f616b2e74617276656e6c6f6769632e636f6d",
       "name": "ProxyMTProto",
