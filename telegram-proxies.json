@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-31T21:00:34.172Z",
-  "count": 4239,
+  "updated": "2026-12-31T22:00:32.530Z",
+  "count": 4241,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=85.133.200.203&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "YamYamProxy",
+      "source": "YamYamProxy",
+      "date": "2026-12-31T22:00:29.757Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=85.133.200.200&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "YamYamProxy",
+      "source": "YamYamProxy",
+      "date": "2026-12-31T22:00:29.757Z"
+    },
     {
       "url": "https://t.me/proxy?server=85.133.200.192&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
       "name": "YamYamProxy",
