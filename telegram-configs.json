@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-31T21:45:32.080Z",
+  "updated": "2026-12-31T22:31:37.332Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://45c8d20e-0222-4b16-8d21-37318456b980@47.79.149.248:38388?security=reality&encryption=none&pbk=xHaPe5SLprSSqGccSor5d3tCRuwyowBwFeYrVXoSz3w&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=itunes.apple.com&sid=6ba85179e30d4fc2#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2026-12-31T22:31:34.653Z"
+    },
     {
       "url": "vless://90ef664a-69f0-460d-bb79-12a5efd298e9@185.126.11.168:777?security=reality&encryption=mlkem768x25519plus.native.0rtt.A5AkGm9Axj0aJcUSauHeNg-yH8UxZVEMGnv2XX6g3xc&pbk=Y2rq7hgWHOAEj7uLp-6EPPYDBhVSQ_WTZz5XochF4xE&headerType=none&fp=chrome&type=tcp&sni=www.hetzner.com&sid=75bd5f5d7b8651f3#%DA%A9%D8%A7%D9%86%D8%A7%D9%84%20%D9%85%D8%A7%3A%20%40V2rayng_Fast",
       "name": "V2rayng_Fast",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@196.240.6.122:443?mode=auto&security=tls&encryption=none&insecure=0&fp=firefox&type=xhttp&allowInsecure=0&sni=96c7d0b7.ferrin.uk#@ICV2RAY",
-      "name": "icv2ray",
-      "source": "icv2ray",
-      "date": "2026-12-14T15:31:37.175Z"
-    },
-    {
-      "url": "vmess://eyJhZGQiOiIxODguMTE0Ljk5LjEzNyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI2YTg5YTIxNS0yMmJmLTRiZDctOTY0Mi1iOTViMmUwOTU4M2EiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvaGxzL2NjdHY1cGhkLm0zdTgiLCJwY3MiOiIiLCJwb3J0IjoiNDQzIiwicHMiOiJJQ1YyUkFZQCAiLCJzY3kiOiJhdXRvIiwic25pIjoiZ3VhbndhbmcuYXdzbm8uY29tIiwidGxzIjoidGxzIiwidHlwZSI6Ii0tLSIsInYiOiIyIiwidmNuIjoiIn0=",
       "name": "icv2ray",
       "source": "icv2ray",
       "date": "2026-12-14T15:31:37.175Z"
