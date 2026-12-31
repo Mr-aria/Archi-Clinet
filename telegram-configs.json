@@ -1,7 +1,43 @@
 {
-  "updated": "2026-12-31T18:32:06.798Z",
+  "updated": "2026-12-31T18:45:32.492Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@142.202.48.23:19999#@ICV2RAY",
+      "name": "icv2ray",
+      "source": "icv2ray",
+      "date": "2026-12-31T18:45:31.979Z"
+    },
+    {
+      "url": "vless://4168f024-0039-49cd-8946-1379b9c4359b@192.71.218.29:443?mode=auto&pcs=5a371ba98ae6afc7990b185206034dc27e8dfb0d1b8024f4c4a303e932da2aa9&path=%2F&security=tls&alpn=h3&encryption=none&fm=%7B%22udp%22%3A%5B%7B%22settings%22%3A%7B%22dgram%22%3Atrue%2C%22ips%22%3A%5B192.71.218.29%5D%7D%2C%22type%22%3A%22xicmp%22%7D%5D%7D&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=reza-barfi.xyz#@ICV2RAY",
+      "name": "icv2ray",
+      "source": "icv2ray",
+      "date": "2026-12-31T18:45:31.979Z"
+    },
+    {
+      "url": "vless://06285b43-b428-4512-9e49-715154406d4a@194.242.46.101:443?security=reality&encryption=none&pbk=O9yxLy77NJhH6PTE3WpGepSfyHFrZ2lodsQ4hgJ6mWE&host=%2F%3FTELEGRAM---ICV2RAY---ICV2RAY---ICV2RAY---ICV2RAY&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=buchacloud.msemse.ru&sid=15a718e184b318cd#@ICV2RAY",
+      "name": "icv2ray",
+      "source": "icv2ray",
+      "date": "2026-12-31T18:45:31.979Z"
+    },
+    {
+      "url": "vless://275d619a-a4a5-4327-415c-cbcf00000004@31.56.187.116:443?path=%2Fsync&security=tls&encryption=none&insecure=0&host=delicate-lake-82cf.iami88.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=delicate-lake-82cf.iami88.workers.dev#@ICV2RAY",
+      "name": "icv2ray",
+      "source": "icv2ray",
+      "date": "2026-12-31T18:45:31.979Z"
+    },
+    {
+      "url": "vless://06285b43-b428-4512-9e49-715154406d4a@swi-mws.msemse.ru:443?security=reality&encryption=none&pbk=nwdK4xjPOyzJol-WvLA1IxL9hdXmOJp7W6KOXWY2yyw&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=swi-mws.msemse.ru&sid=eb13cdb2a5bce514#@ICV2RAY",
+      "name": "icv2ray",
+      "source": "icv2ray",
+      "date": "2026-12-31T18:45:31.979Z"
+    },
+    {
+      "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.7.16.228:19999#@ICV2RAY",
+      "name": "icv2ray",
+      "source": "icv2ray",
+      "date": "2026-12-31T18:45:31.979Z"
+    },
     {
       "url": "vless://67289a8d-0af5-40cb-84ba-8574bf65650e@104.224.47.223:443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=mother-earth.fyi#%40V2ray_Alpha%F0%9F%8F%95%EF%B8%8F%203",
       "name": "V2ray_Alpha",
@@ -29965,42 +30001,6 @@
       "name": "proxy_mtm",
       "source": "proxy_mtm",
       "date": "2026-12-14T15:15:34.754Z"
-    },
-    {
-      "url": "vless://55bd4521-3f45-4749-9855-6f37d0140984@196.242.3.52:443?security=reality&encryption=none&pbk=DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=da1c91t.es2.hopnode.icu&sid=495b02e4ce9bacd3#MTMVPN-812",
-      "name": "proxy_mtm",
-      "source": "proxy_mtm",
-      "date": "2026-12-14T15:15:34.754Z"
-    },
-    {
-      "url": "vless://1d1eda2e-0bd7-4478-877b-1c5425c6c4dd@cloud-de04.dynv6.net:8443?security=reality&encryption=none&pbk=yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38&host=%2F%3FTelegram---mehrosaboran&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=tradingview.com&sid=8f3c6e2a1b5d4f09#%40mehrosaboran",
-      "name": "mehrosaboran",
-      "source": "mehrosaboran",
-      "date": "2026-12-14T14:46:32.209Z"
-    },
-    {
-      "url": "vless://49f08877-d59a-42d3-9833-7c0a84bbc938@185.198.247.159:8443?mode=stream-one&path=%2Fwatch%2Flive%2F%3FTelegram---mehrosaboran&security=tls&encryption=none&insecure=0&host=nl4-edge102.zelviroi.org&type=xhttp&allowInsecure=0&sni=nl4-edge102.zelviroi.org#%40mehrosaboran",
-      "name": "mehrosaboran",
-      "source": "mehrosaboran",
-      "date": "2026-12-14T14:46:32.209Z"
-    },
-    {
-      "url": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@3.71.77.186:443#%40mehrosaboran",
-      "name": "mehrosaboran",
-      "source": "mehrosaboran",
-      "date": "2026-12-14T14:46:32.209Z"
-    },
-    {
-      "url": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@3.71.52.145:443#%40mehrosaboran",
-      "name": "mehrosaboran",
-      "source": "mehrosaboran",
-      "date": "2026-12-14T14:46:32.209Z"
-    },
-    {
-      "url": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.130.200.167:443#%40mehrosaboran",
-      "name": "mehrosaboran",
-      "source": "mehrosaboran",
-      "date": "2026-12-14T14:46:32.209Z"
     }
   ]
 }
