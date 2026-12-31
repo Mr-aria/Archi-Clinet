@@ -1,7 +1,85 @@
 {
-  "updated": "2026-12-31T13:00:31.384Z",
+  "updated": "2026-12-31T13:45:30.616Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@93.177.115.43:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%8E%8961@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-31T13:45:30.045Z"
+    },
+    {
+      "url": "vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@138.124.86.230:48115?alpn=h2%2Chttp%2F1.1&encryption=none&security=tls&serviceName=138-124-86-230-sslip-io&sni=138-124-86-230.sslip.io&type=grpc#%F0%9F%8E%8962@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-31T13:45:30.045Z"
+    },
+    {
+      "url": "vless://7f2d908f-9773-42fd-be7d-7c7ccc6682d7@31.77.30.239:8443?alpn=h2%2Chttp%2F1.1&encryption=none&fp=chrome&mode=packet-up&path=%2Fconnect&security=tls&sni=ee1.relayhub.icu&type=xhttp#%F0%9F%8E%8963@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-31T13:45:30.045Z"
+    },
+    {
+      "url": "vless://d1a6a033-fdbd-46a6-a177-3370ba042b9f@46.28.67.55:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU&security=reality&sid=d06d78e974491b6e&sni=www.cloudflare.com&type=tcp#%F0%9F%8E%8966@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-31T13:45:30.045Z"
+    },
+    {
+      "url": "vless://39934ef3-de9f-479f-870e-17a5bb1d6080@13.63.224.148:443?encryption=none&path=%2FCpanel%2FApi%2FLogs%2Fkey%3D82588yow2evvxufkicgqw2jt2rylkrayw6d8rfn0nec8vl2vorhvhktq750adlqf&security=tls&sni=aws20-a6b4.ir-learn.com&type=ws#%F0%9F%8E%8967@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-31T13:45:30.045Z"
+    },
+    {
+      "url": "vless://a1e766a0-bc27-4d08-a462-98ac9e26db31@78.40.209.238:443?encryption=none&fp=&mode=auto&pbk=pCeD1QRrKZk3GFSJ1HPYi7nsDiOaViF5LeJUosmgQx0&security=reality&sid=6789f9d3&sni=sempre.moscow&type=xhttp#%F0%9F%8E%8968@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-31T13:45:30.045Z"
+    },
+    {
+      "url": "vless://f3dbaf82-6151-ea0c-5fca-9baaff1ffbcb@5.45.103.67:443?encryption=none&host=80wpx.8who.e02.0l.edui.bbroot.com&path=%2Fpg%2Fli8571-f86256e9bb5299f2&security=tls&sni=80wpx.8who.e02.0l.edui.bbroot.com&type=ws#%F0%9F%8E%8969@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-31T13:45:30.045Z"
+    },
+    {
+      "url": "vless://43875cea-4940-4e9c-8362-b3858171968f@143.246.202.102:8010?encryption=none&fp=chrome&host=SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray&mode=auto&path=%2Fxh&security=tls&sni=ch2.skskks.top&type=xhttp#%F0%9F%8E%8970@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-31T13:45:30.045Z"
+    },
+    {
+      "url": "vless://39934ef3-de9f-479f-870e-17a5bb1d6080@aws20-a6b4.ir-learn.com:443?encryption=none&path=%2FCpanel%2FApi%2FLogs%2Fkey%3D82588yow2evvxufkicgqw2jt2rylkrayw6d8rfn0nec8vl2vorhvhktq750adlqf&security=tls&sni=aws20-a6b4.ir-learn.com&type=ws#%F0%9F%8E%8971@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-31T13:45:30.045Z"
+    },
+    {
+      "url": "vless://3ef6bee2-dfba-4f2f-8248-885178ac17e4@63.33.112.153:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3D5kap2udvc1mknx3k3idr8b2qftfu9tt4yf34tfjwj1ywglwzftk3r3yotu1sstbv&security=tls&sni=aws95-03d6.ir-learn.com&type=ws#%F0%9F%8E%8972@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-31T13:45:30.045Z"
+    },
+    {
+      "url": "vmess://5c040f1d-45db-43bd-8d46-e4950e433735@169.197.141.137:1270?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp#%F0%9F%8E%8973@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-31T13:45:30.045Z"
+    },
+    {
+      "url": "vmess://5c040f1d-45db-43bd-8d46-e4950e433735@169.197.141.231:1270?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp#%F0%9F%8E%8974@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-31T13:45:30.045Z"
+    },
+    {
+      "url": "vless://37d5517c-c793-4d5b-a0d4-52b7f0fc3d56@pnldir.connectads.ir:2054?encryption=none&fp=&pbk=urYWV1N_c9XDL_B6Ji2sGJcDsOtBlTR_gsIlL5DYYVE&security=reality&sid=c3d4e5f6&sni=www.microsoft.com&type=tcp#%F0%9F%8E%8975@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2026-12-31T13:45:30.045Z"
+    },
     {
       "url": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTplRGZON1NPRFFjZUlPbUlBYnRKSnRL@198.98.53.130:443#%F0%9F%87%BA%F0%9F%87%B8%40FreakConfig",
       "name": "freakconfig",
@@ -29923,84 +30001,6 @@
       "name": "proxy_mtm",
       "source": "proxy_mtm",
       "date": "2026-12-14T10:15:40.236Z"
-    },
-    {
-      "url": "vless://cdfcd841-47f1-4002-a235-362538bc6e81@144.31.4.162:443?security=reality&encryption=none&pbk=JaP4bhvIMW-l7T0_RkLra59DeBYI6W9XemKa8MyRPSY&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=utukij.ultra-page.com&sid=6c6082a2223c1d03#MTMVPN-714",
-      "name": "proxy_mtm",
-      "source": "proxy_mtm",
-      "date": "2026-12-14T10:15:40.236Z"
-    },
-    {
-      "url": "vless://a75a8f66-d593-4e85-b2bd-c60039d484d8@201.10.76.182:443?security=reality&encryption=none&pbk=30G1qOdxicVZe5FKwRswIgK46h6n179p-iuTXY-BLj8&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=fjord-lantern.cdn.cachefleet.com#MTMVPN-715",
-      "name": "proxy_mtm",
-      "source": "proxy_mtm",
-      "date": "2026-12-14T10:15:40.236Z"
-    },
-    {
-      "url": "vless://04bceda2-98aa-4de4-bdf5-868773e552bb@80.79.122.164:443?security=reality&encryption=none&pbk=0kvrURiB4LuIXe2dK-fmFEoq8Eh26ShDBW93tBCWGVI&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cdn.external.exit50.eclipsecore.is&sid=9f53cfd553a727c7#MTMVPN-721",
-      "name": "proxy_mtm",
-      "source": "proxy_mtm",
-      "date": "2026-12-14T10:15:40.236Z"
-    },
-    {
-      "url": "vless://699417ca-03e4-4f23-af8e-382df108b395@tr.subscriptionservice.ir:8443?security=&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com&headerType=http&type=tcp#MTMVPN-722",
-      "name": "proxy_mtm",
-      "source": "proxy_mtm",
-      "date": "2026-12-14T10:15:40.236Z"
-    },
-    {
-      "url": "vless://1f34b473-d499-486b-ab48-a8eb31c9b03f@tr.subscriptionservice.ir:8443?security=&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com&headerType=http&type=tcp#MTMVPN-725",
-      "name": "proxy_mtm",
-      "source": "proxy_mtm",
-      "date": "2026-12-14T10:15:40.236Z"
-    },
-    {
-      "url": "vless://8fe8e9d1-0767-42ad-8a9f-829954eaffe5@tr.subscriptionservice.ir:8443?security=&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com&headerType=http&type=tcp#MTMVPN-727",
-      "name": "proxy_mtm",
-      "source": "proxy_mtm",
-      "date": "2026-12-14T10:15:40.236Z"
-    },
-    {
-      "url": "vless://9345b461-15bb-4df7-b838-39131b97c06c@sashvedete.xinkali.site:443?security=reality&encryption=none&pbk=g1SW5jxKO4WAu9zOdeQnl2HrrBAQAdnuLeHbOeKtqD8&host=%2F%3FTelegram---mtmvpn---mtmvpn---mtmvpn---mtmvpn&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=sashvedete.xinkali.site#MTMVPN-728",
-      "name": "proxy_mtm",
-      "source": "proxy_mtm",
-      "date": "2026-12-14T10:15:40.236Z"
-    },
-    {
-      "url": "vless://9345b461-15bb-4df7-b838-39131b97c06c@sashvedete.xinkali.site:443?security=reality&encryption=none&pbk=g1SW5jxKO4WAu9zOdeQnl2HrrBAQAdnuLeHbOeKtqD8&host=%2F%3FTelegram---mtmvpn---mtmvpn---mtmvpn---mtmvpn&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=sashvedete.xinkali.site#MTMVPN-729",
-      "name": "proxy_mtm",
-      "source": "proxy_mtm",
-      "date": "2026-12-14T10:15:40.236Z"
-    },
-    {
-      "url": "vless://c545160d-48fb-2a68-c03c-e59973f828c1@v79qx52zqm.nextcloud.slowcozy.app:443?security=reality&encryption=none&pbk=crrfc5CMT2oRHKZ0HIGB8MyOrfN3aFw36eIi6_VIYCs&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=v79qx52zqm.nextcloud.slowcozy.app&sid=595704f74eb6#MTMVPN-730",
-      "name": "proxy_mtm",
-      "source": "proxy_mtm",
-      "date": "2026-12-14T10:15:40.236Z"
-    },
-    {
-      "url": "vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@leviko-nl0887.shopingggg.ir:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn&sid=01#MTMVPN-731",
-      "name": "proxy_mtm",
-      "source": "proxy_mtm",
-      "date": "2026-12-14T10:15:40.236Z"
-    },
-    {
-      "url": "vless://62deeb41-1e34-49e7-9b95-a06f31adce47@80.173.69.130:443?mode=auto&security=reality&encryption=none&pbk=4YuTKuZdSGKKaLUPRi1ielD3QsMjewLj_RB_NOf83Xs&host=www.apple.com&fp=qq&type=xhttp&sni=www.google.com&sid=92d328b6401f14db#MTMVPN-732",
-      "name": "proxy_mtm",
-      "source": "proxy_mtm",
-      "date": "2026-12-14T10:15:40.236Z"
-    },
-    {
-      "url": "vless://5524a128-0265-49bb-9e9f-98d2b226b7bb@165.231.104.218:8443?sni=api-v2.adhara.gripe&alpn=h2&flow=xtls-rprx-vision&fp=firefox&security=tls#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-14T10:00:33.715Z"
-    },
-    {
-      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@52.56.110.59:22222?encryption=none&security=none&type=tcp#(S102",
-      "name": "PrivateVPNs",
-      "source": "PrivateVPNs",
-      "date": "2026-12-14T09:15:34.080Z"
     }
   ]
 }
