@@ -1,7 +1,37 @@
 {
-  "updated": "2026-12-31T23:00:33.987Z",
-  "count": 4247,
+  "updated": "2026-12-31T23:15:36.603Z",
+  "count": 4252,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=faq.slamawna.info&port=444&secret=dd41b712fe12019c64e281bcb6aeccded7",
+      "name": "V2ray_official",
+      "source": "V2ray_official",
+      "date": "2026-12-31T23:15:33.902Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=85.133.219.128&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "V2ray_official",
+      "source": "V2ray_official",
+      "date": "2026-12-31T23:15:33.902Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=85.133.219.118&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "V2ray_official",
+      "source": "V2ray_official",
+      "date": "2026-12-31T23:15:33.902Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=85.133.219.138&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "V2ray_official",
+      "source": "V2ray_official",
+      "date": "2026-12-31T23:15:33.902Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=85.133.219.148&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "V2ray_official",
+      "source": "V2ray_official",
+      "date": "2026-12-31T23:15:33.902Z"
+    },
     {
       "url": "https://t.me/proxy?server=85.133.200.204&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
       "name": "YamYamProxy",
