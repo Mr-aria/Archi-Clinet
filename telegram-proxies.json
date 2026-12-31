@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-31T09:15:31.396Z",
-  "count": 4190,
+  "updated": "2026-12-31T09:30:38.594Z",
+  "count": 4191,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=62.60.223.150&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-31T09:30:29.215Z"
+    },
     {
       "url": "https://t.me/proxy?server=62.60.184.141&port=8880&secret=104462821249bd7ac519130220c25d09",
       "name": "IRAN_V2RAY1",
