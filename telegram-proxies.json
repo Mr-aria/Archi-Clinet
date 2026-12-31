@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-31T19:16:35.735Z",
-  "count": 4233,
+  "updated": "2026-12-31T20:00:32.870Z",
+  "count": 4235,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=62.60.223.175&port=8080&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-31T20:00:29.219Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=62.60.223.135&port=8080&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2026-12-31T20:00:29.219Z"
+    },
     {
       "url": "tg://proxy?server=wood.road-digger.info.&port=443&secret=2I25nuNyHw_LQKT_Y7XNKA",
       "name": "MyPoroxy",
