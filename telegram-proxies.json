@@ -1,7 +1,37 @@
 {
-  "updated": "2026-12-31T18:30:32.299Z",
-  "count": 4216,
+  "updated": "2026-12-31T18:46:43.358Z",
+  "count": 4221,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=85.133.200.150&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+      "name": "iRoProxy",
+      "source": "iRoProxy",
+      "date": "2026-12-31T18:46:30.273Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=85.133.200.70&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+      "name": "iRoProxy",
+      "source": "iRoProxy",
+      "date": "2026-12-31T18:46:30.273Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=85.133.200.71&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+      "name": "iRoProxy",
+      "source": "iRoProxy",
+      "date": "2026-12-31T18:46:30.273Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=85.133.200.72&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+      "name": "iRoProxy",
+      "source": "iRoProxy",
+      "date": "2026-12-31T18:46:30.273Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=85.133.200.73&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+      "name": "iRoProxy",
+      "source": "iRoProxy",
+      "date": "2026-12-31T18:46:30.273Z"
+    },
     {
       "url": "https://t.me/proxy?server=62.60.223.45&port=8080&secret=EERighJJvXrFGRMCIMJdCQ",
       "name": "ProxyMTProto",
