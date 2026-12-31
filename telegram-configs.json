@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-31T06:46:34.387Z",
+  "updated": "2026-12-31T09:16:39.457Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@51.24.148.216:22222?encryption=none&security=none&type=tcp#(S102",
+      "name": "PrivateVPNs",
+      "source": "PrivateVPNs",
+      "date": "2026-12-31T09:16:36.559Z"
+    },
     {
       "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.43.239.170:22222?encryption=none&security=none&type=tcp#(S101",
       "name": "PrivateVPNs",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.35:8080#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-13T22:00:30.711Z"
-    },
-    {
-      "url": "vless://5524a128-0265-49bb-9e9f-98d2b226b7bb@165.231.104.218:8443?security=tls&type=tcp&packetEncoding=xudp&sni=api-v2.adhara.gripe&fp=firefox&flow=xtls-rprx-vision#",
       "name": "Farah_VPN",
       "source": "Farah_VPN",
       "date": "2026-12-13T22:00:30.711Z"
