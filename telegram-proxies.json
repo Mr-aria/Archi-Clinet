@@ -1,7 +1,31 @@
 {
-  "updated": "2026-12-31T22:00:32.530Z",
-  "count": 4241,
+  "updated": "2026-12-31T22:46:34.785Z",
+  "count": 4245,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=85.133.200.85&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+      "name": "iRoProxy",
+      "source": "iRoProxy",
+      "date": "2026-12-31T22:46:30.561Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=85.133.200.80&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+      "name": "iRoProxy",
+      "source": "iRoProxy",
+      "date": "2026-12-31T22:46:30.560Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=85.133.200.81&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+      "name": "iRoProxy",
+      "source": "iRoProxy",
+      "date": "2026-12-31T22:46:30.560Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=85.133.200.84&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+      "name": "iRoProxy",
+      "source": "iRoProxy",
+      "date": "2026-12-31T22:46:30.560Z"
+    },
     {
       "url": "https://t.me/proxy?server=85.133.200.203&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
       "name": "YamYamProxy",
