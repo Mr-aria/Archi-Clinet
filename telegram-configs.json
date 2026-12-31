@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-31T21:30:30.929Z",
+  "updated": "2026-12-31T21:45:32.080Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://90ef664a-69f0-460d-bb79-12a5efd298e9@185.126.11.168:777?security=reality&encryption=mlkem768x25519plus.native.0rtt.A5AkGm9Axj0aJcUSauHeNg-yH8UxZVEMGnv2XX6g3xc&pbk=Y2rq7hgWHOAEj7uLp-6EPPYDBhVSQ_WTZz5XochF4xE&headerType=none&fp=chrome&type=tcp&sni=www.hetzner.com&sid=75bd5f5d7b8651f3#%DA%A9%D8%A7%D9%86%D8%A7%D9%84%20%D9%85%D8%A7%3A%20%40V2rayng_Fast",
+      "name": "V2rayng_Fast",
+      "source": "V2rayng_Fast",
+      "date": "2026-12-31T21:45:31.270Z"
+    },
     {
       "url": "vless://43435b47-d554-418d-b858-efa9a345bf32@panel.programming-gaming.com:44761?security=reality&encryption=none&pbk=jPl1vHqOmMF0nreyfJUb6zJq_x1rU9RgdzbmhNwsRnQ&headerType=none&fp=chrome&spx=%2F&type=tcp&sni=www.tesla.com&sid=2c#%40bored_vpn",
       "name": "mehrosaboran",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vmess://eyJhZGQiOiIxODguMTE0Ljk5LjEzNyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI2YTg5YTIxNS0yMmJmLTRiZDctOTY0Mi1iOTViMmUwOTU4M2EiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvaGxzL2NjdHY1cGhkLm0zdTgiLCJwY3MiOiIiLCJwb3J0IjoiNDQzIiwicHMiOiJJQ1YyUkFZQCAiLCJzY3kiOiJhdXRvIiwic25pIjoiZ3VhbndhbmcuYXdzbm8uY29tIiwidGxzIjoidGxzIiwidHlwZSI6Ii0tLSIsInYiOiIyIiwidmNuIjoiIn0=",
-      "name": "icv2ray",
-      "source": "icv2ray",
-      "date": "2026-12-14T15:31:37.175Z"
-    },
-    {
-      "url": "vless://fbe22815-0718-4eae-816f-e91c67d15b54@191.217.215.228:2096?path=%2Fcdn%2Fv3%2Flive&security=tls&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=st3b6e5.rumedia-cdn.com#@ICV2RAY",
       "name": "icv2ray",
       "source": "icv2ray",
       "date": "2026-12-14T15:31:37.175Z"
