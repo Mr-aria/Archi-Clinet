@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-31T20:30:31.430Z",
+  "updated": "2026-12-31T21:30:30.929Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://43435b47-d554-418d-b858-efa9a345bf32@panel.programming-gaming.com:44761?security=reality&encryption=none&pbk=jPl1vHqOmMF0nreyfJUb6zJq_x1rU9RgdzbmhNwsRnQ&headerType=none&fp=chrome&spx=%2F&type=tcp&sni=www.tesla.com&sid=2c#%40bored_vpn",
+      "name": "mehrosaboran",
+      "source": "mehrosaboran",
+      "date": "2026-12-31T21:30:30.258Z"
+    },
+    {
+      "url": "vless://chudlifeview@31.15.17.114:8443?security=reality&encryption=none&pbk=4Ia-5LZG79Fmj8k4Gmz6QLlkQrVhSJsHDrQwIwq6nXo&headerType=none&fp=chrome&spx=%2Fb4d7a9f83d83940&type=tcp&sni=blog.api.www.cloudflare.com&sid=5e6e64e945#%40bored_vpn",
+      "name": "mehrosaboran",
+      "source": "mehrosaboran",
+      "date": "2026-12-31T21:30:30.258Z"
+    },
     {
       "url": "vless://6e011a0d-68dd-47cd-b8b1-526df0c76d35@vh-pan-21.kingmna.com:31021?security=reality&encryption=none&pbk=7bYUXf_BxTl2tokOjrHmVKS9QxJi65s_kdsLrUfGqWQ&headerType=none&fp=chrome&type=tcp&sni=aws.amazon.com&sid=b6195160d1118229#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29",
       "name": "prrofile_purple",
@@ -29986,18 +29998,6 @@
     },
     {
       "url": "vless://fbe22815-0718-4eae-816f-e91c67d15b54@191.217.215.228:2096?path=%2Fcdn%2Fv3%2Flive&security=tls&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=st3b6e5.rumedia-cdn.com#@ICV2RAY",
-      "name": "icv2ray",
-      "source": "icv2ray",
-      "date": "2026-12-14T15:31:37.175Z"
-    },
-    {
-      "url": "trojan://PZ21Lf0lOv43ISp3wWtpOg@90.98.22.223:443?mode=auto&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=%2F&security=tls&insecure=0&host=8ffnoqoxjjfr.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net#@ICV2RAY",
-      "name": "icv2ray",
-      "source": "icv2ray",
-      "date": "2026-12-14T15:31:37.175Z"
-    },
-    {
-      "url": "vless://37af0181-5598-4aad-a040-d926bcb65757@46.243.234.101:445?security=reality&encryption=none&pbk=VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA&fp=chrome&type=grpc&serviceName=grpc&sni=passport.yandex.ru#@ICV2RAY",
       "name": "icv2ray",
       "source": "icv2ray",
       "date": "2026-12-14T15:31:37.175Z"
