@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-31T19:45:34.044Z",
+  "updated": "2026-12-31T20:16:36.003Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.36.161.179:22222?encryption=none&security=none&type=tcp#(S104",
+      "name": "PrivateVPNs",
+      "source": "PrivateVPNs",
+      "date": "2026-12-31T20:16:33.765Z"
+    },
     {
       "url": "vless://43875cea-4940-4e9c-8362-b3858171968f@143.246.202.102:8010?alpn=h2&encryption=none&fp=firefox&host=ch2.skskks.top&mode=auto&path=%2Fxh&security=tls&sni=ch2.skskks.top&type=xhttp#%F0%9F%8E%8991@oneclickvpnkeys",
       "name": "oneclickvpnkeys",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://32ef06ac-b5ba-4b6a-9fd7-a9b486c657ac@33446.cdn.digitaldashcloud.com:2376?security=reality&encryption=none&pbk=ZozQd5Nlt_cF-xYZgUmGeYR4c-NpwK4eWTjh8lNpVWs&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=a0.awsstatic.com&sid=8d71dabb94f88b30#MTMVPN-805",
-      "name": "proxy_mtm",
-      "source": "proxy_mtm",
-      "date": "2026-12-14T15:15:34.754Z"
-    },
-    {
-      "url": "vless://1ca0158d-4635-4c56-8b16-e1b0b9de8770@seq1.sublinkplas.ir:12190?security=reality&encryption=none&pbk=33hVTwP-1rQYG0F92oXJ-o1zPo4Cc8n2Uml_i9tv6XM&headerType=none&fp=firefox&type=tcp&sni=delivery.mp.microsoft.com&sid=8101b9ba16eb77c7#MTMVPN-806",
       "name": "proxy_mtm",
       "source": "proxy_mtm",
       "date": "2026-12-14T15:15:34.754Z"
