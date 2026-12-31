@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-31T10:30:36.037Z",
-  "count": 4197,
+  "updated": "2026-12-31T11:00:31.111Z",
+  "count": 4198,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=62.60.184.131&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "YamYamProxy",
+      "source": "YamYamProxy",
+      "date": "2026-12-31T11:00:29.335Z"
+    },
     {
       "url": "https://t.me/proxy?server=62.60.223.170&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
       "name": "ProxyMTProto",
