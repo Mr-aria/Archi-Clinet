@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-31T14:31:33.749Z",
+  "updated": "2026-12-31T16:46:37.648Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@51.24.216.74:22222?encryption=none&security=none&type=tcp#(S102",
+      "name": "PrivateVPNs",
+      "source": "PrivateVPNs",
+      "date": "2026-12-31T16:46:34.978Z"
+    },
     {
       "url": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Y3JRL3UyeWhZT2Z0S3cxVzQxZG55NGxNRjJaaHNiMzFrQkszT2dhTkNkOD0=@34.245.193.127:443#",
       "name": "Farah_VPN",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://bb50090e-a2f5-4b22-b29a-49a27250f68a@okpanel.danyal3p.ir:2089?security=reality&encryption=none&pbk=i9fFx0eyN-zugKZ0KoOGHv3q5cG_p4NQx8d8siBYtlY&headerType=&fp=chrome&spx=%2F586a2b4d999ef5b&type=tcp&sni=www.microsoft.com#MTMVPN-702",
-      "name": "proxy_mtm",
-      "source": "proxy_mtm",
-      "date": "2026-12-14T10:15:40.236Z"
-    },
-    {
-      "url": "trojan://mKLXCn6Qyg@272727-uwbsbshsusu-2880000000.kafsh-topakin.ir:48835?security=reality&pbk=-Cx9fNgQnh6qcukIl2dC7Spxk5dNt1JLDPd3FBhL6jk&headerType=&fp=firefox&type=tcp&sni=www.techradar.com&sid=a62f#MTMVPN-703",
       "name": "proxy_mtm",
       "source": "proxy_mtm",
       "date": "2026-12-14T10:15:40.236Z"
