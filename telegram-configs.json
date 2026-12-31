@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-31T12:46:35.391Z",
+  "updated": "2026-12-31T13:00:31.384Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTplRGZON1NPRFFjZUlPbUlBYnRKSnRL@198.98.53.130:443#%F0%9F%87%BA%F0%9F%87%B8%40FreakConfig",
+      "name": "freakconfig",
+      "source": "freakconfig",
+      "date": "2026-12-31T13:00:28.815Z"
+    },
     {
       "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.39.27.37:22222?encryption=none&security=none&type=tcp#(S104",
       "name": "PrivateVPNs",
@@ -29995,12 +30001,6 @@
       "name": "PrivateVPNs",
       "source": "PrivateVPNs",
       "date": "2026-12-14T09:15:34.080Z"
-    },
-    {
-      "url": "vless://49f08877-d59a-42d3-9833-7c0a84bbc938@185.198.247.159:8443?mode=stream-one&path=%2Fwatch%2Flive%2F&security=tls&encryption=none&insecure=0&host=nl4-edge102.zelviroi.org&type=xhttp&allowInsecure=0&sni=nl4-edge102.zelviroi.org#@ICV2RAY",
-      "name": "icv2ray",
-      "source": "icv2ray",
-      "date": "2026-12-14T09:01:32.913Z"
     }
   ]
 }
