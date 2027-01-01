@@ -1,7 +1,19 @@
 {
-  "updated": "2027-01-01T05:00:36.006Z",
-  "count": 4267,
+  "updated": "2027-01-01T05:30:33.011Z",
+  "count": 4269,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=taBles.tamarwood.com&port=8443&secret=ee434e6da30e1ad637836222a73ceddeb6616c646572706174682e6272656e6b746563682e636f6d",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2027-01-01T05:30:29.495Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=oRderS.cedarbakes.com&port=8443&secret=ee434e6da30e1ad637836222a73ceddeb66f616b2e74617276656e6c6f6769632e636f6d",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2027-01-01T05:30:29.495Z"
+    },
     {
       "url": "https://t.me/proxy?server=tamaRwood.com&port=8443&secret=eecaca4ccb0d6f41c58aef1775be47badc616c646572706174682e6272656e6b746563682e636f6d",
       "name": "ProxyMTProto",
