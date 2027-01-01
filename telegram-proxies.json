@@ -1,7 +1,13 @@
 {
-  "updated": "2027-01-01T08:30:31.286Z",
-  "count": 4285,
+  "updated": "2027-01-01T08:46:46.399Z",
+  "count": 4286,
   "proxies": [
+    {
+      "url": "tg://proxy?server=rako.rafkado-co.cyou.&port=443&secret=3YnjRIGHSb16wSEzAiDCXQk=",
+      "name": "MyPoroxy",
+      "source": "MyPoroxy",
+      "date": "2027-01-01T08:46:33.398Z"
+    },
     {
       "url": "https://t.me/proxy?server=ORchard.quincebarn.com&port=8443&secret=eefb35a459facee4545b91a80ac30fd8c672697665722e6b657374726f627974652e636f6d",
       "name": "ProxyMTProto",
