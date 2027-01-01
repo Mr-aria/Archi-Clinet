@@ -1,7 +1,19 @@
 {
-  "updated": "2027-01-01T12:46:41.208Z",
-  "count": 4326,
+  "updated": "2027-01-01T15:00:32.655Z",
+  "count": 4328,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=lantErnloaF.com&port=8443&secret=ee99d70df7dca76a6b1090856749b9ccfd6c616e7465726e6c6f61662e636f6d",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2027-01-01T15:00:29.033Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=quincEbarN.com&port=8443&secret=ee99d70df7dca76a6b1090856749b9ccfd7175696e63656261726e2e636f6d",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2027-01-01T15:00:29.033Z"
+    },
     {
       "url": "https://t.me/proxy?server=web.esantion.info&port=443&secret=AAAAAAAAAAAAAAAAAAAAAA==",
       "name": "pewezavpn",
