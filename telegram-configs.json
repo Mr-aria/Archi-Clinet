@@ -1,7 +1,19 @@
 {
-  "updated": "2027-01-01T14:00:32.672Z",
+  "updated": "2027-01-01T14:01:34.136Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://67289a8d-0af5-40cb-84ba-8574bf65650e@104.224.47.223:443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=mother-earth.fyi#%40V2ray_Alpha%F0%9F%A5%92%204",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2027-01-01T14:01:32.175Z"
+    },
+    {
+      "url": "vless://5fc42ee9-d9ac-8f9e-424a-1ab5fad8e503@185.4.114.139:8080?security=reality&encryption=none&pbk=VWvCT973Kwpyvyv1Lt0OvobOQOl6I3QAPRHx4xheSis&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=tgju.org&sid=9aedd2b94769#%40V2ray_Alpha%F0%9F%A5%92%203",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2027-01-01T14:01:32.175Z"
+    },
     {
       "url": "vless://409f4682-a458-4671-8805-40dfc6978336@ghosts-spasm.quick-cdn.net:443?path=%2Fws&security=tls&encryption=none&insecure=0&host=ghosts-spasm.quick-cdn.net&fp=chrome&type=ws&allowInsecure=0&sni=ghosts-spasm.quick-cdn.net#%F0%9F%87%A8%F0%9F%87%A6%40FreakConfig",
       "name": "freakconfig",
@@ -29986,18 +29998,6 @@
     },
     {
       "url": "vless://1f34b473-d499-486b-ab48-a8eb31c9b03f@tr.subscriptionservice.ir:8443?encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&headerType=http&host=play.googleapis.com&path=%2F&security=none&type=tcp#%E2%9D%87%EF%B8%8F95@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-12-14T21:01:33.519Z"
-    },
-    {
-      "url": "vless://64f59576-d568-4ef5-a041-83aad7f48f99@31.76.19.245:24445?encryption=none&fp=&mode=auto&path=%2F20bc1d07aa38&pbk=RNizoSeyTZa_4I0s2AxO651rITsFVK9BoAA9fvOorXA&security=reality&sid=5643afdd2793a08c&sni=www.microsoft.com&type=xhttp#%E2%9D%87%EF%B8%8F96@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-12-14T21:01:33.519Z"
-    },
-    {
-      "url": "hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.39.176:443/?insecure=1&sni=www.godotengine.org#%E2%9D%87%EF%B8%8F97@oneclickvpnkeys",
       "name": "oneclickvpnkeys",
       "source": "oneclickvpnkeys",
       "date": "2026-12-14T21:01:33.519Z"
