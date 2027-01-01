@@ -1,7 +1,13 @@
 {
-  "updated": "2027-01-01T19:15:34.348Z",
+  "updated": "2027-01-01T19:31:38.057Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://8f704ed6-9a1a-4d04-94dd-1bff501716de@85.90.197.220:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=94acb54627612d43&pbk=biNcdU5mywtNw-KyPpLHindBxdEyAolT1WJ26N0b7y4&encryption=none#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2027-01-01T19:31:35.581Z"
+    },
     {
       "url": "vless://06285b43-b428-4512-9e49-715154406d4a@144.31.150.19:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww&security=reality&sid=56cf3d9448b626bf&sni=fi-outgress.cdn.msemse.ru&type=tcp#%F0%9F%91%BD92@oneclickvpnkeys",
       "name": "oneclickvpnkeys",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vmess://eyJzY3kiOiJhdXRvIiwidGxzIjoidGxzIiwicGF0aCI6IlwvdHJ1dGgiLCJwb3J0IjoiNDQzIiwiYWRkIjoiMTA0LjIxLjMuOTkiLCJwcyI6IkBJUkFOX1YyUkFZMSIsInNuaSI6Ind3dy53aW5kb3dzbXNpZG93bmxvYWRzLmNvbSIsInYiOiIyIiwiZnAiOiJjaHJvbWUiLCJuZXQiOiJ3cyIsImhvc3QiOiJ3d3cud2luZG93c21zaWRvd25sb2Fkcy5jb20iLCJpZCI6IjgwYmUyZGViLTNiMjctNDc3NS05YmQxLTdmMmEyYjljMjYxYiJ9",
-      "name": "IRAN_V2RAY1",
-      "source": "IRAN_V2RAY1",
-      "date": "2026-12-15T13:45:33.919Z"
-    },
-    {
-      "url": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0=@15.224.211.68:443",
       "name": "IRAN_V2RAY1",
       "source": "IRAN_V2RAY1",
       "date": "2026-12-15T13:45:33.919Z"
