@@ -1,7 +1,13 @@
 {
-  "updated": "2027-01-01T13:32:10.070Z",
+  "updated": "2027-01-01T14:00:32.672Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://409f4682-a458-4671-8805-40dfc6978336@ghosts-spasm.quick-cdn.net:443?path=%2Fws&security=tls&encryption=none&insecure=0&host=ghosts-spasm.quick-cdn.net&fp=chrome&type=ws&allowInsecure=0&sni=ghosts-spasm.quick-cdn.net#%F0%9F%87%A8%F0%9F%87%A6%40FreakConfig",
+      "name": "freakconfig",
+      "source": "freakconfig",
+      "date": "2027-01-01T14:00:28.498Z"
+    },
     {
       "url": "vless://3021ba56-3ed4-40b4-93a1-d5f4cee3d119@18.239.83.186:443?&security=tls&fp=chrome&alpn=h3&sni=uk.marzex-special.sbs&type=xhttp#",
       "name": "Farah_VPN",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.39.176:443/?insecure=1&sni=www.godotengine.org#%E2%9D%87%EF%B8%8F97@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-12-14T21:01:33.519Z"
-    },
-    {
-      "url": "vless://70dbe40d-1974-49ab-a293-cf6063298321@80.66.79.158:443?encryption=none&fp=&pbk=Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24&security=reality&sid=ec25ece1e3a2ca63&sni=90ac46t.msk1.safetunn.shop&type=tcp#%E2%9D%87%EF%B8%8F98@oneclickvpnkeys",
       "name": "oneclickvpnkeys",
       "source": "oneclickvpnkeys",
       "date": "2026-12-14T21:01:33.519Z"
