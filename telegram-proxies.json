@@ -1,7 +1,43 @@
 {
-  "updated": "2027-01-01T09:30:31.211Z",
-  "count": 4288,
+  "updated": "2027-01-01T09:46:33.379Z",
+  "count": 4294,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=85.133.224.12&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "free_vpn02",
+      "source": "free_vpn02",
+      "date": "2027-01-01T09:46:28.483Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=62.60.223.55&port=8080&secret=104462821249bd7ac519130220c25d09",
+      "name": "free_vpn02",
+      "source": "free_vpn02",
+      "date": "2027-01-01T09:46:28.483Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=85.133.200.200&port=8880&secret=104462821249bd7ac519130220c25d09",
+      "name": "free_vpn02",
+      "source": "free_vpn02",
+      "date": "2027-01-01T09:46:28.483Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=193.163.203.247&port=443&secret=eeedc92b816769e7ca95e42be4ae45eac53139332e31",
+      "name": "free_vpn02",
+      "source": "free_vpn02",
+      "date": "2027-01-01T09:46:28.483Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=91.107.252.52&port=8443&secret=ee03e9ce7385f9fa01dabdcb7badd38299727562696b612e6972",
+      "name": "free_vpn02",
+      "source": "free_vpn02",
+      "date": "2027-01-01T09:46:28.483Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=mtp.go.tryaltare.ai&port=31302&secret=eeec23d2f58fd2060dd773a91e84e6ad03706574726f766963682e7275",
+      "name": "free_vpn02",
+      "source": "free_vpn02",
+      "date": "2027-01-01T09:46:28.483Z"
+    },
     {
       "url": "https://t.me/proxy?server=bReAd.orchardloaf.com&port=8443&secret=eef1f532391c0ff2df74948fbb6220e32f6d69737472696467652e76616c656e6361726f6173742e636f6d",
       "name": "ProxyMTProto",
