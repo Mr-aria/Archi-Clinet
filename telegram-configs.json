@@ -1,7 +1,13 @@
 {
-  "updated": "2027-01-01T11:04:43.711Z",
+  "updated": "2027-01-01T11:30:33.769Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vmess://eyJhZGQiOiIyMy4xNjIuMjAwLjE5OCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiw…",
+      "name": "freakconfig",
+      "source": "freakconfig",
+      "date": "2027-01-01T11:30:29.011Z"
+    },
     {
       "url": "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@9.247.23.209:443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=mother-earth.fyi#%40V2ray_Alpha%F0%9F%9A%87%202",
       "name": "V2ray_Alpha",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://d3eae435-38f7-4f2b-98d3-8a7ea360515c@193.202.10.105:18443?security=reality&encryption=none&pbk=ulfjdJGzy7zVIaUZZFi5Rg3Pd2qV-OZsD--s29dS7Tk&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=germ57.snowdnvpno4.com&sid=3379a30a9aebb4b2#",
-      "name": "V2ray_official",
-      "source": "V2ray_official",
-      "date": "2026-12-14T20:01:30.700Z"
-    },
-    {
-      "url": "vless://49f08877-d59a-42d3-9833-7c0a84bbc938@185.198.247.159:8443?mode=stream-one&path=%2Fwatch%2Flive%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&encryption=none&host=nl4-edge102.zelviroi.org&type=xhttp&sni=nl4-edge102.zelviroi.org#",
       "name": "V2ray_official",
       "source": "V2ray_official",
       "date": "2026-12-14T20:01:30.700Z"
