@@ -1,7 +1,13 @@
 {
-  "updated": "2027-01-01T01:01:35.028Z",
+  "updated": "2027-01-01T02:01:38.223Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://2ca3acb7-7528-45ab-b1f6-ecf27a3f5ed5@openai.com:2083?&security=tls&fp=unsafe&sni=mizan.testupload.ir&type=ws&headerType=none&host=mizan.testupload.ir&path=%2Fghortangooleh#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2027-01-01T02:01:35.553Z"
+    },
     {
       "url": "vless://92ab1244-9730-48d4-a899-2eb0619bd04f@152.67.211.114:58337?allowInsecure=1&sni=firefly-free-nodes-91k.pages.dev&type=ws&host=firefly-free-nodes-91k.pages.dev&path=/flow=&fp=firefox&security=tls#",
       "name": "Farah_VPN",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://43da38b6-16fa-47ee-a872-c225f6d7121c@14.53.223.159:12238?&security=tls&fp=chrome&packet-encoding=xudp&sni=senflarelink-node-bwi392.pages.dev&type=ws&headerType=none&host=senflarelink-node-bwi392.pages.dev&path=%2F#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-14T16:30:32.366Z"
-    },
-    {
-      "url": "vless://43da38b6-16fa-47ee-a872-c225f6d7121c@cf.130519.xyz:443?&security=tls&fp=chrome&packet-encoding=xudp&sni=senflarelink-node-hft9fo.pages.dev&type=ws&headerType=none&host=senflarelink-node-hft9fo.pages.dev&path=%2F#",
       "name": "Farah_VPN",
       "source": "Farah_VPN",
       "date": "2026-12-14T16:30:32.366Z"
