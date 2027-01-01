@@ -1,7 +1,25 @@
 {
-  "updated": "2027-01-01T15:30:33.843Z",
+  "updated": "2027-01-01T16:01:34.836Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://f4826dca-0f6a-4441-9a04-ec25b016eab5@144.31.235.60:8443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=sw3.abyssguard.online#%40V2ray_Alpha%E2%9B%AA%204",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2027-01-01T16:01:32.459Z"
+    },
+    {
+      "url": "vless://67289a8d-0af5-40cb-84ba-8574bf65650e@104.224.47.123:443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=mother-earth.fyi#%40V2ray_Alpha%E2%9B%AA%202",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2027-01-01T16:01:32.459Z"
+    },
+    {
+      "url": "vless://8b2768b4-6568-4bb5-a8eb-4f854e811447@65.9.95.124:443?security=tls&encryption=none&insecure=0&host=d23br0fn2cyr09.cloudfront.net&fp=firefox&type=httpupgrade&allowInsecure=0&sni=d23br0fn2cyr09.cloudfront.net#%40V2ray_Alpha%E2%9B%AA%201",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2027-01-01T16:01:32.459Z"
+    },
     {
       "url": "vless://7e3b3023-50f1-41ec-9830-379e19e09ee5@panel.programming-gaming.com:43586?security=reality&encryption=none&pbk=SuSn1uN5qEBgSDLtUIz7YqHPB3peoVJWlW9tVKV3BnA&headerType=none&fp=chrome&spx=%2F&type=tcp&sni=www.tesla.com&sid=b0f5e3d1e4f674eb#%40bored_vpn",
       "name": "mehrosaboran",
@@ -29983,24 +30001,6 @@
       "name": "PrivateVPNs",
       "source": "PrivateVPNs",
       "date": "2026-12-15T09:15:32.288Z"
-    },
-    {
-      "url": "vless://a4e9d95f-1b2a-4495-aea7-23b35b750643@104.16.240.57:443?&security=tls&fp=chrome&sni=senflarelink-node-8cgpqq.pages.dev&type=ws&headerType=none&host=senflarelink-node-8cgpqq.pages.dev&path=%2F#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-15T09:00:32.212Z"
-    },
-    {
-      "url": "vless://a4e9d95f-1b2a-4495-aea7-23b35b750643@104.16.240.35:443?&security=tls&fp=chrome&sni=senflarelink-node-p6rbgp.pages.dev&type=ws&headerType=none&host=senflarelink-node-p6rbgp.pages.dev&path=%2F#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-15T09:00:32.212Z"
-    },
-    {
-      "url": "vless://a4e9d95f-1b2a-4495-aea7-23b35b750643@cdns.doon.eu.org:443?&security=tls&fp=chrome&sni=senflarelink-node-pytprb.pages.dev&type=ws&headerType=none&host=senflarelink-node-pytprb.pages.dev&path=%2F#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-15T09:00:32.212Z"
     }
   ]
 }
