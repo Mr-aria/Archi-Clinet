@@ -1,7 +1,13 @@
 {
-  "updated": "2027-01-01T05:01:33.918Z",
+  "updated": "2027-01-01T06:46:35.567Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@35.179.59.243:22222?encryption=none&security=none&type=tcp#(S101",
+      "name": "PrivateVPNs",
+      "source": "PrivateVPNs",
+      "date": "2027-01-01T06:46:32.988Z"
+    },
     {
       "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.134.243:19999#",
       "name": "Farah_VPN",
@@ -29995,12 +30001,6 @@
       "name": "Farah_VPN",
       "source": "Farah_VPN",
       "date": "2026-12-14T18:00:37.057Z"
-    },
-    {
-      "url": "vless://743064d5-f1d6-4c04-bc2d-280eb047a750@144.31.171.20:443?mode=gun&security=tls&encryption=none&insecure=0&fp=chrome&type=grpc&serviceName=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&allowInsecure=0&sni=pl2.omgcloud.ru#Tel%40MARAMBASHI%20%F0%9F%87%A8%F0%9F%87%A6",
-      "name": "MARAMBASHI",
-      "source": "MARAMBASHI",
-      "date": "2026-12-14T18:00:35.486Z"
     }
   ]
 }
