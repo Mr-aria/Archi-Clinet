@@ -1,7 +1,55 @@
 {
-  "updated": "2027-01-01T05:30:33.011Z",
-  "count": 4269,
+  "updated": "2027-01-01T06:00:32.747Z",
+  "count": 4277,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=85.133.200.169&port=2096&secret=79e344818749bd7ac519130220c25d09",
+      "name": "YamYamProxy",
+      "source": "YamYamProxy",
+      "date": "2027-01-01T06:00:30.315Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=5.222.31.147&port=8443&secret=1603010200010001fc030386e24c3add",
+      "name": "YamYamProxy",
+      "source": "YamYamProxy",
+      "date": "2027-01-01T06:00:30.315Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=5.222.103.106&port=8443&secret=1603010200010001fc030386e24c3add",
+      "name": "YamYamProxy",
+      "source": "YamYamProxy",
+      "date": "2027-01-01T06:00:30.315Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=179.253.93.118&port=8443&secret=eee3c6c602fd02398dae83e20af80c7bc166616c636f6e2e6272656e6b746563682e636f6d",
+      "name": "YamYamProxy",
+      "source": "YamYamProxy",
+      "date": "2027-01-01T06:00:30.315Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=151.115.61.136&port=38443&secret=ddca11911c0de0faffec7edbada55cab1e",
+      "name": "YamYamProxy",
+      "source": "YamYamProxy",
+      "date": "2027-01-01T06:00:30.315Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=72666782.ir.meli-n13.info&port=8443&secret=104462821249bd7ac519130220c25d09",
+      "name": "YamYamProxy",
+      "source": "YamYamProxy",
+      "date": "2027-01-01T06:00:30.315Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=179.253.93.16&port=8443&secret=ee07777dab17a2b6ca34206f724ecf161b6f7a6f6e2e7275",
+      "name": "YamYamProxy",
+      "source": "YamYamProxy",
+      "date": "2027-01-01T06:00:30.315Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=shekargah.kolbar-zahmatkesh.info&port=7799&secret=dd10400103324995b07c030386e886e7f1",
+      "name": "YamYamProxy",
+      "source": "YamYamProxy",
+      "date": "2027-01-01T06:00:30.315Z"
+    },
     {
       "url": "https://t.me/proxy?server=taBles.tamarwood.com&port=8443&secret=ee434e6da30e1ad637836222a73ceddeb6616c646572706174682e6272656e6b746563682e636f6d",
       "name": "ProxyMTProto",
