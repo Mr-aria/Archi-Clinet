@@ -1,7 +1,31 @@
 {
-  "updated": "2027-01-01T04:30:32.119Z",
+  "updated": "2027-01-01T05:01:33.918Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.134.243:19999#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2027-01-01T05:01:31.453Z"
+    },
+    {
+      "url": "vless://dc764d09-375d-4697-99cf-ffe6b3b01f96@8.220.219.254:443?&type=ws&headerType=none&path=%2Fws#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2027-01-01T05:01:31.453Z"
+    },
+    {
+      "url": "vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGY4XHVkODNjXHVkZGVjIEpvaW4rVGVsZWdyYW06QEZhcmFoX1ZQTiBcdWQ4M2NcdWRkZjhcdWQ4M2NcdWRkZWMiLCJhZGQiOiJzZzIuc3ByZWFkLWRldi5jb20iLCJwb3J0IjoiODQ0MyIsInR5cGUiOiJub25lIiwiaWQiOiJhYWFmNTNhYi0yN2RhLTQ5NTctYjEzNi1jY2YyNDE0ZGIwYTQiLCJhaWQiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiL2E1OTZjMWRiYmQ3MzAvIiwiaG9zdCI6InNnMi5zcHJlYWQtZGV2LmNvbSIsInRscyI6InRscyIsInNraXAtY2VydC12ZXJpZnkiOnRydWV9",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2027-01-01T05:01:31.453Z"
+    },
+    {
+      "url": "vless://53bda1a6-82d2-44e1-a1fe-47b9065e96bc@180.131.145.30:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.cloudflare.com&fp=firefox&flow=xtls-rprx-vision&sid=1357c0a9ac12743a&pbk=Pq9IZOCAjF_TuwdqVoGTr0pbZkCsMdhLoFb7P0PtjS4&encryption=none#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2027-01-01T05:01:31.453Z"
+    },
     {
       "url": "vless://06285b43-b428-4512-9e49-715154406d4a@swi-mws.msemse.ru:443?security=reality&encryption=none&pbk=nwdK4xjPOyzJol-WvLA1IxL9hdXmOJp7W6KOXWY2yyw&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=swi-mws.msemse.ru&sid=eb13cdb2a5bce514#%F0%9F%87%AB%F0%9F%87%AE%40FreakConfig",
       "name": "freakconfig",
@@ -29974,30 +29998,6 @@
     },
     {
       "url": "vless://743064d5-f1d6-4c04-bc2d-280eb047a750@144.31.171.20:443?mode=gun&security=tls&encryption=none&insecure=0&fp=chrome&type=grpc&serviceName=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&allowInsecure=0&sni=pl2.omgcloud.ru#Tel%40MARAMBASHI%20%F0%9F%87%A8%F0%9F%87%A6",
-      "name": "MARAMBASHI",
-      "source": "MARAMBASHI",
-      "date": "2026-12-14T18:00:35.486Z"
-    },
-    {
-      "url": "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@104.164.82.74:443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=mother-earth.fyi#Tel%40MARAMBASHI%20%F0%9F%87%A8%F0%9F%87%A6",
-      "name": "MARAMBASHI",
-      "source": "MARAMBASHI",
-      "date": "2026-12-14T18:00:35.486Z"
-    },
-    {
-      "url": "vless://1344c9eb-e1ca-460c-904e-1c83c3f9b97d@78.232.128.63:443?security=reality&encryption=none&pbk=E11yZt9GgRLgsRtzcIU3bgP2RRIf-A_bDEcEGGZPLQk&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=www.microsoft.com&sid=6c0edf2c#Tel%40MARAMBASHI%20%F0%9F%87%A8%F0%9F%87%A6",
-      "name": "MARAMBASHI",
-      "source": "MARAMBASHI",
-      "date": "2026-12-14T18:00:35.486Z"
-    },
-    {
-      "url": "vless://8a3f7f73-1959-46ce-8f04-1b657ea56715@43.165.7.185:443?security=reality&encryption=none&pbk=5MU2xZRm3k2e1hqcTQ5PZxtf1qQSC8GA5FW-Is0cTSQ&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=www.microsoft.com&sid=ef93f16f#Tel%40MARAMBASHI%20%F0%9F%87%A8%F0%9F%87%A6",
-      "name": "MARAMBASHI",
-      "source": "MARAMBASHI",
-      "date": "2026-12-14T18:00:35.486Z"
-    },
-    {
-      "url": "vless://745ea82b-6b0b-4e43-9647-1e395cfe7b52@43.165.5.26:8443?security=reality&encryption=none&pbk=PazJ-i3AKotXVHr9rXwoh2Yb6oBUNED5AlVJi7ZwuGA&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=www.microsoft.com&sid=3a6b5256#Tel%40MARAMBASHI%20%F0%9F%87%A8%F0%9F%87%A6",
       "name": "MARAMBASHI",
       "source": "MARAMBASHI",
       "date": "2026-12-14T18:00:35.486Z"
