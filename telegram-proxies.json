@@ -1,7 +1,25 @@
 {
-  "updated": "2027-01-01T12:45:35.594Z",
-  "count": 4323,
+  "updated": "2027-01-01T12:46:41.208Z",
+  "count": 4326,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=web.esantion.info&port=443&secret=AAAAAAAAAAAAAAAAAAAAAA==",
+      "name": "pewezavpn",
+      "source": "pewezavpn",
+      "date": "2027-01-01T12:46:29.639Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=212.108.98.10&port=443&secret=FgMBAgABAAH8AwOG4kw63Q",
+      "name": "pewezavpn",
+      "source": "pewezavpn",
+      "date": "2027-01-01T12:46:29.639Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=62.60.184.196&port=2053&secret=79e344818749bd7ac519130220c25d09",
+      "name": "pewezavpn",
+      "source": "pewezavpn",
+      "date": "2027-01-01T12:46:29.639Z"
+    },
     {
       "url": "https://t.me/proxy?server=im.dumaniltd.co.uk&port=…",
       "name": "mmd_adm",
