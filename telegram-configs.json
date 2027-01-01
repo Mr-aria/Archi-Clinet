@@ -1,7 +1,13 @@
 {
-  "updated": "2027-01-01T13:16:35.473Z",
+  "updated": "2027-01-01T13:32:10.070Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://3021ba56-3ed4-40b4-93a1-d5f4cee3d119@18.239.83.186:443?&security=tls&fp=chrome&alpn=h3&sni=uk.marzex-special.sbs&type=xhttp#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2027-01-01T13:32:07.476Z"
+    },
     {
       "url": "vless://96acd1f8-8225-4694-82ec-7018285c800d@38.244.25.89:443?security=reality&encryption=none&pbk=etu3nw9EUlN4zZNQUy_S6e6SWH0XboXoCPIq_XLnwn8&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=4786fc78d7727096#",
       "name": "proxy_mtm",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://70dbe40d-1974-49ab-a293-cf6063298321@80.66.79.158:443?encryption=none&fp=&pbk=Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24&security=reality&sid=ec25ece1e3a2ca63&sni=90ac46t.msk1.safetunn.shop&type=tcp#%E2%9D%87%EF%B8%8F98@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-12-14T21:01:33.519Z"
-    },
-    {
-      "url": "vless://ce8faf30-b1d6-4a53-95a0-8520dc609db3@85.208.69.43:33055?encryption=none&fp=&host=yandex.ru&mode=auto&path=%2F&pbk=1rvxGeCvBMccFM2LKGJ4SqezdkMxS4ZZagHR1MGdCgo&security=reality&sid=77&sni=yandex.ru&type=xhttp#%E2%9D%87%EF%B8%8F99@oneclickvpnkeys",
       "name": "oneclickvpnkeys",
       "source": "oneclickvpnkeys",
       "date": "2026-12-14T21:01:33.519Z"
