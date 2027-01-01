@@ -1,7 +1,13 @@
 {
-  "updated": "2027-01-01T15:18:21.465Z",
-  "count": 4329,
+  "updated": "2027-01-01T16:00:33.260Z",
+  "count": 4330,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=62.60.223.120&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2027-01-01T16:00:29.255Z"
+    },
     {
       "url": "https://t.me/proxy?server=5.75.200.199&port=8443&secret=eea2c8021b23509aa5acc0c4c0a836d6be646c2e676f6f676c652e636f6d",
       "name": "free_vpn02",
