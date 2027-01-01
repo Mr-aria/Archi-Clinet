@@ -1,7 +1,13 @@
 {
-  "updated": "2027-01-01T20:01:34.299Z",
+  "updated": "2027-01-01T20:16:33.223Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@51.44.140.49:22222?encryption=none&security=none&type=tcp#(S104",
+      "name": "PrivateVPNs",
+      "source": "PrivateVPNs",
+      "date": "2027-01-01T20:16:31.558Z"
+    },
     {
       "url": "vless://8850dcb3-3978-488e-899c-18def71e1ad9@45.13.226.192:443?security=reality&encryption=none&pbk=GBO_paFyK9FihgPMH8r_vHa4IKMkSGfvAQ2fhPK_1H4&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=de.galactichub.online#Tel%40MARAMBASHI%20%F0%9F%87%AE%F0%9F%87%B9",
       "name": "MARAMBASHI",
@@ -29995,12 +30001,6 @@
       "name": "icv2ray",
       "source": "icv2ray",
       "date": "2026-12-15T14:17:00.361Z"
-    },
-    {
-      "url": "vless://43bcae0a-10a6-4003-8615-bd510f4215ba@fr-free.fastestrelay.com:443?path=%2F700gvl-us-free&security=tls&encryption=none&insecure=0&host=fr-free.fastestrelay.com&fp=chrome&type=ws&allowInsecure=0&sni=fr-free.fastestrelay.com#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-15T14:15:42.336Z"
     }
   ]
 }
