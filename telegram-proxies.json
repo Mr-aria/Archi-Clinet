@@ -1,7 +1,13 @@
 {
-  "updated": "2027-01-01T06:30:34.907Z",
-  "count": 4279,
+  "updated": "2027-01-01T06:46:46.110Z",
+  "count": 4280,
   "proxies": [
+    {
+      "url": "tg://proxy?server=olamo.rafkado-co.cyou.&port=443&secret=3YnjRIGHSb16wSEzAiDCXQk=",
+      "name": "MyPoroxy",
+      "source": "MyPoroxy",
+      "date": "2027-01-01T06:46:31.758Z"
+    },
     {
       "url": "https://t.me/proxy?server=Recipes.orchardloaf.com&port=8443&secret=eee8ef05f93ea342c9373a9c51aa77d2986d69737472696467652e76616c656e6361726f6173742e636f6d",
       "name": "ProxyMTProto",
