@@ -1,7 +1,25 @@
 {
-  "updated": "2027-01-02T00:33:58.568Z",
+  "updated": "2027-01-02T00:46:34.187Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0",
+      "name": "free_vpn02",
+      "source": "free_vpn02",
+      "date": "2027-01-02T00:46:28.499Z"
+    },
+    {
+      "url": "vmess://eyJhZGQiOiIxODguMTE0Ljk2LjIiLCJob3N0Ijoid3d3LndpbmRvd3Ntc2lkb3dubG9hZHMuY29tIiwiaWQiOiI4MGJlMmRlYi0zYjI3LTQ3NzUtOWJkMS03ZjJhMmI5YzI2MWIiLCJuZXQiOiJ3cyIsInBhdGgiOiJcL3RydXRoIiwicGNzIjoiIiwicG9ydCI6IjQ0MyIsInBzIjoi8J+HqPCfh6ZAZnJlZV92cG4wMiIsInNjeSI6ImF1dG8iLCJzbmkiOiJ3d3cud2luZG93c21zaWRvd25sb2Fkcy5jb20iLCJ0bHMiOiJ0bHMifQ==",
+      "name": "free_vpn02",
+      "source": "free_vpn02",
+      "date": "2027-01-02T00:46:28.499Z"
+    },
+    {
+      "url": "vmess://eyJhZGQiOiIxMDQuMjEuMy45OSIsImhvc3QiOiJ3d3cud2luZG93c21zaWRvd25sb2Fkcy5jb20iLCJpZCI6IjgwYmUyZGViLTNiMjctNDc3NS05YmQxLTdmMmEyYjljMjYxYiIsIm5ldCI6IndzIiwicGF0aCI6IlwvdHJ1dGgiLCJwY3MiOiIiLCJwb3J0IjoiNDQzIiwicHMiOiLwn4eo8J+HpkBmcmVlX3ZwbjAyIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6InRscyJ9",
+      "name": "free_vpn02",
+      "source": "free_vpn02",
+      "date": "2027-01-02T00:46:28.499Z"
+    },
     {
       "url": "vless://92ab1244-9730-48d4-a899-2eb0619bd04f@152.67.211.114:58337?allowInsecure=1&sni=firefly-free-nodes-91k.pages.dev&type=ws&host=firefly-free-nodes-91k.pages.dev&path=/flow=fp=firefox&security=tls#",
       "name": "Farah_VPN",
@@ -29983,24 +30001,6 @@
       "name": "proxy_mtm",
       "source": "proxy_mtm",
       "date": "2026-12-15T14:30:39.360Z"
-    },
-    {
-      "url": "vless://ec602fad-a5af-4b6f-91d0-977bf97b1d2f@31.77.10.49:443?security=reality&encryption=none&pbk=Gpu6RSskXPDvAR1aCfo8BZigbsdofWjP2oP_nmq0TnE&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=www.nvidia.com&sid=b7f1063a40#@ICV2RAY",
-      "name": "icv2ray",
-      "source": "icv2ray",
-      "date": "2026-12-15T14:17:00.362Z"
-    },
-    {
-      "url": "vless://b20ddec0-8de1-4cb5-bad3-dc923a7ec6eb@nl03.oasisv.su:8445?security=reality&encryption=none&pbk=mv_C6anmb0xLo3au9iO2ScAXg6VUM2e-44mRk76yhhs&headerType=none&fp=firefox&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=nl03.oasisv.su&sid=e632bdae512b4ccc#@ICV2RAY",
-      "name": "icv2ray",
-      "source": "icv2ray",
-      "date": "2026-12-15T14:17:00.362Z"
-    },
-    {
-      "url": "vless://63c5f8b3-3d3d-46a9-ae1f-58635cdaf891@185.121.179.122:443?security=reality&encryption=none&pbk=wpZDT_592emHu309qN-7-qceofbMJzoAdIx9m9RFJGg&host=%2F%3FTELEGRAM%E2%80%94%E2%80%94MigMigVPNSHOP%E2%80%94%E2%80%94&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=de.stream-node6.com&sid=98753667b2406829#@ICV2RAY",
-      "name": "icv2ray",
-      "source": "icv2ray",
-      "date": "2026-12-15T14:17:00.362Z"
     }
   ]
 }
