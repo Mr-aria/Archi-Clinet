@@ -1,7 +1,13 @@
 {
-  "updated": "2027-01-02T06:15:32.220Z",
-  "count": 4419,
+  "updated": "2027-01-02T06:30:32.411Z",
+  "count": 4420,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=62.60.223.155&port=8080&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2027-01-02T06:30:28.675Z"
+    },
     {
       "url": "tg://proxy?server=62.60.190.253&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D",
       "name": "V2ray_official",
