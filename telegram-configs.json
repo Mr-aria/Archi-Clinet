@@ -1,7 +1,19 @@
 {
-  "updated": "2027-01-02T00:46:34.187Z",
+  "updated": "2027-01-02T01:01:37.168Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.99.189.26:19999#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2027-01-02T01:01:34.482Z"
+    },
+    {
+      "url": "vmess://eyJhZGQiOiIxMzYuMTc2LjY4LjI1MiIsImFpZCI6MCwiYWxwbiI6IiIsImZwIjoiY2hyb21lIiwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOjEyNzAsInBzIjoiXHVkODNjXHVkZGVjXHVkODNjXHVkZGU3IEpvaW4rVGVsZWdyYW06QEZhcmFoX1ZQTiBcdWQ4M2NcdWRkZWNcdWQ4M2NcdWRkZTciLCJzY3kiOiJhdXRvIiwic2VjdXJpdHkiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZX0=",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2027-01-02T01:01:34.482Z"
+    },
     {
       "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0",
       "name": "free_vpn02",
@@ -29986,18 +29998,6 @@
     },
     {
       "url": "vless://0ee37a27-ce91-03e9-8861-03a55aad1b40@rub.strauspro.com:443?security=reality&encryption=none&pbk=gmlobgQrH81aq95COCkQwq-okFbOPxTFQkwx0_7ORVA&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=mail.google.com&sid=df52bcc58115a930#MTMVPN-1004",
-      "name": "proxy_mtm",
-      "source": "proxy_mtm",
-      "date": "2026-12-15T14:30:39.360Z"
-    },
-    {
-      "url": "vless://02c43219-8a84-40d1-af29-2fb3264e30a5@179.253.95.81:8443?security=reality&encryption=none&pbk=CaiFtjewWx5iv7SQiOx9bayaWuMDet4P2zsc6EecIhQ&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=179-253-95-81.nip.io&sid=ecadb24f270b5e29#MTMVPN-1005",
-      "name": "proxy_mtm",
-      "source": "proxy_mtm",
-      "date": "2026-12-15T14:30:39.360Z"
-    },
-    {
-      "url": "vless://7622bb86-4fba-41a6-82d5-7203fc838186@static.184.149.62.46.clients.your-server.de:443?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&headerType=&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=static.107.91.222.5.clients.your-server.de#MTMVPN-1007",
       "name": "proxy_mtm",
       "source": "proxy_mtm",
       "date": "2026-12-15T14:30:39.360Z"
