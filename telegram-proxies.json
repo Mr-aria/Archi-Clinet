@@ -1,7 +1,13 @@
 {
-  "updated": "2027-01-02T02:46:38.664Z",
-  "count": 4404,
+  "updated": "2027-01-02T03:00:36.050Z",
+  "count": 4405,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=85.133.219.128&port=8443&secret=104462821249bd7ac519130220c25d09",
+      "name": "YamYamProxy",
+      "source": "YamYamProxy",
+      "date": "2027-01-02T03:00:29.174Z"
+    },
     {
       "url": "https://t.me/proxy?server=62.60.184.125&port=2083&secret=eeNEgYdJvXrFGRMCIMJdCQ",
       "name": "iRoProxy",
