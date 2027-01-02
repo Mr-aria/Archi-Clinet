@@ -1,7 +1,13 @@
 {
-  "updated": "2027-01-02T09:01:39.348Z",
+  "updated": "2027-01-02T09:16:34.968Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "ss://YWVzLTI1Ni1nY206WlJw…",
+      "name": "proxy_mtm",
+      "source": "proxy_mtm",
+      "date": "2027-01-02T09:16:33.457Z"
+    },
     {
       "url": "vless://ad2a3c5f-689a-437a-beae-768e96757c3f@153.70.230.18:443?sni=media11139cff.juivert.ir&fp=firefox&security=tls#",
       "name": "Farah_VPN",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@15b171g.nl7.h1clayd.click:443?encryption=none&fp=&pbk=zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE&security=reality&serviceName=5b79e8a94241&sid=50a749f0eccb628c&sni=15b171g.nl7.h1clayd.click&type=grpc#%F0%9F%93%A465@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-12-15T16:46:45.909Z"
-    },
-    {
-      "url": "vless://3a308c69-233d-4f01-95cb-e9a3e394ee5f@gmb.khinikadze.com:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=myZ1bQgoznajR6Mb_CDb6X4S3vCAfNPLSt9VRr2Q6SE&security=reality&sni=gmb.khinikadze.com&type=tcp#%F0%9F%93%A466@oneclickvpnkeys",
       "name": "oneclickvpnkeys",
       "source": "oneclickvpnkeys",
       "date": "2026-12-15T16:46:45.909Z"
