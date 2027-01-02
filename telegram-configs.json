@@ -1,7 +1,79 @@
 {
-  "updated": "2027-01-02T10:31:34.833Z",
+  "updated": "2027-01-02T10:45:33.135Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://2bfcc0a7-aea6-4cae-8de7-bc76921d2326@194.113.235.39:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=mv_C6anmb0xLo3au9iO2ScAXg6VUM2e-44mRk76yhhs&security=reality&sid=e632bdae512b4ccc&sni=fr01.oasisv.su&type=tcp#%F0%9F%92%A531@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2027-01-02T10:45:32.787Z"
+    },
+    {
+      "url": "vless://36b84896-55e0-434c-9fa2-08739b8db2da@163.123.143.13:4433?encryption=none&flow=xtls-rprx-vision&fp=&pbk=4s4HdwW-daIUX0AqsgwA8TmsGh4FT3bonTWpqxAM2mI&security=reality&sid=92f3107a5c8efe87&sni=media2d0d06a9.luivert.ir&type=tcp#%F0%9F%92%A532@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2027-01-02T10:45:32.787Z"
+    },
+    {
+      "url": "vless://238aaab9-46cd-4b07-bc91-c006275dcb1c@144.31.179.104:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=Zrh8lk7L4wkWip7j92LIEjnymNQJpyolDl_9-CqPtUk&security=reality&sid=a010989006a71b7d&sni=api.orechkin.store&type=tcp#%F0%9F%92%A533@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2027-01-02T10:45:32.787Z"
+    },
+    {
+      "url": "vmess://5c040f1d-45db-43bd-8d46-e4950e433735@149.7.16.241:1270?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp#%F0%9F%92%A534@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2027-01-02T10:45:32.787Z"
+    },
+    {
+      "url": "vless://859b7d71-a9fc-4234-8e03-42eb876a170a@151.115.90.69:6266?encryption=none&flow=xtls-rprx-vision&fp=&pbk=jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM&security=reality&sid=8c01e365&sni=recusandaeoa.com&type=tcp#%F0%9F%92%A536@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2027-01-02T10:45:32.787Z"
+    },
+    {
+      "url": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@167.17.64.165:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%92%A537@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2027-01-02T10:45:32.787Z"
+    },
+    {
+      "url": "vmess://5c040f1d-45db-43bd-8d46-e4950e433735@172.99.189.63:1270?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp#%F0%9F%92%A538@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2027-01-02T10:45:32.787Z"
+    },
+    {
+      "url": "vless://0a0f5105-92d5-4718-97f3-3c8818490032@152.53.198.117:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=g_pecjKJRPvpZJMYpacMN_Dz1_h5i8gVZtJZJrS2JQE&security=reality&sid=a1b2c3d4e5f60718&sni=www.tesla.com&type=tcp#%F0%9F%92%A539@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2027-01-02T10:45:32.787Z"
+    },
+    {
+      "url": "vless://f47b9c3c-7b4a-42da-8696-33d426b68562@83.228.244.116:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=GPIOKDE4zcYWIiKnsH_2MGI673VWY8t5nFuMC5htYRw&security=reality&sid=e94651569c57&sni=www.cloudflare.com&type=tcp#%F0%9F%92%A541@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2027-01-02T10:45:32.787Z"
+    },
+    {
+      "url": "vless://06285b43-b428-4512-9e49-715154406d4a@fi-outgress.cdn.msemse.ru:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww&security=reality&sid=56cf3d9448b626bf&sni=fi-outgress.cdn.msemse.ru&type=tcp#%F0%9F%92%A543@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2027-01-02T10:45:32.787Z"
+    },
+    {
+      "url": "vless://2fdf0aa3-2133-471b-a20e-c1abcf3fee74@136.148.172.228:443?encryption=none&fp=&pbk=vXbfx5r_DgRFdZPVVaD1SaP5ZNGx5Izg_xITR1WS1SI&security=reality&serviceName=85238ecc0656&sid=2dbcb3b09d06e9fc&sni=a17658g.se5.h1clayd.shop&type=grpc#%F0%9F%92%A544@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2027-01-02T10:45:32.787Z"
+    },
+    {
+      "url": "hysteria2://2fdf0aa3-2133-471b-a20e-c1abcf3fee74@31.76.19.245:24446/?sni=zerovpnn.duckdns.org#%F0%9F%92%A545@oneclickvpnkeys",
+      "name": "oneclickvpnkeys",
+      "source": "oneclickvpnkeys",
+      "date": "2027-01-02T10:45:32.787Z"
+    },
     {
       "url": "vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@15.204.97.216:23576?security=reality&type=tcp&packetEncoding=xudp&sni=fuck.rkn&fp=chrome&flow=xtls-rprx-vision&sid=01&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s#",
       "name": "Farah_VPN",
@@ -29929,78 +30001,6 @@
       "name": "Farah_VPN",
       "source": "Farah_VPN",
       "date": "2026-12-15T17:15:44.003Z"
-    },
-    {
-      "url": "vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@62.210.91.2:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn&sid=01#Tel%40MARAMBASHI%20%F0%9F%A9%B5",
-      "name": "MARAMBASHI",
-      "source": "MARAMBASHI",
-      "date": "2026-12-15T17:15:41.885Z"
-    },
-    {
-      "url": "vless://2f96b2b2-a5f5-417b-a5c5-77e106abcd02@2.28.112.108:443?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=static.108.112.28.2.clients.your-server.de#Tel%40MARAMBASHI%20%F0%9F%A9%B5",
-      "name": "MARAMBASHI",
-      "source": "MARAMBASHI",
-      "date": "2026-12-15T17:15:41.885Z"
-    },
-    {
-      "url": "vless://2f96b2b2-a5f5-417b-a5c5-77e106abcd02@167.233.183.188:443?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=static.108.112.28.2.clients.your-server.de#Tel%40MARAMBASHI%20%F0%9F%A9%B5",
-      "name": "MARAMBASHI",
-      "source": "MARAMBASHI",
-      "date": "2026-12-15T17:15:41.885Z"
-    },
-    {
-      "url": "vless://TELEGRAM-ID-conf0088@img.tworiverssoftware.com:3321?path=%2F%3FTELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI%3Fed%3D2560&security=none&encryption=mlkem768x25519plus.native.0rtt.lHa4DEm6aridKNg2f_TZblogPh_8SmlYo8-WxJuj_xU&host=vivace.ma&type=ws#Tel%40MARAMBASHI%20%F0%9F%A9%B5",
-      "name": "MARAMBASHI",
-      "source": "MARAMBASHI",
-      "date": "2026-12-15T17:15:41.885Z"
-    },
-    {
-      "url": "vless://TELEGRAM-ID-conf0088@img.tworiverssoftware.com:3324?mode=gun&security=none&encryption=mlkem768x25519plus.native.0rtt.0BcVV-q_vlYX5aToavoSYuhagjrUC9ag-mQm6vFZuy4&authority=TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&type=grpc&serviceName=clvrone.com#Tel%40MARAMBASHI%20%F0%9F%A9%B5",
-      "name": "MARAMBASHI",
-      "source": "MARAMBASHI",
-      "date": "2026-12-15T17:15:41.885Z"
-    },
-    {
-      "url": "vless://0c96c537-ecdd-4bf4-b150-3ab1b8ee2af2@tun203.appii.ir:8022?security=reality&encryption=none&pbk=3VKs9HG9EgsB69ppfvFEJcXiO5MDOvvQOByDD2HceXQ&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&sni=amp-api-edge.apps.apple.com&sid=b7e45d3a65bfc319#Tel%40MARAMBASHI%20%F0%9F%A9%B5",
-      "name": "MARAMBASHI",
-      "source": "MARAMBASHI",
-      "date": "2026-12-15T17:15:41.885Z"
-    },
-    {
-      "url": "vless://32ef06ac-b5ba-4b6a-9fd7-a9b486c657ac@08027.sdwan.digitaldashcloud.com:5457?security=reality&encryption=none&pbk=8Ct9wBZLha-ePZMWbSau9ViKgbwlCgEsbGMjNnoVDzw&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=api.adidas.com&sid=9da3779ceafd#Tel%40MARAMBASHI%20%F0%9F%A9%B5",
-      "name": "MARAMBASHI",
-      "source": "MARAMBASHI",
-      "date": "2026-12-15T17:15:41.885Z"
-    },
-    {
-      "url": "vless://2d6b68d0-8376-4338-8225-db1c8226a6eb@84.75.64.154:443?security=reality&encryption=none&pbk=U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&type=tcp&sni=8d3887t.nl25.h1clayd.shop&sid=3c32e1d148f1b29c#Tel%40MARAMBASHI%20%F0%9F%A9%B5",
-      "name": "MARAMBASHI",
-      "source": "MARAMBASHI",
-      "date": "2026-12-15T17:15:41.885Z"
-    },
-    {
-      "url": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.135.120.173:22222?encryption=none&security=none&type=tcp#(S102",
-      "name": "PrivateVPNs",
-      "source": "PrivateVPNs",
-      "date": "2026-12-15T17:00:36.653Z"
-    },
-    {
-      "url": "vless://2d6b68d0-8376-4338-8225-db1c8226a6eb@84.75.64.154:443?encryption=none&fp=&pbk=U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM&security=reality&sid=3c32e1d148f1b29c&sni=8d3887t.nl25.h1clayd.shop&type=tcp#%F0%9F%93%A473@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-12-15T16:46:45.910Z"
-    },
-    {
-      "url": "vless://a556f948-42cc-4746-9f68-9a501cf40e8b@e9cc2et.se-p1.hopnode.icu:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc&security=reality&sid=174f04d72624a174&sni=e9cc2et.se-p1.hopnode.icu&type=tcp#%F0%9F%93%A474@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-12-15T16:46:45.910Z"
-    },
-    {
-      "url": "vless://32ef06ac-b5ba-4b6a-9fd7-a9b486c657ac@08027.sdwan.digitaldashcloud.com:5457?encryption=none&flow=xtls-rprx-vision&fp=&pbk=8Ct9wBZLha-ePZMWbSau9ViKgbwlCgEsbGMjNnoVDzw&security=reality&sid=9da3779ceafd&sni=api.adidas.com&type=tcp#%F0%9F%93%A475@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-12-15T16:46:45.910Z"
     }
   ]
 }
