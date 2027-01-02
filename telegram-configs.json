@@ -1,7 +1,19 @@
 {
-  "updated": "2027-01-02T09:00:35.118Z",
+  "updated": "2027-01-02T09:01:39.348Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://ad2a3c5f-689a-437a-beae-768e96757c3f@153.70.230.18:443?sni=media11139cff.juivert.ir&fp=firefox&security=tls#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2027-01-02T09:01:35.461Z"
+    },
+    {
+      "url": "vless://3835ddf1-0858-47f9-9bf4-38e6b9db5aa2@2.27.197.1:443?security=reality&type=tcp&packetEncoding=xudp&sni=1.1.1.1&fp=firefox&sid=db04ce8bdb8900f1&pbk=fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2027-01-02T09:01:35.461Z"
+    },
     {
       "url": "vless://ad1799da-d4c2-5ce5-4f16-f9c199dcd03b@tunasp.cksurge.ir:14009?vcn=Telegram.cos&pcs=9DACD9652ADC8120E09A0FF0788D10498BCFC64EA811D731555F634E0E9F8662&security=tls&alpn=h2%2Chttp%2F1.1%2Ch3&encryption=none&insecure=0&headerType=none&fp=edge&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=ultra.starzio.ir#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29",
       "name": "prrofile_purple",
@@ -29986,18 +29998,6 @@
     },
     {
       "url": "vless://3a308c69-233d-4f01-95cb-e9a3e394ee5f@gmb.khinikadze.com:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=myZ1bQgoznajR6Mb_CDb6X4S3vCAfNPLSt9VRr2Q6SE&security=reality&sni=gmb.khinikadze.com&type=tcp#%F0%9F%93%A466@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-12-15T16:46:45.909Z"
-    },
-    {
-      "url": "vless://b8cd379e-a275-4893-b6ee-4d45f8d36b9d@gm.omgcloud.ru:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=itsS6za7iFNd95yoam90fiLq9zrm80YEP4oKyxyAMHI&security=reality&sni=gm.omgcloud.ru&type=tcp#%F0%9F%93%A467@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-12-15T16:46:45.909Z"
-    },
-    {
-      "url": "vless://7fea49de-12e9-4a44-adf9-a3ada7ad0cfb@lnd.onlysima.com:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=b37GrLGzRXFdfchR788vCQHIe4bFPgH0TWgsRWXDUm4&security=reality&sni=lnd.onlysima.com&type=tcp#%F0%9F%93%A468@oneclickvpnkeys",
       "name": "oneclickvpnkeys",
       "source": "oneclickvpnkeys",
       "date": "2026-12-15T16:46:45.909Z"
