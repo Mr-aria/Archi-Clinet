@@ -1,7 +1,19 @@
 {
-  "updated": "2027-01-02T03:45:34.331Z",
-  "count": 4407,
+  "updated": "2027-01-02T04:30:30.627Z",
+  "count": 4409,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=tamaRwoOd.com&port=8443&secret=ee350e698298d5a49e34038094e17cb7be616c646572706174682e6272656e6b746563682e636f6d",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2027-01-02T04:30:28.618Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=cEdaRbakes.com&port=8443&secret=ee350e698298d5a49e34038094e17cb7be6f616b2e74617276656e6c6f6769632e636f6d",
+      "name": "ProxyMTProto",
+      "source": "ProxyMTProto",
+      "date": "2027-01-02T04:30:28.618Z"
+    },
     {
       "url": "https://t.me/proxy?server=85.133.224.138&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
       "name": "V2ray_official",
