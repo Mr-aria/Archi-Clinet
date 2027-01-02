@@ -1,7 +1,25 @@
 {
-  "updated": "2027-01-02T01:16:35.398Z",
-  "count": 4395,
+  "updated": "2027-01-02T01:30:35.271Z",
+  "count": 4398,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=62.60.223.10&port=8080&secret=104462821249bd7ac519130220c25d09",
+      "name": "YamYamProxy",
+      "source": "YamYamProxy",
+      "date": "2027-01-02T01:30:28.872Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=62.60.184.142&port=8880&secret=104462821249bd7ac519130220c25d09",
+      "name": "YamYamProxy",
+      "source": "YamYamProxy",
+      "date": "2027-01-02T01:30:28.872Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=62.60.184.187&port=8880&secret=104462821249bd7ac519130220c25d09",
+      "name": "YamYamProxy",
+      "source": "YamYamProxy",
+      "date": "2027-01-02T01:30:28.872Z"
+    },
     {
       "url": "tg://proxy?server=62.60.184.184&port=8880&secret=104462821249bd7ac519130220c25d09",
       "name": "free_vpn02",
