@@ -1,7 +1,55 @@
 {
-  "updated": "2027-01-02T06:30:32.411Z",
-  "count": 4420,
+  "updated": "2027-01-02T06:45:33.141Z",
+  "count": 4428,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=213.207.241.3&port=8443&secret=1603010200010001fc030386e24c3add",
+      "name": "V2ray_official",
+      "source": "V2ray_official",
+      "date": "2027-01-02T06:45:30.601Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=62.60.184.41&port=2053&secret=79e344818749bd7ac519130220c25d09",
+      "name": "V2ray_official",
+      "source": "V2ray_official",
+      "date": "2027-01-02T06:45:30.601Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=91.107.130.215&port=443&secret=eee3392db8a0fd2fe0b5ffac1bcfc15ca06662692d70616e656c2e636c6f636c6f75642e6376",
+      "name": "V2ray_official",
+      "source": "V2ray_official",
+      "date": "2027-01-02T06:45:30.601Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=3etare.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+      "name": "V2ray_official",
+      "source": "V2ray_official",
+      "date": "2027-01-02T06:45:30.601Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=6.ir.meli-n13.info&port=8443&secret=104462821249bd7ac519130220c25d09",
+      "name": "V2ray_official",
+      "source": "V2ray_official",
+      "date": "2027-01-02T06:45:30.601Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=zeblkhan.ir&port=8443&secret=79e344818749bd7ac519130220c25d09",
+      "name": "V2ray_official",
+      "source": "V2ray_official",
+      "date": "2027-01-02T06:45:30.601Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=termsnal.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+      "name": "V2ray_official",
+      "source": "V2ray_official",
+      "date": "2027-01-02T06:45:30.601Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=85.133.219.146&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "mmd_adm",
+      "source": "mmd_adm",
+      "date": "2027-01-02T06:45:28.976Z"
+    },
     {
       "url": "https://t.me/proxy?server=62.60.223.155&port=8080&secret=EERighJJvXrFGRMCIMJdCQ",
       "name": "ProxyMTProto",
