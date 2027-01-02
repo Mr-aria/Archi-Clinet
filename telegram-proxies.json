@@ -1,7 +1,19 @@
 {
-  "updated": "2027-01-02T15:15:33.311Z",
-  "count": 4572,
+  "updated": "2027-01-02T15:30:32.147Z",
+  "count": 4574,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=62.60.184.178&port=2053&secret=ee519a0b8596431ff9b74886dd6bec9c3e79656b74616e65742e636f6d",
+      "name": "YamYamProxy",
+      "source": "YamYamProxy",
+      "date": "2027-01-02T15:30:29.540Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=62.60.184.176&port=8880&secret=EERighJJvXrFGRMCIMJdCQ%EF%BB%BF",
+      "name": "YamYamProxy",
+      "source": "YamYamProxy",
+      "date": "2027-01-02T15:30:29.540Z"
+    },
     {
       "url": "https://t.me/proxy?server=80.224.179.92&port=8880&secret=624f19adea3a1e4afefb007ffad2fd2a",
       "name": "oneclickvpnkeys",
