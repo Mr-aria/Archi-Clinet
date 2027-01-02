@@ -1,7 +1,13 @@
 {
-  "updated": "2027-01-02T01:00:32.214Z",
-  "count": 4392,
+  "updated": "2027-01-02T01:01:45.474Z",
+  "count": 4393,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=85.133.224.9&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2027-01-02T01:01:34.735Z"
+    },
     {
       "url": "https://t.me/proxy?server=85.133.224.134&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
       "name": "YamYamProxy",
