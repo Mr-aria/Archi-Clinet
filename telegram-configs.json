@@ -1,7 +1,19 @@
 {
-  "updated": "2027-01-02T02:00:32.284Z",
+  "updated": "2027-01-02T02:31:35.935Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://adcaa148-7c66-4282-a81a-99ec8afa029d@82.118.19.153:443?security=reality&type=tcp&packetEncoding=none&allowInsecure=1&sni=www.cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=670ed9f350bd8ee0&pbk=Tiuy8om5Lk0pWL95-8LaFFTwH0vbURVMoOkaW9xGaiE#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2027-01-02T02:31:33.177Z"
+    },
+    {
+      "url": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M%3D@173.244.56.6:443#https%3A%2F%2Ft.me%2Fv2ryNG01",
+      "name": "v2ryNG01",
+      "source": "v2ryNG01",
+      "date": "2027-01-02T02:31:31.519Z"
+    },
     {
       "url": "vless://2cbc729d-88c9-4325-b16b-c7f19970d248@multi-tun3.tk-cloud.ir:2015?security=reality&encryption=none&pbk=2ZDcHYGfa4K8_EcUWbAJHAPp7KjMUKjAMkCKSuJaxGE&headerType=none&fp=qq&type=tcp&flow=xtls-rprx-vision&sni=play.google.com&sid=2d530eb0927d527d#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29",
       "name": "prrofile_purple",
@@ -29989,18 +30001,6 @@
       "name": "V2ray_Alpha",
       "source": "V2ray_Alpha",
       "date": "2026-12-15T14:45:34.584Z"
-    },
-    {
-      "url": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.62:8080#",
-      "name": "Farah_VPN",
-      "source": "Farah_VPN",
-      "date": "2026-12-15T14:45:34.293Z"
-    },
-    {
-      "url": "vless://3891dc7d-144e-4ab6-8125-0551df4a2310@sub.hamyar-danesh.ir:8080?security=reality&encryption=none&pbk=KoA__PZSZSMRzYfIcxF49P6_h3iOwHrOWUC-rFuBF0M&headerType=&fp=chrome&spx=%2F87c5644ffccbbd2&type=tcp&flow=xtls-rprx-vision&sni=play.google.com&sid=21d296eedc#MTMVPN-1000",
-      "name": "proxy_mtm",
-      "source": "proxy_mtm",
-      "date": "2026-12-15T14:30:39.360Z"
     }
   ]
 }
