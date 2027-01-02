@@ -1,7 +1,13 @@
 {
-  "updated": "2027-01-02T10:30:36.837Z",
+  "updated": "2027-01-02T10:31:34.833Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@15.204.97.216:23576?security=reality&type=tcp&packetEncoding=xudp&sni=fuck.rkn&fp=chrome&flow=xtls-rprx-vision&sid=01&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2027-01-02T10:31:32.356Z"
+    },
     {
       "url": "vless://f97cab79-1475-4777-b6d6-5861b8a173e0@gift.configfast.pro:8686?security=reality&encryption=none&pbk=BR3Q_CEEv-EcB9nC68AWjM6-83rP9yISzaoq-_agmV4&headerType=http&fp=chrome&spx=%2F2d76c690ad5bb1f&type=tcp&sni=is4-ssl.mzstatic.com&sid=b8da449c08d5bb#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29",
       "name": "prrofile_purple",
@@ -29995,12 +30001,6 @@
       "name": "oneclickvpnkeys",
       "source": "oneclickvpnkeys",
       "date": "2026-12-15T16:46:45.910Z"
-    },
-    {
-      "url": "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@164.37.224.51:443?encryption=none&fp=&pbk=zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE&security=reality&serviceName=5b79e8a94241&sid=50a749f0eccb628c&sni=15b171g.nl7.h1clayd.click&type=grpc#%F0%9F%93%A461@oneclickvpnkeys",
-      "name": "oneclickvpnkeys",
-      "source": "oneclickvpnkeys",
-      "date": "2026-12-15T16:46:45.909Z"
     }
   ]
 }
