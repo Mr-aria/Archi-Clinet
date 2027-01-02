@@ -1,7 +1,13 @@
 {
-  "updated": "2027-01-02T03:15:31.557Z",
-  "count": 4406,
+  "updated": "2027-01-02T03:45:34.331Z",
+  "count": 4407,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=85.133.224.138&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "V2ray_official",
+      "source": "V2ray_official",
+      "date": "2027-01-02T03:45:32.319Z"
+    },
     {
       "url": "https://t.me/proxy?server=85.133.219.129&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
       "name": "V2rayng_Fast",
