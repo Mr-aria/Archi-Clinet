@@ -1,7 +1,13 @@
 {
-  "updated": "2027-01-02T15:31:36.592Z",
+  "updated": "2027-01-02T16:00:30.867Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://797205a7-931d-4064-ab2a-9eb9aa97703a@95.215.173.252:443?mode=auto&path=%2F&security=reality&encryption=none&extra=%7B%22xPaddingBytes%22%3A%22100-1000%22%7D&pbk=_NHFTZww0p47WAFYDF9SmyETiCrT_JqPh_OZz5GcZS4&fp=chrome&spx=%2F&type=xhttp&sni=www.aparat.com&sid=06#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29",
+      "name": "prrofile_purple",
+      "source": "prrofile_purple",
+      "date": "2027-01-02T16:00:30.235Z"
+    },
     {
       "url": "vless://3950b45e-740d-4dca-ac95-505ec8534592@45.90.59.15:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.cloudflare.com&fp=firefox&flow=xtls-rprx-vision&sid=19253fae84102271&pbk=P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY#",
       "name": "Farah_VPN",
@@ -29995,12 +30001,6 @@
       "name": "Farah_VPN",
       "source": "Farah_VPN",
       "date": "2026-12-15T18:45:34.599Z"
-    },
-    {
-      "url": "vless://10b7b103-bb2f-47ce-a7f4-665172253743@gn.tekcloud.bond:443?security=reality&encryption=none&pbk=E5hpT3rlTIuWVGcgA6_UDrv3q6G4BGHtI8xe-oXPV0A&headerType=none&fp=firefox&spx=%2Fapi%2Fstream&type=tcp&flow=xtls-rprx-vision&sni=tgju.org&sid=e254ee3a57dfab7d#%F0%9F%87%A9%F0%9F%87%AA%40FreakConfig",
-      "name": "freakconfig",
-      "source": "freakconfig",
-      "date": "2026-12-15T18:31:42.788Z"
     }
   ]
 }
