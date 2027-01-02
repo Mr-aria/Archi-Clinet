@@ -1,7 +1,19 @@
 {
-  "updated": "2027-01-02T14:30:30.794Z",
-  "count": 4555,
+  "updated": "2027-01-02T14:31:41.962Z",
+  "count": 4557,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=85.133.219.91&port=8443&secret=104462821249bd7ac519130220c25d09",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2027-01-02T14:31:32.414Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=62.60.190.253.suser…",
+      "name": "khabari_18",
+      "source": "khabari_18",
+      "date": "2027-01-02T14:31:29.219Z"
+    },
     {
       "url": "https://t.me/proxy?server=62.60.190.252.suser.ir&port=8880&secret=104462821249bd7ac519130220c25d09%60",
       "name": "YamYamProxy",
