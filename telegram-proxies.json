@@ -1,7 +1,37 @@
 {
-  "updated": "2027-01-02T00:30:37.222Z",
-  "count": 4377,
+  "updated": "2027-01-02T00:34:07.744Z",
+  "count": 4382,
   "proxies": [
+    {
+      "url": "tg://proxy?server=62.60.184.177&port=8880&secret=104462821249bd7ac519130220c25d09",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2027-01-02T00:33:56.019Z"
+    },
+    {
+      "url": "tg://proxy?server=62.60.184.234&port=8880&secret=104462821249bd7ac519130220c25d09",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2027-01-02T00:33:56.019Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=87.248.129.13&port=15&secret=ee1603010200010001fc030386e24c3add63646e2e79656b74616e65742e636f6d",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2027-01-02T00:33:56.019Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=62.60.184.176&port=8880&secret=104462821249bd7ac519130220c25d09",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2027-01-02T00:33:56.019Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=213.207.241.2&port=8443&secret=1603010200010001fc030386e24c3add",
+      "name": "V2ray_Alpha",
+      "source": "V2ray_Alpha",
+      "date": "2027-01-02T00:33:56.019Z"
+    },
     {
       "url": "https://t.me/proxy?server=62.60.184.101&port=8880&secret=104462821249bd7ac519130220c25d09",
       "name": "YamYamProxy",
