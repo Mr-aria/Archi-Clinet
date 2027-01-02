@@ -1,7 +1,19 @@
 {
-  "updated": "2027-01-02T13:31:34.948Z",
+  "updated": "2027-01-02T14:01:37.368Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://7618daa4-08c3-4b40-a581-c9a9457be263@120.55.99.53:5600?&type=tcp&headerType=none&path=%2F#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2027-01-02T14:01:34.722Z"
+    },
+    {
+      "url": "vless://90e2a611-00c9-48b5-b101-7e0fc7a77438@151.101.21.242:443?&security=tls&fp=chrome&sni=anecdotal-part.video-streams.org&type=ws&headerType=none&host=anecdotal-part.video-streams.org&path=%2Fws#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2027-01-02T14:01:34.722Z"
+    },
     {
       "url": "vless://89bc4e42-fd8f-48f4-8e7d-d449f1e44f57@nova28.cf.090227.xyz:443?&security=tls&fp=chrome&sni=tabs-monkey-lone-extract.trycloudflare.com&type=ws&headerType=none&host=tabs-monkey-lone-extract.trycloudflare.com&path=%2F58606909191f2088#",
       "name": "Farah_VPN",
@@ -29989,18 +30001,6 @@
       "name": "Farah_VPN",
       "source": "Farah_VPN",
       "date": "2026-12-15T17:45:32.972Z"
-    },
-    {
-      "url": "vless://a6730fb5-a88f-4e9d-992d-e11d19c370d9@45.198.0.190:8443?security=reality&encryption=none&pbk=Vx1LTie9IvEvJbf6hdaAraSMQlMl44RxfMuq1i4wQSs&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.nvidia.com&sid=cd#%40V2ray_Alpha%F0%9F%8F%AA%201",
-      "name": "V2ray_Alpha",
-      "source": "V2ray_Alpha",
-      "date": "2026-12-15T17:15:47.580Z"
-    },
-    {
-      "url": "vless://98ee4378-7ea1-4578-ba6d-c3bbe1d615bb@82.24.145.123:443?security=reality&encryption=none&pbk=6vRaxW5wgYF3lA90j71X9OWWIkLyCb7FgVz7NaitQmI&headerType=none&type=tcp&sni=ac41bet.lt1.hopnode.icu&sid=392a64e80208ccbf#%40V2ray_Alpha%F0%9F%8F%AA%202",
-      "name": "V2ray_Alpha",
-      "source": "V2ray_Alpha",
-      "date": "2026-12-15T17:15:47.580Z"
     }
   ]
 }
