@@ -1,7 +1,13 @@
 {
-  "updated": "2027-01-02T09:15:33.272Z",
-  "count": 4490,
+  "updated": "2027-01-02T09:16:43.722Z",
+  "count": 4491,
   "proxies": [
+    {
+      "url": "tg://proxy?server=85.133.219.147&port=8443&secret=104462821249bd7ac519130220c25d09",
+      "name": "free_vpn02",
+      "source": "free_vpn02",
+      "date": "2027-01-02T09:16:29.290Z"
+    },
     {
       "url": "https://t.me/socks?server=nick.talebi.co.uk&port=443&user=13910414&pass=13910414",
       "name": "V2rayng_Fast",
