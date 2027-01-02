@@ -1,7 +1,25 @@
 {
-  "updated": "2027-01-02T11:30:42.970Z",
-  "count": 4528,
+  "updated": "2027-01-02T11:45:30.273Z",
+  "count": 4531,
   "proxies": [
+    {
+      "url": "tg://proxy?server=62.60.190.105&port=2020&secret=00000000000000000000000000000000",
+      "name": "Hope_Net",
+      "source": "Hope_Net",
+      "date": "2027-01-02T11:45:29.425Z"
+    },
+    {
+      "url": "tg://proxy?server=62.60.190.253&port=2020&secret=00000000000000000000000000000000",
+      "name": "V2ray_official",
+      "source": "V2ray_official",
+      "date": "2027-01-02T11:45:29.261Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=62.60.190.253.suser.ir&port=443&secret=00000000000000000000000000000000",
+      "name": "mmd_adm",
+      "source": "mmd_adm",
+      "date": "2027-01-02T11:45:28.525Z"
+    },
     {
       "url": "https://t.me/proxy?server=62.60.190.102&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3",
       "name": "YamYamProxy",
