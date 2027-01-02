@@ -1,7 +1,37 @@
 {
-  "updated": "2027-01-02T00:34:07.744Z",
-  "count": 4382,
+  "updated": "2027-01-02T00:45:31.260Z",
+  "count": 4387,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=62.60.190.41&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D",
+      "name": "V2ray_official",
+      "source": "V2ray_official",
+      "date": "2027-01-02T00:45:29.934Z"
+    },
+    {
+      "url": "tg://proxy?server=85.133.200.190&port=8880&secret=104462821249bd7ac519130220c25d09",
+      "name": "V2ray_official",
+      "source": "V2ray_official",
+      "date": "2027-01-02T00:45:29.934Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=85.133.200.172&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "mmd_adm",
+      "source": "mmd_adm",
+      "date": "2027-01-02T00:45:28.405Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=85.133.224.133&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+      "name": "mmd_adm",
+      "source": "mmd_adm",
+      "date": "2027-01-02T00:45:28.405Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=213.207.241.14&port=8443&secret=1603010200010001fc030386e24c3add",
+      "name": "mmd_adm",
+      "source": "mmd_adm",
+      "date": "2027-01-02T00:45:28.405Z"
+    },
     {
       "url": "tg://proxy?server=62.60.184.177&port=8880&secret=104462821249bd7ac519130220c25d09",
       "name": "V2ray_Alpha",
