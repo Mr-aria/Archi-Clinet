@@ -1,7 +1,13 @@
 {
-  "updated": "2027-01-02T07:30:33.131Z",
+  "updated": "2027-01-02T08:31:33.710Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://814bd064-544d-4255-a070-5705c03f6da9@67.220.73.204:16016?security=reality&type=tcp&packetEncoding=xudp&sni=www.apple.com&fp=chrome&flow=xtls-rprx-vision&sid=48050fab&pbk=k2hPp0tTW0Da-HK94wYpSCLbuK44LfGqC2MSJIM1Ti0#",
+      "name": "Farah_VPN",
+      "source": "Farah_VPN",
+      "date": "2027-01-02T08:31:31.331Z"
+    },
     {
       "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@67.220.67.58:19999#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29",
       "name": "prrofile_purple",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTppTUhvVnFhSUM4SzJ2NkV3UUVhU2FENTZoUHJ2NHZLXw@gnn3.zarinz.space:2057#@ICV2RAY",
-      "name": "icv2ray",
-      "source": "icv2ray",
-      "date": "2026-12-15T16:46:45.063Z"
-    },
-    {
-      "url": "vless://893fdb90-b1a1-4235-8f0d-56aac1cfde9e@103.200.28.8:25812?mode=gun&security=reality&encryption=none&pbk=3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU&fp=firefox&type=grpc&serviceName=7acacc2cc9d3&sni=cz2.jetstoreapp.ru&sid=8643513c64b7f35e#@ICV2RAY",
       "name": "icv2ray",
       "source": "icv2ray",
       "date": "2026-12-15T16:46:45.063Z"
