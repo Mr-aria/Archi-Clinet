@@ -1,7 +1,49 @@
 {
-  "updated": "2027-01-02T09:30:30.204Z",
-  "count": 4500,
+  "updated": "2027-01-02T09:31:35.057Z",
+  "count": 4507,
   "proxies": [
+    {
+      "url": "https://t.me/proxy?server=213.207.241.4&port=8443&secret=1603010200010001fc030386e24c3add",
+      "name": "MTP_roto",
+      "source": "MTP_roto",
+      "date": "2027-01-02T09:31:31.667Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=213.207.241.6&port=8443&secret=1603010200010001fc030386e24c3add",
+      "name": "MTP_roto",
+      "source": "MTP_roto",
+      "date": "2027-01-02T09:31:31.667Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=213.207.241.20&port=8443&secret=1603010200010001fc030386e24c3add",
+      "name": "MTP_roto",
+      "source": "MTP_roto",
+      "date": "2027-01-02T09:31:31.667Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=213.207.241.28&port=8443&secret=1603010200010001fc030386e24c3add",
+      "name": "MTP_roto",
+      "source": "MTP_roto",
+      "date": "2027-01-02T09:31:31.667Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=213.207.241.31&port=8443&secret=1603010200010001fc030386e24c3add",
+      "name": "MTP_roto",
+      "source": "MTP_roto",
+      "date": "2027-01-02T09:31:31.667Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=62.60.190.254&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D",
+      "name": "MTP_roto",
+      "source": "MTP_roto",
+      "date": "2027-01-02T09:31:31.667Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=62.60.190.252&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D",
+      "name": "MTP_roto",
+      "source": "MTP_roto",
+      "date": "2027-01-02T09:31:31.667Z"
+    },
     {
       "url": "https://t.me/proxy?server=62.60.190.253.suser.ir&…",
       "name": "YamYamProxy",
