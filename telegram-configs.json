@@ -1,7 +1,19 @@
 {
-  "updated": "2027-01-02T02:31:35.935Z",
+  "updated": "2027-01-02T02:45:32.471Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "vless://f911cfc2-32e6-4f34-87b6-31e3d4165d42@dl6.cacatoo.ir:443?security=tls&encryption=none&insecure=0&headerType=none&fp=firefox&type=tcp&allowInsecure=0&sni=dl6.cacatoo.ir#%40V2rayng_Fast%20%DA%A9%D8%A7%D9%86%D8%A7%D9%84%20%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%20%F0%9F%95%8A%EF%B8%8F",
+      "name": "V2rayng_Fast",
+      "source": "V2rayng_Fast",
+      "date": "2027-01-02T02:45:31.643Z"
+    },
+    {
+      "url": "vless://a51f9538-ba26-4570-aa9b-7a816123f4e0@netherland.emergency-service.org:443?type=ws&host=netherland.emergency-service.org&fp=chrome&path=%2F&insecure=0&encryption=none&security=tls&sni=netherland.emergency-service.org&allowInsecur=0#",
+      "name": "V2rayng_Fast",
+      "source": "V2rayng_Fast",
+      "date": "2027-01-02T02:45:31.643Z"
+    },
     {
       "url": "vless://adcaa148-7c66-4282-a81a-99ec8afa029d@82.118.19.153:443?security=reality&type=tcp&packetEncoding=none&allowInsecure=1&sni=www.cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=670ed9f350bd8ee0&pbk=Tiuy8om5Lk0pWL95-8LaFFTwH0vbURVMoOkaW9xGaiE#",
       "name": "Farah_VPN",
@@ -29986,18 +29998,6 @@
     },
     {
       "url": "vless://ec602fad-a5af-4b6f-91d0-977bf97b1d2f@31.77.10.49:443?security=reality&encryption=none&pbk=Gpu6RSskXPDvAR1aCfo8BZigbsdofWjP2oP_nmq0TnE&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.nvidia.com&sid=b7f1063a40#%40V2ray_Alpha%F0%9F%94%AE%206",
-      "name": "V2ray_Alpha",
-      "source": "V2ray_Alpha",
-      "date": "2026-12-15T14:45:34.584Z"
-    },
-    {
-      "url": "vmess://eyJhZGQiOiI5NS4xNzcuODcuNDYiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiJAVjJyYXlfQWxwaGHwn5SuIDgiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=",
-      "name": "V2ray_Alpha",
-      "source": "V2ray_Alpha",
-      "date": "2026-12-15T14:45:34.584Z"
-    },
-    {
-      "url": "vless://e3861ee2-1512-496c-bd5f-c49ca2608776@91.98.98.152:443?security=reality&encryption=none&pbk=GWAB1Wid-gJl3-jfLmi_2Ab4qv_2pPEJZlnK2hNQczk&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.asus.com&sid=158e0d07275f5969#%40V2ray_Alpha%F0%9F%94%AE%209",
       "name": "V2ray_Alpha",
       "source": "V2ray_Alpha",
       "date": "2026-12-15T14:45:34.584Z"
