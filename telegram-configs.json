@@ -1,7 +1,13 @@
 {
-  "updated": "2027-01-02T07:15:32.205Z",
+  "updated": "2027-01-02T07:30:33.131Z",
   "count": 5000,
   "configs": [
+    {
+      "url": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@67.220.67.58:19999#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29",
+      "name": "prrofile_purple",
+      "source": "prrofile_purple",
+      "date": "2027-01-02T07:30:32.689Z"
+    },
     {
       "url": "vless://71b9b927-f2bd-4443-bd61-85518410be69@141.0.187.228:2083?encryption=none&path=%2Fvless-ws&security=tls&sni=speedtestmark.com&type=ws#%F0%9F%92%A51@oneclickvpnkeys",
       "name": "oneclickvpnkeys",
@@ -29992,12 +29998,6 @@
     },
     {
       "url": "vless://893fdb90-b1a1-4235-8f0d-56aac1cfde9e@103.200.28.8:25812?mode=gun&security=reality&encryption=none&pbk=3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU&fp=firefox&type=grpc&serviceName=7acacc2cc9d3&sni=cz2.jetstoreapp.ru&sid=8643513c64b7f35e#@ICV2RAY",
-      "name": "icv2ray",
-      "source": "icv2ray",
-      "date": "2026-12-15T16:46:45.063Z"
-    },
-    {
-      "url": "vless://30371d35-af2a-4ed4-a7c7-d45a03a37a4d@72.57.78.170:443?mode=auto&path=%2F_next%2Fstatic%2Fchunks%2Ffca6e13b84a56e74-47a74c7d.js%3F&security=reality&encryption=none&pbk=AzPKg6bNSyxN9wWNYPbYKtxbh6z4OxyryhNoa_U-u2Y&type=xhttp&sni=www.samsung.com&sid=fced7dc1d1f38b1e#@ICV2RAY",
       "name": "icv2ray",
       "source": "icv2ray",
       "date": "2026-12-15T16:46:45.063Z"
