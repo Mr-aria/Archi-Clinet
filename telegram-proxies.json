@@ -1,7 +1,25 @@
 {
-  "updated": "2027-01-02T06:00:33.373Z",
-  "count": 4416,
+  "updated": "2027-01-02T06:15:32.220Z",
+  "count": 4419,
   "proxies": [
+    {
+      "url": "tg://proxy?server=62.60.190.253&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D",
+      "name": "V2ray_official",
+      "source": "V2ray_official",
+      "date": "2027-01-02T06:15:30.499Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=213.207.241.22&port=88&secret=ee0000f00f0f775555fffffff5006e2e69626973636f7474692e79656b74616e65742e636f6d",
+      "name": "V2ray_official",
+      "source": "V2ray_official",
+      "date": "2027-01-02T06:15:30.499Z"
+    },
+    {
+      "url": "https://t.me/proxy?server=62.60.190.252.suser.ir&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA",
+      "name": "V2ray_official",
+      "source": "V2ray_official",
+      "date": "2027-01-02T06:15:30.499Z"
+    },
     {
       "url": "https://t.me/proxy?server=62.60.184.241&port=8880…",
       "name": "YamYamProxy",
